@@ -191,6 +191,10 @@
     "file": null,
     "checkedAt": "2026-11-23"
   },
+  "baystreet.ca": {
+    "file": "favicons/baystreet.ca.ico",
+    "checkedAt": "2026-11-28"
+  },
   "baytownsun.com": {
     "file": "favicons/baytownsun.com.ico",
     "checkedAt": "2026-11-14"
@@ -262,6 +266,10 @@
   "brandiconimage.com": {
     "file": null,
     "checkedAt": "2026-11-08"
+  },
+  "brandspurng.com": {
+    "file": null,
+    "checkedAt": "2026-11-28"
   },
   "breakingthenews.net": {
     "file": "favicons/breakingthenews.net.ico",
@@ -693,7 +701,7 @@
   },
   "english.alarabiya.net": {
     "file": null,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-11-28"
   },
   "english.anf-news.com": {
     "file": "favicons/english.anf-news.com.png",
@@ -1855,6 +1863,10 @@
     "file": "favicons/rferl.org.ico",
     "checkedAt": "2026-11-12"
   },
+  "richtv.io": {
+    "file": "favicons/richtv.io.png",
+    "checkedAt": "2026-11-28"
+  },
   "rigzone.com": {
     "file": "favicons/rigzone.com.ico",
     "checkedAt": "2026-11-10"
@@ -2302,6 +2314,10 @@
   "uk.news.yahoo.com": {
     "file": "favicons/uk.news.yahoo.com.ico",
     "checkedAt": "2026-11-08"
+  },
+  "ukranews.com": {
+    "file": null,
+    "checkedAt": "2026-11-28"
   },
   "ukrinform.net": {
     "file": null,
