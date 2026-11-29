@@ -1,72 +1,73 @@
 {
-  "recordedAt": "2026-11-29T07:58:47.093Z",
+  "recordedAt": "2026-11-29T18:03:34.971Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 25,
-      "failed": 48,
-      "articles": 2,
+      "requests": 7,
+      "failed": 52,
+      "articles": 250,
       "errors": [
         "answered 429",
-        "answered 429",
-        "answered 429",
-        "answered 429",
-        "answered 429"
+        "fetch failed",
+        "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 53,
-      "failed": 0,
-      "articles": 703,
-      "errors": []
+      "requests": 56,
+      "failed": 1,
+      "articles": 659,
+      "errors": [
+        "answered 429"
+      ]
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
     "lastOk": "2026-11-29"
   },
-  "stories": 20,
+  "stories": 21,
   "candidates": 5,
   "usage": {
-    "input": 38254,
-    "output": 3562,
-    "searches": 2
+    "input": 14612,
+    "output": 2416,
+    "searches": 0
   },
-  "estimatedCostUsd": 0.026,
+  "estimatedCostUsd": 0.003,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "committed",
+      "outcome": "rejected",
+      "detail": "quote is 69 words; page has no publication date",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://en.mehrnews.com/news/249755/Yet-another-oil-tanker-strikes-mine-in-Strait-of-Hormuz",
-        "publisher": "Mehr News",
-        "quote": "It stressed that the Strait of Hormuz will never reopen until Iran's goals and demands are realized.",
+        "url": "https://www.presstv.co.uk/Detail/2026/11/29/781890/two-oil-tankers-suffer-explosions-after-hitting-naval-mines-in-hormuz-strait-irgc-navy",
+        "publisher": "Press TV",
+        "quote": "Two oil tankers have suffered explosions and caught fire after hitting naval mines while attempting to navigate an unauthorized southern route through the Strait of Hormuz, according to the Islamic Revolution Guards Corps (IRGC) Navy. The IRGC Navy's Public Relations Office said the incidents occurred in the early hours of Sunday after the vessels ignored maritime regulations and warnings and attempted to pass through a \"fabricated\" southern route.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-11-29",
+        "eventText": "Iran's IRGC Navy says two oil tankers hit naval mines and caught fire in the Strait of Hormuz."
       },
       "headlines": [
-        "- 2026-11-29 · Arab News: Iran says US drone struck fishing boat in Hormuz: state media",
-        "- 2026-11-29 · East Asia Forum: Southeast Asia’s robust growth masks the costs of Hormuz",
-        "- 2026-11-29 · IDN-InDepthNews: War in the Strait of Hormuz: The Damage an Oil Price Cannot Measure",
-        "- 2026-11-29 · The Defense Post: Iran Says Tanker Hit Mine, Caught Fire Near Strait of Hormuz",
-        "- 2026-11-29 · The Times of Israel: Iran says US drone struck fishing boat in Hormuz; 1 person missing",
-        "- 2026-11-29 · WANA News Agency: Oil Tanker Catches Fire After Hitting Naval Mine in Strait of Hormuz",
-        "- 2026-11-29 · Tasnim: Violating Tanker Strikes Sea Mine in Strait of Hormuz",
-        "- 2026-11-29 · NewsCord: Iran’s Army Navy Says Tanker Struck Mine and Caught Fire in Strait of Hormuz: how 5 outlets framed it",
-        "- 2026-11-29 · Tasnim: Strait of Hormuz to Remain Closed: Iran Army Chief",
-        "- 2026-11-29 · The New Region: Iran says US drone struck vessel in Strait of Hormuz",
-        "- 2026-11-29 · Yeni Safak English: Iran says air defenses downed ‘enemy reconnaissance drone’ over Hormuz",
-        "- 2026-11-29 · Mehr News Agency: Strait of Hormuz to remain closed until US respects Iran",
-        "- 2026-11-29 · Mehr News Agency: Yet another oil tanker strikes mine in Strait of Hormuz",
-        "- 2026-11-29 · ABNA English: Army Chief: Strait of Hormuz will remain closed until US accepts Iran’s conditions",
-        "- 2026-11-29 · Nacionale: Is the Strait of Hormuz closed? Iran says it stays shut until its terms are met"
+        "- 2026-11-29 · presstv.co.uk: Iran Navy vows to keep Hormuz closed , seal enemy fate in depths of oceans <https://www.presstv.co.uk/Detail/2026/11/29/781875/irans-navy-vows-to-keep-strait-of-hormuz-closed-mark-enemys-fate-in-oceans>",
+        "- 2026-11-29 · pakistantoday.com.pk: Iran says Strait of Hormuz to remain closed until enemy <https://www.pakistantoday.com.pk/2026/11/29/iran-says-strait-of-hormuz-to-remain-closed-until-enemy-recognises-strength-unity-of-iranian-nation>",
+        "- 2026-11-29 · presstv.co.uk: Two oil tankers suffer explosions after hitting naval mines in Hormuz Strait : IRGC Navy <https://www.presstv.co.uk/Detail/2026/11/29/781890/two-oil-tankers-suffer-explosions-after-hitting-naval-mines-in-hormuz-strait-irgc-navy>",
+        "- 2026-11-29 · english.news.cn: Iran IRGC says 2 violating oil tankers exploded after hitting mines in Hormuz Strait - Xinhua <https://english.news.cn/20261129/0cdbfde9a3ab4bfeb3b4f3acb9fa109b/c.html>",
+        "- 2026-11-29 · iranherald.com: Iran says violating oiler caught fire after hitting mines east of Hormuz Strait <http://www.iranherald.com/news/279472602/iran-says-violating-oiler-caught-fire-after-hitting-mines-east-of-hormuz-strait>",
+        "- 2026-11-29 · koreaherald.com: Iran reports explosions on tankers in the Strait of Hormuz <https://www.koreaherald.com/article/10953046>",
+        "- 2026-11-29 · al-monitor.com: Gulf oil recovery masks growing environmental crisis in Strait of Hormuz <https://www.al-monitor.com/originals/2026/11/gulf-oil-recovery-masks-growing-environmental-crisis-strait-hormuz>",
+        "- 2026-11-29 · freemalaysiatoday.com: Iran says US drone struck fishing boat in Hormuz <https://www.freemalaysiatoday.com/category/world/2026/11/29/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media>",
+        "- 2026-11-29 · timesofindia.indiatimes.com: Double - tap attacks : How Iran is making Strait of Hormuz riskier for ships <https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms>",
+        "- 2026-11-29 · article.wn.com: Iran says air defenses downed enemy reconnaissance drone over Hormuz <https://article.wn.com/view/2026/11/29/Iran_says_air_defenses_downed_enemy_reconnaissance_drone_ove/>",
+        "- 2026-11-29 · iranherald.com: From Paykan to Dena : Araghchi highlights Iran Navy role in Strait of Hormuz <http://www.iranherald.com/news/279471820/from-paykan-to-dena-araghchi-highlights-iran-navy-role-in-strait-of-hormuz>",
+        "- 2026-11-29 · iranherald.com: Iranian army chief asserts Strait of Hormuz to <http://www.iranherald.com/news/279471826/iranian-army-chief-asserts-strait-of-hormuz-to-remain-closed-until-tehran-conditions-are-met>",
+        "- 2026-11-29 · news.az: Iranian army says tanker catches fire after hitting mine in Hormuz <https://news.az/news/iranian-army-says-tanker-catches-fire-after-hitting-mine-in-hormuz>",
+        "- 2026-11-29 · news.webindia123.com: Iran navy says oil tanker caught fire after hitting naval mine in restricted zone east of Strait of Hormuz <https://news.webindia123.com/news/Articles/World/20261129/4525914.html>",
+        "- 2026-11-29 · aninews.in: Iran navy says oil tanker caught fire after hitting naval mine in restricted zone east of Strait of Hormuz <https://aninews.in/news/world/middle-east/irans-navy-says-oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz20261129103023/>"
       ]
     },
     {
@@ -75,10 +76,15 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-11-29 · BigGo Finance: Dangote Refinery Set to Debut in Lagos at $47 Billion Valuation, Africa's Largest-Ever Listing",
-        "- 2026-11-29 · findarticles.com: Dangote Refinery Reportedly Set for Dec. 1 Lagos Trading",
-        "- 2026-11-26 · Business News Nigeria: Dangote Refinery listing to shift Africa’s stock market power to Lagos",
-        "- 2026-11-26 · Business News Nigeria: Dangote Refinery listing could shift Africa’s stock market power to Lagos"
+        "- 2026-11-29 · Bloomberg: Dangote Refinery, Congo Sign Preliminary Fuel Supply Deal",
+        "- 2026-11-29 · thebossnewspapers.com: Again, Dangote Refinery Reduces Petrol Price Ahead NGX Share Listing",
+        "- 2026-11-29 · LEADERSHIP Newspapers: Dangote Refinery, DR Congo Sign MoU For Direct Petroleum Supplies",
+        "- 2026-11-29 · LEADERSHIP Newspapers: EXPLAINER: Dangote Refinery Lists December 1: 10 Things Investors Must Know Before Trading Starts",
+        "- 2026-11-29 · Head Topics: DR Congo Signs MoU With Dangote Refinery for Direct Fuel Purchases",
+        "- 2026-11-29 · Nairametrics: DR Congo signs preliminary fuel supply agreement with Dangote Refinery",
+        "- 2026-11-29 · Brand Spur: Dangote Refinery NGX Listing: 7 Essential Things To Know",
+        "- 2026-11-29 · Financial Watch: Dangote Refinery to List 125 Billion Shares on Nigerian Exchange",
+        "- 2026-11-27 · Proshare: The Proshare Index Report @27Nov26: Declines Narrow as Proshare Indices Slip 0.13% and 0.44% Ahead of Dangote Refinery Listing"
       ]
     },
     {
@@ -87,25 +93,36 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-11-27 · Yahoo News Singapore: Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen"
+        "- 2026-11-29 · cnbc.com: Saudi - led coalition strikes Houthi targets amid threats to ports <https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html>",
+        "- 2026-11-29 · moneycontrol.com: Houthis threaten Saudi Red Sea ports after Riyadh attacks Yemen Ras Isa port <https://www.moneycontrol.com/world/houthis-threaten-saudi-red-sea-ports-after-riyadh-attacks-yemen-s-ras-isa-port-article-14091246.html>",
+        "- 2026-11-28 · The Jerusalem Post: Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+        "- 2026-11-27 · https://houseofsaud.com/: Brent Crude Rises 8.1% in 4 Days After Houthi Attacks on Saudi Refineries",
+        "- 2026-11-27 · cwibc.co.id: Houthi Strikes Hit Saudi Oil Facilities as Yemen Fighting Escalates",
+        "- 2026-11-27 · The Express Tribune: Saudi refinery targeted as Houthi campaign escalates",
+        "- 2026-11-27 · SuaraGarut.ID: Houthi Strikes Hit Saudi Oil Facilities and Disrupt Operations",
+        "- 2026-11-26 · The Jerusalem Post: Saudi coalition says Houthis attacked Aramco Jazan refinery",
+        "- 2026-11-26 · Around Prague: Brent Crude Hits $96.57 After Houthi Claim on Saudi Refinery: Key Numbers",
+        "- 2026-11-26 · يمن مونيتور: Coalition: Houthi Missile Launcher Used in Targeting Jazan Refinery Destroyed",
+        "- 2026-11-26 · Al-Bawaba: One killed in Houthi strikes on Saudi Aramco refinery in Jazan",
+        "- 2026-11-26 · Pakistan Today: Houthis claim attack on Saudi Arabia's largest oil refinery"
       ]
     },
     {
-      "ref": "pipeline/nord-stream-1",
+      "ref": "terminal/ras-tanura",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-11-29 · Laodong.vn: Croatia blocks extradition of Ukrainian suspect in Nord Stream sabotage to Germany",
-        "- 2026-11-28 · Головне в Україні: New twist in Nord Stream case: Croatian court upholds Ukrainian suspect’s appeal"
+        "- 2026-11-28 · Hiiraan Online: Soomaaliya oo cambaaraysay weerarkii lagu qaaday xarunta shidaalka ee Ras Tanura ee Sacuudiga"
       ]
     },
     {
-      "ref": "refinery/us-california-el-segundo",
+      "ref": "pipeline/trans-adriatic",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-11-28 · FOX Weather: Smoke seen rising from Chevron El Segundo refinery after Los Angeles-area earthquake"
+        "- 2026-11-29 · timesofindia.indiatimes.com: Double - tap attacks : How Iran is making Strait of Hormuz riskier for ships <https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms>"
       ]
     }
   ]

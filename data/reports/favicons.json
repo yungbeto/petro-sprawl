@@ -135,6 +135,10 @@
     "file": null,
     "checkedAt": "2026-11-21"
   },
+  "article.wn.com": {
+    "file": "favicons/article.wn.com.ico",
+    "checkedAt": "2026-11-29"
+  },
   "arynews.tv": {
     "file": "favicons/arynews.tv.ico",
     "checkedAt": "2026-11-27"
@@ -389,7 +393,7 @@
   },
   "cnbc.com": {
     "file": null,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-11-29"
   },
   "cnbctv18.com": {
     "file": "favicons/cnbctv18.com.ico",
@@ -803,6 +807,10 @@
     "file": "favicons/financefeeds.com.png",
     "checkedAt": "2026-11-25"
   },
+  "financialwatchngr.com": {
+    "file": "favicons/financialwatchngr.com.png",
+    "checkedAt": "2026-11-29"
+  },
   "findarticles.com": {
     "file": "favicons/findarticles.com.png",
     "checkedAt": "2026-11-29"
@@ -1131,6 +1139,10 @@
     "file": "favicons/iqna.ir.png",
     "checkedAt": "2026-11-16"
   },
+  "iranherald.com": {
+    "file": null,
+    "checkedAt": "2026-11-29"
+  },
   "iranintl.com": {
     "file": "favicons/iranintl.com.ico",
     "checkedAt": "2026-11-09"
@@ -1145,7 +1157,7 @@
   },
   "iraqinews.com": {
     "file": null,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-11-29"
   },
   "iraqsun.com": {
     "file": null,
@@ -1162,6 +1174,10 @@
   "israelhayom.com": {
     "file": "favicons/israelhayom.com.jpg",
     "checkedAt": "2026-11-09"
+  },
+  "israelnationalnews.com": {
+    "file": "favicons/israelnationalnews.com.png",
+    "checkedAt": "2026-11-29"
   },
   "japantimes.co.jp": {
     "file": "favicons/japantimes.co.jp.ico",
@@ -1194,6 +1210,10 @@
   "kalkinemedia.com": {
     "file": "favicons/kalkinemedia.com.ico",
     "checkedAt": "2026-11-24"
+  },
+  "kenya-today.com": {
+    "file": "favicons/kenya-today.com.ico",
+    "checkedAt": "2026-11-29"
   },
   "khaama.com": {
     "file": null,
@@ -1599,6 +1619,10 @@
     "file": "favicons/news.ssbcrack.com.png",
     "checkedAt": "2026-11-14"
   },
+  "news.webindia123.com": {
+    "file": "favicons/news.webindia123.com.ico",
+    "checkedAt": "2026-11-29"
+  },
   "news24.com": {
     "file": "favicons/news24.com.png",
     "checkedAt": "2026-11-11"
@@ -1767,6 +1791,10 @@
     "file": "favicons/pajhwok.com.png",
     "checkedAt": "2026-11-13"
   },
+  "pakistantoday.com.pk": {
+    "file": null,
+    "checkedAt": "2026-11-29"
+  },
   "pakobserver.net": {
     "file": "favicons/pakobserver.net.ico",
     "checkedAt": "2026-11-09"
@@ -1810,6 +1838,10 @@
   "pravda.com.ua": {
     "file": "favicons/pravda.com.ua.png",
     "checkedAt": "2026-11-15"
+  },
+  "presstv.co.uk": {
+    "file": null,
+    "checkedAt": "2026-11-29"
   },
   "prm.ua": {
     "file": "favicons/prm.ua.ico",
@@ -1925,7 +1957,11 @@
   },
   "sana.sy": {
     "file": null,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-11-29"
+  },
+  "sarajevotimes.com": {
+    "file": "favicons/sarajevotimes.com.jpg",
+    "checkedAt": "2026-11-29"
   },
   "saudigazette.com.sa": {
     "file": "favicons/saudigazette.com.sa.png",
@@ -2082,6 +2118,10 @@
   "thearabweekly.com": {
     "file": null,
     "checkedAt": "2026-11-23"
+  },
+  "thebossnewspapers.com": {
+    "file": null,
+    "checkedAt": "2026-11-29"
   },
   "theconversation.com": {
     "file": "favicons/theconversation.com.ico",
