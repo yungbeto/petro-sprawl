@@ -1,11 +1,11 @@
 {
-  "recordedAt": "2026-11-28T23:58:57.518Z",
+  "recordedAt": "2026-11-29T07:58:47.093Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 19,
-      "failed": 47,
-      "articles": 239,
+      "requests": 25,
+      "failed": 48,
+      "articles": 2,
       "errors": [
         "answered 429",
         "answered 429",
@@ -17,34 +17,33 @@
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 763,
+      "articles": 703,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-11-28"
+    "lastOk": "2026-11-29"
   },
-  "stories": 19,
+  "stories": 20,
   "candidates": 5,
   "usage": {
-    "input": 72692,
-    "output": 4632,
+    "input": 38254,
+    "output": 3562,
     "searches": 2
   },
-  "estimatedCostUsd": 0.03,
+  "estimatedCostUsd": 0.026,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "page has no publication date",
+      "outcome": "committed",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "http://www.arabherald.com/news/279469763/irgc-navy-claims-tanker-struck-by-naval-mine-at-khasab-port-another-explodes-near-strait-of-hormuz",
-        "publisher": "Arab Herald",
-        "quote": "In a statement, the IRGC Navy said that an oil tanker had struck a naval mine at the mouth of Khasab Port, while another tanker exploded and caught fire after illegally sailing east of the Strait of Hormuz.",
+        "url": "https://en.mehrnews.com/news/249755/Yet-another-oil-tanker-strikes-mine-in-Strait-of-Hormuz",
+        "publisher": "Mehr News",
+        "quote": "It stressed that the Strait of Hormuz will never reopen until Iran's goals and demands are realized.",
         "cause": "",
         "startedAt": "",
         "summary": "",
@@ -53,21 +52,21 @@
         "eventText": ""
       },
       "headlines": [
-        "- 2026-11-28 · middleeasteye.net: Iran says it shot down reconnaissance drone over Strait of Hormuz <https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-shot-down-reconnaissance-drone-over-strait-hormuz>",
-        "- 2026-11-28 · woai.iheart.com: Iran Vows to Break U . S . Blockade and Close Strait of Hormuz | News Radio 1200 WOAI <https://woai.iheart.com/featured/san-antonios-first-news/content/2026-11-28-iran-vows-to-break-us-blockade-and-close-strait-of-hormuz/>",
-        "- 2026-11-28 · ianslive.in: Strait of Hormuz risks may impact oil import bills , maritime freight rates : Finance Ministry <https://ianslive.in/strait-of-hormuz-risks-may-impact-oil-import-bills-maritime-freight-rates-finance-ministry--20261128150848>",
-        "- 2026-11-28 · prokerala.com: Strait of Hormuz risks may impact oil import bills , maritime freight rates : Finance Ministry <https://www.prokerala.com/news/articles/a1842191.html>",
-        "- 2026-11-28 · middleeaststar.com: Iranian Army claims control over strategic waters from Strait of Hormuz to northern Indian Ocean <http://www.middleeaststar.com/news/279470298/iranian-army-claims-control-over-strategic-waters-from-strait-of-hormuz-to-northern-indian-ocean>",
-        "- 2026-11-28 · gulfnews.com: UAE Residents : Key Updates on Regional Tensions , Mecca Pact , and Hormuz Standoff <https://gulfnews.com/uae/uae-residents-update-regional-tensions-mecca-pact-and-hormuz-standoff-1.500763959>",
-        "- 2026-11-28 · moneycontrol.com: Strait of Hormuz risks may add to inflationary pressures : Finance Ministry <https://www.moneycontrol.com/news/commodities/crude-oil/strait-of-hormuz-risks-may-add-to-inflationary-pressures-finance-ministry-14090762.html>",
-        "- 2026-11-28 · iranherald.com: Iranian Army claims control over strategic waters from Strait of Hormuz to northern Indian Ocean <http://www.iranherald.com/news/279470298/iranian-army-claims-control-over-strategic-waters-from-strait-of-hormuz-to-northern-indian-ocean>",
-        "- 2026-11-28 · aninews.in: Iranian Army claims control over strategic waters from Strait of Hormuz to northern Indian Ocean <https://aninews.in/news/world/middle-east/iranian-army-claims-control-over-strategic-waters-from-strait-of-hormuz-to-northern-indian-ocean20261128113543/>",
-        "- 2026-11-28 · baystreet.ca: Baystreet . ca - Oil Prices Slide Despite Mounting Threats in the Strait of Hormuz <https://baystreet.ca/articles/commodities/125634/Oil-Prices-Slide-Despite-Mounting-Threats-in-the-Strait-of-Hormuz>",
-        "- 2026-11-28 · arabherald.com: IRGC Navy claims tanker struck by naval mine at Khasab port , another explodes near Strait of Hormuz <http://www.arabherald.com/news/279469763/irgc-navy-claims-tanker-struck-by-naval-mine-at-khasab-port-another-explodes-near-strait-of-hormuz>",
-        "- 2026-11-28 · arabherald.com: Iranian Army claims control over strategic waters from Strait of Hormuz to northern Indian Ocean <http://www.arabherald.com/news/279470298/iranian-army-claims-control-over-strategic-waters-from-strait-of-hormuz-to-northern-indian-ocean>",
-        "- 2026-11-28 · britainnews.net: IRGC Navy claims tanker struck by naval mine at Khasab port , another explodes near Strait of Hormuz <http://www.britainnews.net/news/279469763/irgc-navy-claims-tanker-struck-by-naval-mine-at-khasab-port-another-explodes-near-strait-of-hormuz>",
-        "- 2026-11-28 · iraqsun.com: IRGC Navy claims tanker struck by naval mine at Khasab port , another explodes near Strait of Hormuz <http://www.iraqsun.com/news/279469763/irgc-navy-claims-tanker-struck-by-naval-mine-at-khasab-port-another-explodes-near-strait-of-hormuz>",
-        "- 2026-11-28 · breitbart.com: WATCH : U . S . Military Strikes Commercial Ship that Refused to Comply with Naval Blockade Near Strait of Hormuz <https://www.breitbart.com/national-security/2026/11/27/watch-u-s-military-strikes-commercial-ship-that-refused-to-comply-with-naval-blockade-near-strait-of-hormuz/>"
+        "- 2026-11-29 · Arab News: Iran says US drone struck fishing boat in Hormuz: state media",
+        "- 2026-11-29 · East Asia Forum: Southeast Asia’s robust growth masks the costs of Hormuz",
+        "- 2026-11-29 · IDN-InDepthNews: War in the Strait of Hormuz: The Damage an Oil Price Cannot Measure",
+        "- 2026-11-29 · The Defense Post: Iran Says Tanker Hit Mine, Caught Fire Near Strait of Hormuz",
+        "- 2026-11-29 · The Times of Israel: Iran says US drone struck fishing boat in Hormuz; 1 person missing",
+        "- 2026-11-29 · WANA News Agency: Oil Tanker Catches Fire After Hitting Naval Mine in Strait of Hormuz",
+        "- 2026-11-29 · Tasnim: Violating Tanker Strikes Sea Mine in Strait of Hormuz",
+        "- 2026-11-29 · NewsCord: Iran’s Army Navy Says Tanker Struck Mine and Caught Fire in Strait of Hormuz: how 5 outlets framed it",
+        "- 2026-11-29 · Tasnim: Strait of Hormuz to Remain Closed: Iran Army Chief",
+        "- 2026-11-29 · The New Region: Iran says US drone struck vessel in Strait of Hormuz",
+        "- 2026-11-29 · Yeni Safak English: Iran says air defenses downed ‘enemy reconnaissance drone’ over Hormuz",
+        "- 2026-11-29 · Mehr News Agency: Strait of Hormuz to remain closed until US respects Iran",
+        "- 2026-11-29 · Mehr News Agency: Yet another oil tanker strikes mine in Strait of Hormuz",
+        "- 2026-11-29 · ABNA English: Army Chief: Strait of Hormuz will remain closed until US accepts Iran’s conditions",
+        "- 2026-11-29 · Nacionale: Is the Strait of Hormuz closed? Iran says it stays shut until its terms are met"
       ]
     },
     {
@@ -76,9 +75,10 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-11-28 · Rich Picks Daily: Dangote refinery IPO implies $47 billion valuation at offer price",
-        "- 2026-11-28 · Brand Spur: Dangote Refinery Shares Debut On NGX December 1",
-        "- 2026-11-26 · Western Post: Dangote refinery shares to begin trading on NGX Dec. 1"
+        "- 2026-11-29 · BigGo Finance: Dangote Refinery Set to Debut in Lagos at $47 Billion Valuation, Africa's Largest-Ever Listing",
+        "- 2026-11-29 · findarticles.com: Dangote Refinery Reportedly Set for Dec. 1 Lagos Trading",
+        "- 2026-11-26 · Business News Nigeria: Dangote Refinery listing to shift Africa’s stock market power to Lagos",
+        "- 2026-11-26 · Business News Nigeria: Dangote Refinery listing could shift Africa’s stock market power to Lagos"
       ]
     },
     {
@@ -87,7 +87,7 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-11-26 · Limapagi: Houthis Target Saudi Oil Facilities and Red Sea Ports"
+        "- 2026-11-27 · Yahoo News Singapore: Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen"
       ]
     },
     {
@@ -96,9 +96,8 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-11-28 · ukranews: Croatia refuses to extradite second suspect in \"Nord Stream\" pipeline bombing to Germany - Ukrainian man's defense team",
-        "- 2026-11-28 · Interfax-Ukraine: Croatia's High Criminal Court overturns extradition of Nord Stream suspect to Germany",
-        "- 2026-11-27 · EnergyNow: Second Nord Stream Sabotage Suspect Arrested in Croatia"
+        "- 2026-11-29 · Laodong.vn: Croatia blocks extradition of Ukrainian suspect in Nord Stream sabotage to Germany",
+        "- 2026-11-28 · Головне в Україні: New twist in Nord Stream case: Croatian court upholds Ukrainian suspect’s appeal"
       ]
     },
     {
@@ -106,14 +105,7 @@
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-11-28 · Al Arabiya English: Controlled safety flaring at Chevron's El Segundo refinery sends flames",
-        "- 2026-11-28 · Yahoo: Magnitude 5.0 earthquake rattles Los Angeles area as smoke rises from El Segundo refinery",
-        "- 2026-11-28 · Nacionale: What is the El Segundo refinery? The 1912 Chevron plant behind the flames after the LA earthquake",
-        "- 2026-11-28 · Energy News Beat: Earthquake Sets Off Safety Flares at Chevron's El Segundo Refinery. Here Is Why One Plant Matters So Much to California",
-        "- 2026-11-28 · Yahoo: Smoke seen rising from Chevron El Segundo refinery after Los Angeles-area earthquake",
-        "- 2026-11-28 · Nacionale: Will gas prices go up after the LA earthquake? Too soon to say, and it hinges on the El Segundo refinery",
-        "- 2026-11-28 · Hindustan Times: Smoke seen billowing from Chevron’s El Segundo refinery near Manhattan Beach, videos show",
-        "- 2026-11-28 · Livemint: 4.7 magnitude earthquake hits California, smoke spotted from Chevron’s El Segundo refinery | Watch"
+        "- 2026-11-28 · FOX Weather: Smoke seen rising from Chevron El Segundo refinery after Los Angeles-area earthquake"
       ]
     }
   ]

@@ -547,6 +547,10 @@
     "file": "favicons/dynamitenews.com.png",
     "checkedAt": "2026-11-20"
   },
+  "eastasiaforum.org": {
+    "file": null,
+    "checkedAt": "2026-11-29"
+  },
   "eastleighvoice.co.ke": {
     "file": null,
     "checkedAt": "2026-11-18"
@@ -582,6 +586,10 @@
   "egypttoday.com": {
     "file": null,
     "checkedAt": "2026-11-19"
+  },
+  "eia.media": {
+    "file": "favicons/eia.media.ico",
+    "checkedAt": "2026-11-29"
   },
   "en.abna24.com": {
     "file": "favicons/en.abna24.com.ico",
@@ -794,6 +802,10 @@
   "financefeeds.com": {
     "file": "favicons/financefeeds.com.png",
     "checkedAt": "2026-11-25"
+  },
+  "findarticles.com": {
+    "file": "favicons/findarticles.com.png",
+    "checkedAt": "2026-11-29"
   },
   "finimize.com": {
     "file": null,
@@ -1234,6 +1246,10 @@
   "kurdistan24.net": {
     "file": "favicons/kurdistan24.net.ico",
     "checkedAt": "2026-11-07"
+  },
+  "kurdistantv.net": {
+    "file": null,
+    "checkedAt": "2026-11-29"
   },
   "kuwaittimes.com": {
     "file": "favicons/kuwaittimes.com.ico",
@@ -1710,6 +1726,10 @@
   "omanobserver.om": {
     "file": "favicons/omanobserver.om.png",
     "checkedAt": "2026-11-21"
+  },
+  "omidradio.com": {
+    "file": null,
+    "checkedAt": "2026-11-29"
   },
   "opensecrets.org": {
     "file": null,
