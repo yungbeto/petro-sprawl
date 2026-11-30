@@ -1,12 +1,12 @@
 {
-  "recordedAt": "2026-11-23",
+  "recordedAt": "2026-11-30",
   "model": "claude-haiku-5-5",
   "usage": {
-    "input": 1663223,
-    "output": 46621,
-    "searches": 102
+    "input": 1800285,
+    "output": 56955,
+    "searches": 113
   },
-  "estimatedCostUsd": 1.21,
+  "estimatedCostUsd": 1.339,
   "results": [
     {
       "ref": "terminal/mina-al-ahmadi",
@@ -31,7 +31,18 @@
     {
       "ref": "terminal/escravos",
       "name": "Escravos",
-      "outcome": "nothing found"
+      "outcome": "review",
+      "detail": "first claim for this asset",
+      "draft": {
+        "found": true,
+        "status": "operating",
+        "sourceType": "press",
+        "publisher": "Tribune",
+        "url": "https://tribuneonlineng.com/nigeria-hits-1-68mbpd-meets-opec-quota-for-6th-consecutive-month/",
+        "quote": "Escravos Oil Terminal posted a daily average of 134.67 kbpd.",
+        "observedAt": "2026-10-31",
+        "statement": "Nigeria's regulator NUPRC reported that the Escravos Oil Terminal averaged 134.67 kbpd of crude oil and condensate in October 2026 (Tribune)."
+      }
     },
     {
       "ref": "terminal/balao",
@@ -46,22 +57,34 @@
     {
       "ref": "terminal/ras-tanura",
       "name": "Ras Tanura",
-      "outcome": "committed",
+      "outcome": "rejected",
+      "detail": "quote not found on the page; source already cited",
       "draft": {
         "found": true,
         "status": "operating",
         "sourceType": "press",
-        "publisher": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-07-08/saudi-efforts-to-revive-gulf-oil-loadings-run-into-buyer-caution",
-        "quote": "Ras Tanura, which handled about 90% of Saudi crude exports before the Iran war, restarted recently after a months-long closure",
-        "observedAt": "2026-07-08",
-        "statement": "Bloomberg reports that Ras Tanura has restarted after a months-long closure, and Saudi Aramco was asking customers that week to submit loading requests, though some buyers are hesitant over renewed shipping threats (Bloomberg)."
+        "publisher": "Briefs",
+        "url": "https://www.briefs.co/news/three-tankers-appear-to-load-at-ras-tanura-after-the-quietes/",
+        "quote": "Satellite images show three VLCCs loading at Saudi Arabia's Ras Tanura after a rare lull, suggesting a pickup in crude exports that could influence markets.",
+        "observedAt": "2026-11-29",
+        "statement": "Satellite images from the weekend showed three very large crude carriers appearing to load crude at Ras Tanura after the quietest five-day stretch in weeks (Briefs)."
       }
     },
     {
       "ref": "pipeline/arab-gas-egypt-jordan",
       "name": "Arab Gas Pipeline · Egypt–Jordan (Arish–Aqaba)",
-      "outcome": "nothing newer"
+      "outcome": "unreadable",
+      "detail": "page answered 403",
+      "draft": {
+        "found": true,
+        "status": "operating",
+        "sourceType": "press",
+        "publisher": "Ahram Online",
+        "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=574066",
+        "quote": "Egypt has coordinated with Jordan's Ministry of Energy and Mineral resources to utilise a joint regasification vessel operating at the Aqaba port.",
+        "observedAt": "2026-08-05",
+        "statement": "Egypt is using a joint regasification vessel operating at Aqaba port to offset a shortfall from an Egyptian FSRU taken out of service, with the Energos Force sending regasified gas to Egypt via the Arab Gas Pipeline (Ahram Online)."
+      }
     },
     {
       "ref": "pipeline/blue-stream",
@@ -71,74 +94,58 @@
     {
       "ref": "pipeline/arish-ashkelon",
       "name": "Arish–Ashkelon (EMG)",
-      "outcome": "nothing newer"
-    },
-    {
-      "ref": "pipeline/maghreb-europe",
-      "name": "Maghreb–Europe (GME)",
-      "outcome": "review",
-      "detail": "status changes from reduced to operating",
+      "outcome": "unreadable",
+      "detail": "page answered 403",
       "draft": {
         "found": true,
         "status": "operating",
         "sourceType": "press",
-        "publisher": "Bytes Europe",
-        "url": "https://www.byteseu.com/2461338/",
-        "quote": "The deliveries transit via the Maghreb-Europe Gas Pipeline (GME).",
+        "publisher": "bne IntelliNews",
+        "url": "https://www.intellinews.com/egypt-s-gas-imports-reach-43-of-supply-as-output-sinks-45-below-2021-peak-486206",
+        "quote": "Israeli gas also reaches Egypt through Jordan.",
         "observedAt": "2026-08-31",
-        "statement": "Reports that Morocco took 785 GWh of natural gas routed from Spain in August 2026, with deliveries transiting the Maghreb-Europe pipeline (Bytes Europe)."
+        "statement": "Reports that Israeli pipeline gas to Egypt averaged 26mcm/d in January to August 2026, and that the completed Ashdod-Ashkelon pipeline raised capacity on the direct EMG link to Egypt from 6.5bcm to 8.5bcm a year (bne IntelliNews)."
       }
+    },
+    {
+      "ref": "pipeline/maghreb-europe",
+      "name": "Maghreb–Europe (GME)",
+      "outcome": "nothing newer"
     },
     {
       "ref": "pipeline/druzhba-north",
       "name": "Druzhba (northern branch)",
-      "outcome": "rejected",
-      "detail": "page has no publication date",
+      "outcome": "committed",
       "draft": {
         "found": true,
         "status": "idle",
         "sourceType": "press",
-        "publisher": "Interfax",
-        "url": "https://interfax.com/newsroom/top-stories/119849/",
-        "quote": "Oil shipments from Kazakhstan to Germany via the Druzhba pipeline ceased from May 2026",
-        "observedAt": "2026-11-10",
-        "statement": "Kazakhstan's Energy Ministry says oil shipments from Kazakhstan to Germany via the Druzhba pipeline ceased from May 2026, and none are planned for November or December 2026 (Interfax)."
+        "publisher": "Trend",
+        "url": "https://www.trend.az/casia/kazakhstan/4242719.html",
+        "quote": "Kazakh oil supplies via the northern branch of the Druzhba pipeline",
+        "observedAt": "2026-11-04",
+        "statement": "Kazakh oil supplies via the northern Druzhba branch on the Atyrau-Samara-Schwedt route have been suspended since May 1, 2026, according to Energy Minister Akkenzhenov's November 4 briefing (Trend)."
       }
     },
     {
       "ref": "lng/gem-t100000130601-export",
       "name": "Das Island LNG Terminal",
-      "outcome": "review",
-      "detail": "the quote doesn't name the asset",
-      "draft": {
-        "found": true,
-        "status": "operating",
-        "sourceType": "press",
-        "publisher": "Reuters",
-        "url": "https://www.businessday.co.za/news/2026-11-10-hormuz-lng-traffic-in-october-at-highest-since-iran-war-began/",
-        "quote": "were loaded at Ras Laffan in Qatar and eight at Das Island in the United Arab Emirates",
-        "observedAt": "2026-10-31",
-        "statement": "Reuters reported that S&P Global Energy vessel tracking data showed eight laden LNG tankers left the Strait of Hormuz after loading at Das Island in October 2026 (Reuters)."
-      }
+      "outcome": "nothing newer"
     },
     {
       "ref": "terminal/juaymah",
       "name": "Ras al-Ju'aymah",
-      "outcome": "nothing newer"
-    },
-    {
-      "ref": "pipeline/turkstream",
-      "name": "TurkStream",
-      "outcome": "committed",
+      "outcome": "rejected",
+      "detail": "quote not found on the page",
       "draft": {
         "found": true,
-        "status": "operating",
+        "status": "reduced",
         "sourceType": "press",
-        "publisher": "Serbia Energy",
-        "url": "https://serbia-energy.eu/turkstream-deliveries-reach-14-6-bcm-in-ten-months-as-serbias-russian-deal-nears-its-year-end-expiry/",
-        "quote": "Russian gas deliveries through TurkStream's European leg reached 14.6 bcm in January–October, up 0.7% on the year",
-        "observedAt": "2026-10-31",
-        "statement": "Reports that Russian gas deliveries through TurkStream's European leg reached 14.6 bcm from January to October, close to the pipeline's 15.75 bcm annual capacity, citing ENTSOG data (Serbia Energy)."
+        "publisher": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/",
+        "quote": "days after crude loadings there were reported to have been suspended following a Houthi attack",
+        "observedAt": "2026-11-29",
+        "statement": "Satellite images on Sunday showed tankers berthed at the offshore moorings at Ju'aymah, days after crude loadings there were reported suspended following a Houthi attack (The National)."
       }
     },
     {
@@ -149,94 +156,97 @@
     {
       "ref": "pipeline/cpc",
       "name": "Caspian Pipeline Consortium (CPC)",
-      "outcome": "rejected",
-      "detail": "source already cited",
-      "draft": {
-        "found": true,
-        "status": "operating",
-        "sourceType": "press",
-        "publisher": "Baird Maritime",
-        "url": "https://www.bairdmaritime.com/shipping/tankers/caspian-pipeline-consortium-to-trim-november-crude-exports",
-        "quote": "The loading plan points to broadly stable exports",
-        "observedAt": "2026-10-28",
-        "statement": "Citing Reuters industry sources, the article reports CPC plans to cut November oil exports by 2% from October to about 1.69 million bpd, with stable exports as oil output recovered and tanker-attack disruptions eased (Baird Maritime)."
-      }
+      "outcome": "nothing newer"
     },
     {
       "ref": "pipeline/baltic-pipeline-system-2",
       "name": "Baltic Pipeline System 2 (BPS-2)",
-      "outcome": "nothing newer"
+      "outcome": "rejected",
+      "detail": "quote not found on the page; page has no publication date",
+      "draft": {
+        "found": true,
+        "status": "reduced",
+        "sourceType": "press",
+        "publisher": "Energy News",
+        "url": "https://energynews.pro/en/storms-drones-and-inspections-reportedly-slow-russian-crude-exports-from-the-baltic",
+        "quote": "Loadings at Primorsk, Ust-Luga and Novorossiysk are reportedly delayed, according to anonymous traders.",
+        "observedAt": "2026-11-23",
+        "statement": "Crude loadings at the Ust-Luga terminal, alongside Primorsk and Novorossiysk, are reportedly delayed by storms, drone attacks and inspections, according to anonymous traders (Energy News)."
+      }
     },
     {
       "ref": "pipeline/tanap",
       "name": "Trans-Anatolian Pipeline (TANAP)",
-      "outcome": "nothing newer"
-    },
-    {
-      "ref": "terminal/ust-luga",
-      "name": "Ust-Luga",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
-      "draft": {
-        "found": true,
-        "status": "offline",
-        "sourceType": "press",
-        "publisher": "Reuters",
-        "url": "https://www.marketscreener.com/news/kazakhstan-says-oil-shipments-from-russia-s-ust-luga-port-temporarily-stopped-from-september-ce785ed8d98ff125",
-        "quote": "Kazakhstan's energy ministry said on Thursday that oil shipments from the port of Ust-Luga",
-        "observedAt": "2026-11-12",
-        "statement": "Kazakhstan's energy ministry said oil shipments from the Ust-Luga port had been temporarily stopped from September, as reported by Reuters (Reuters)."
-      }
-    },
-    {
-      "ref": "terminal/corpus-christi",
-      "name": "Corpus Christi",
-      "outcome": "nothing newer"
-    },
-    {
-      "ref": "pipeline/kirkuk-ceyhan",
-      "name": "Kirkuk–Ceyhan",
-      "outcome": "committed",
+      "outcome": "rejected",
+      "detail": "not newer than the current claim (2026-09-30)",
       "draft": {
         "found": true,
         "status": "operating",
         "sourceType": "press",
-        "publisher": "Reuters",
-        "url": "https://boereport.com/2026/11/17/iraq-resumes-crude-oil-pumping-for-export-purposes-via-pipeline-to-turkey-oil-minister-says/",
-        "quote": "Iraq has resumed the pumping of crude oil for export purposes through the Kirkuk-Ceyhan pipeline to Turkey at an initial capacity of 120,000 barrels per day, with plans to gradually increase flows to 500,000 bpd, the country’s oil minister said on Tuesday.",
-        "observedAt": "2026-11-17",
-        "statement": "Iraq's oil minister said the Kirkuk-Ceyhan pipeline resumed pumping crude for export to Turkey at an initial 120,000 bpd, with plans to raise flows gradually to 500,000 bpd (Reuters)."
+        "publisher": "Trend",
+        "url": "https://www.trend.az/azerbaijan/4249022.html",
+        "quote": "7 billion cubic meters to Türkiye (including 4.2 billion cubic meters via the Trans-Anatolian Natural Gas Pipeline, or TANAP)",
+        "observedAt": "2026-09-30",
+        "statement": "Reports, citing Azerbaijan's Ministry of Energy, that 4.2 billion cubic meters of gas moved via TANAP to Türkiye in January to September 2026 (Trend)."
+      }
+    },
+    {
+      "ref": "terminal/ust-luga",
+      "name": "Ust-Luga",
+      "outcome": "nothing newer"
+    },
+    {
+      "ref": "terminal/corpus-christi",
+      "name": "Corpus Christi",
+      "outcome": "rejected",
+      "detail": "not newer than the current claim (2026-09-30); page has no publication date",
+      "draft": {
+        "found": true,
+        "status": "operating",
+        "sourceType": "press",
+        "publisher": "FBJ",
+        "url": "https://www.fbjna.com/lng-lifts-port-of-corpus-christi-tonnage/",
+        "quote": "Crude oil shipments, the port’s largest cargo segment, decreased 2.8 percent to 30.4 million tons.",
+        "observedAt": "2026-09-30",
+        "statement": "Reports that crude oil shipments through the Port of Corpus Christi totaled 30.4 million tons in the third quarter of 2026, down 2.8% from a year earlier (FBJ)."
       }
     },
     {
       "ref": "pipeline/east-west-crude",
       "name": "East–West Crude (Petroline)",
-      "outcome": "nothing newer"
+      "outcome": "review",
+      "detail": "the quote doesn't name the asset",
+      "draft": {
+        "found": true,
+        "status": "operating",
+        "sourceType": "press",
+        "publisher": "Business Recorder",
+        "url": "https://www.brecorder.com/news/40448133/saudi-east-west-oil-pipeline-hit-in-medina-region-state-media-reports",
+        "quote": "It caused no fatalities or injuries, and pipeline operations have not been affected",
+        "observedAt": "2026-11-09",
+        "statement": "Saudi state media reported that a limited fire from an attack on the East-West pipeline in the Medina region did not affect pipeline operations, citing an Energy Ministry source (Business Recorder)."
+      }
     },
     {
       "ref": "terminal/yanbu",
       "name": "Yanbu",
-      "outcome": "nothing newer"
+      "outcome": "rejected",
+      "detail": "not newer than the current claim (2026-10-06)",
+      "draft": {
+        "found": true,
+        "status": "offline",
+        "sourceType": "press",
+        "publisher": "Safety4Sea",
+        "url": "https://safety4sea.com/saudi-yanbu-oil-terminal-reportedly-hit-in-aerial-attack/",
+        "quote": "led port authorities to temporarily suspend loading operations",
+        "observedAt": "2026-10-01",
+        "statement": "Reports say an aerial strike on the Yanbu North Terminal caused a port fire and led port authorities to temporarily suspend loading operations (Safety4Sea)."
+      }
     },
     {
       "ref": "terminal/sheskharis",
       "name": "Sheskharis (Novorossiysk)",
       "outcome": "nothing newer"
-    },
-    {
-      "ref": "pipeline/nord-stream-2",
-      "name": "Nord Stream 2",
-      "outcome": "committed",
-      "draft": {
-        "found": true,
-        "status": "idle",
-        "sourceType": "press",
-        "publisher": "RBC-Ukraine",
-        "url": "https://newsukraine.rbc.ua/news/germany-reveals-its-plans-for-nord-stream-1793114398.html",
-        "quote": "The question of putting Nord Stream 2 into operation is not on the agenda for the federal government.",
-        "observedAt": "2026-10-27",
-        "statement": "Citing the German federal government's response to a parliamentary inquiry, the article reports that putting Nord Stream 2 into operation is not on the government's agenda and its certification procedure remains suspended (RBC-Ukraine)."
-      }
     },
     {
       "ref": "pipeline/habshan-fujairah",
@@ -251,65 +261,39 @@
     {
       "ref": "pipeline/south-caucasus",
       "name": "South Caucasus Pipeline (SCP)",
-      "outcome": "review",
-      "detail": "the quote doesn't name the asset",
+      "outcome": "rejected",
+      "detail": "quote not found on the page",
       "draft": {
         "found": true,
         "status": "operating",
         "sourceType": "press",
-        "publisher": "Report",
-        "url": "https://report.az/en/energy/azerbaijan-s-main-gas-pipeline-shipments-fall-0-3-in-january-october",
-        "quote": "It carried 18,869.9 million cubic meters, down 1.4% year-on-year.",
+        "publisher": "Trend",
+        "url": "https://www.trend.az/azerbaijan/4248854.html",
+        "quote": "A total of 18.869 billion cubic meters of gas was transported via the Baku–Tbilisi–Erzurum South Caucasus Pipeline",
         "observedAt": "2026-10-31",
-        "statement": "Citing the State Statistical Committee, the report says the Baku–Tbilisi–Erzurum South Caucasus Pipeline carried 18,869.9 million cubic meters of gas in January–October 2026, down 1.4% year-on-year (Report)."
+        "statement": "Reports that 18.869 bcm of gas was transported through the Baku-Tbilisi-Erzurum pipeline from January through October 2026, citing Azerbaijan's State Statistics Committee (Trend)."
       }
     },
     {
       "ref": "terminal/acu",
       "name": "Açu (T-Oil)",
-      "outcome": "rejected",
-      "detail": "source already cited; not newer than the current claim (2026-10-18)",
+      "outcome": "unreadable",
+      "detail": "page answered 403",
       "draft": {
         "found": true,
         "status": "operating",
         "sourceType": "press",
-        "publisher": "O Fluminense",
-        "url": "https://ofluminense.com.br/porto-acu-tres-transbordos-simultaneos-petrobras/",
-        "quote": "As operações ocorreram em 18 de outubro",
+        "publisher": "Portal Benews",
+        "url": "https://portalbenews.com.br/vast-realiza-tres-transbordos-simultaneos-de-petroleo-no-porto-do-acu/",
+        "quote": "A Vast Infraestrutura realizou, pela primeira vez, três operações simultâneas de transbordo de petróleo para a Petrobras",
         "observedAt": "2026-10-18",
-        "statement": "The T-Oil terminal at Porto do Açu, operated by Vast Infraestrutura, carried out three simultaneous crude transshipment operations for Petrobras on 18 October 2026, according to an article printed as published 30/10/2026 (O Fluminense)."
-      }
-    },
-    {
-      "ref": "terminal/basrah",
-      "name": "Basra oil terminals",
-      "outcome": "committed",
-      "draft": {
-        "found": true,
-        "status": "operating",
-        "sourceType": "press",
-        "publisher": "IraqiNews",
-        "url": "https://www.iraqinews.com/iraq/iraqs-oil-exports-rise-to-3-35-million-barrels-per-day/",
-        "quote": "Oil supplies from the southern port of Basra have surged since Baghdad declared that its exports were getting close to pre-conflict levels",
-        "observedAt": "2026-11-04",
-        "statement": "Oil supplies from the southern port of Basra have surged since Baghdad said its exports were nearing pre-conflict levels, with Iraq's exports reported at 3.35 million barrels per day (IraqiNews)."
+        "statement": "The article, updated 29 October 2026, reports that Vast Infraestrutura carried out three simultaneous crude transshipment operations for Petrobras at the T-Oil terminal in Porto do Açu on 18 October 2026 (Portal Benews)."
       }
     },
     {
       "ref": "pipeline/baltic-pipeline-system-1",
       "name": "Baltic Pipeline System 1 (BPS-1)",
-      "outcome": "rejected",
-      "detail": "quote not found on the page; page has no publication date",
-      "draft": {
-        "found": true,
-        "status": "reduced",
-        "sourceType": "press",
-        "publisher": "Energy News",
-        "url": "https://energynews.pro/en/storms-drones-and-inspections-reportedly-slow-russian-crude-exports-from-the-baltic",
-        "quote": "Loadings at Primorsk, Ust-Luga and Novorossiysk are reportedly delayed, according to anonymous traders.",
-        "observedAt": "2026-11-23",
-        "statement": "Traders report that storms, drone strikes and inspections are delaying crude loadings at Primorsk, the BPS-1 terminal, with the delays described as reported rather than confirmed (Energy News)."
-      }
+      "outcome": "nothing newer"
     },
     {
       "ref": "lng/gem-t100000130594-export",
@@ -320,42 +304,89 @@
         "found": true,
         "status": "reduced",
         "sourceType": "press",
-        "publisher": "Enterprise",
-        "url": "https://enterpriseam.com/menaplus/2026/11/11/qatar-pushes-more-lng-through-hormuz-and-buys-oil-acreage-beyond-it/",
-        "quote": "Ras Laffan is loading LNG at roughly half its pre-war pace",
-        "observedAt": "2026-11-10",
-        "statement": "Citing Bloomberg, reports that Ras Laffan is loading LNG at roughly half its pre-war pace, with a 10-day average of 13-15 cargoes so far in November against about 11 in October, amid ongoing Hormuz disruption (Enterprise)."
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-26/qatar-has-boosted-lng-exports-to-their-highest-since-february",
+        "quote": "That’s up roughly a quarter from the previous month, though still only about half of pre-war levels.",
+        "observedAt": "2026-11-26",
+        "statement": "Ras Laffan averaged about 1.4 LNG shipments a day in November, roughly a quarter above October but still about half of pre-war levels, according to Kpler data (Bloomberg)."
       }
     },
     {
       "ref": "lng/gem-t100000130598-export",
       "name": "QatarEnergy LNG (S)",
-      "outcome": "review",
-      "detail": "the quote doesn't name the asset",
+      "outcome": "unreadable",
+      "detail": "page answered 403",
       "draft": {
         "found": true,
         "status": "reduced",
         "sourceType": "press",
-        "publisher": "Bloomberg",
-        "url": "https://www.rigzone.com/news/qatar_lng_loadings_gain_pace-10-nov-2026-185047-article",
-        "quote": "The number of LNG shipments departing Qatar's Ras Laffan facility has ranged from 13 to 15",
-        "observedAt": "2026-11-10",
-        "statement": "Bloomberg reports that LNG loadings from Ras Laffan in early November were running at 13 to 15 shipments on a 10-day moving average, still roughly half the pre-war pace amid ongoing Strait of Hormuz disruptions (Bloomberg)."
+        "publisher": "BusinessMirror",
+        "url": "https://businessmirror.com.ph/2026/11/26/qatar-boosting-lng-exports-as-winter-demand-nears-peak/",
+        "quote": "The country has been operating Ras Laffan at reduced capacity since it was attacked and damaged in March, but the plant is being kept ready for a rapid increase if Hormuz is fully reopened.",
+        "observedAt": "2026-11-26",
+        "statement": "Bloomberg reports Ras Laffan has run at reduced capacity since its March damage, with about 1.4 LNG shipments a day loaded so far in November, roughly half of pre-war levels, per Kpler data (BusinessMirror)."
       }
     },
     {
-      "ref": "terminal/primorsk",
-      "name": "Primorsk",
+      "ref": "pipeline/nord-stream-2",
+      "name": "Nord Stream 2",
+      "outcome": "unreadable",
+      "detail": "page answered 406",
+      "draft": {
+        "found": true,
+        "status": "idle",
+        "sourceType": "press",
+        "publisher": "Euronews",
+        "url": "https://www.euronews.com/2026/10/28/nord-stream-pipeline-wont-reopen-after-the-war-brussels-tells-the-us-and-russia",
+        "quote": "Nord Stream 1 has been inoperable since an explosion in mid 2022, while Nord Stream 2 never received certification from the German government.",
+        "observedAt": "2026-10-28",
+        "statement": "The European Commission says the Nord Stream pipeline will not bring Russian gas into Europe after the war in Ukraine, and Nord Stream 2 never received German certification (Euronews)."
+      }
+    },
+    {
+      "ref": "pipeline/sumed",
+      "name": "SUMED (Suez–Mediterranean)",
+      "outcome": "nothing newer"
+    },
+    {
+      "ref": "terminal/ain-sokhna",
+      "name": "Ain Sokhna",
+      "outcome": "nothing newer"
+    },
+    {
+      "ref": "terminal/sidi-kerir",
+      "name": "Sidi Kerir",
       "outcome": "committed",
       "draft": {
         "found": true,
         "status": "operating",
         "sourceType": "press",
-        "publisher": "Insurance Journal",
-        "url": "https://www.insurancejournal.com/news/international/2026/11/23/893444.htm",
-        "quote": "A first tanker with diesel left the Baltic port of Primorsk in October",
+        "publisher": "Seoul Economic Daily",
+        "url": "https://en.sedaily.com/finance/2026/11/09/ulsan-crude-imports-shift-to-india-egypt-as-mideast-crisis",
+        "quote": "Egypt's Sidi Kerir port, at 361,000 tons",
         "observedAt": "2026-10-31",
-        "statement": "Reports that a first tanker carrying diesel left Primorsk in October, marking the resumption of seaborne shipments after Moscow partially lifted its export ban (Insurance Journal)."
+        "statement": "Reports that crude shipments from Sidi Kerir port to Ulsan reached 361,000 tons in October 2026, after none through September (Seoul Economic Daily)."
+      }
+    },
+    {
+      "ref": "terminal/cpc-marine-terminal",
+      "name": "CPC Marine Terminal",
+      "outcome": "nothing newer"
+    },
+    {
+      "ref": "terminal/stabroek-fpsos",
+      "name": "Stabroek FPSOs",
+      "outcome": "rejected",
+      "detail": "quote not found on the page",
+      "draft": {
+        "found": true,
+        "status": "operating",
+        "sourceType": "press",
+        "publisher": "Baird Maritime",
+        "url": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/exxonmobil-starts-production-at-fifth-stabroek-fpso-in-guyana",
+        "quote": "ExxonMobil said it had started production at its Uaru project in Guyana's offshore Stabroek block",
+        "observedAt": "2026-11-16",
+        "statement": "ExxonMobil said on 16 November 2026 that it had started production at the Uaru project on the Stabroek block, with the Errea Wittu FPSO bringing installed capacity to 1.1 million barrels per day (Baird Maritime)."
       }
     }
   ]

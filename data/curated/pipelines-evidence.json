@@ -723,6 +723,15 @@
     "evidence": [
       {
         "status": "idle",
+        "sourceType": "press",
+        "statement": "Kazakh oil supplies via the northern Druzhba branch on the Atyrau-Samara-Schwedt route have been suspended since May 1, 2026, according to Energy Minister Akkenzhenov's November 4 briefing (Trend).",
+        "url": "https://www.trend.az/casia/kazakhstan/4242719.html",
+        "observedAt": "2026-11-04",
+        "recordedAt": "2026-11-30",
+        "unreviewed": true
+      },
+      {
+        "status": "idle",
         "sourceType": "government",
         "statement": "Kazakhstan does not expect Kazakh oil transit to Germany via Druzhba to resume within three months: Transneft three-month plans show zero volumes, Energy Minister Akkenzhenov said (Kazinform).",
         "url": "https://qazinform.com/news/kazakh-oil-transit-via-druzhba-to-remain-suspended-for-next-three-months-445512",
