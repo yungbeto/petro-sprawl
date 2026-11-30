@@ -203,6 +203,10 @@
     "file": "favicons/baytownsun.com.ico",
     "checkedAt": "2026-11-14"
   },
+  "bbc.co.uk": {
+    "file": "favicons/bbc.co.uk.png",
+    "checkedAt": "2026-11-30"
+  },
   "bdnews24.com": {
     "file": "favicons/bdnews24.com.png",
     "checkedAt": "2026-11-15"
@@ -269,7 +273,7 @@
   },
   "brandiconimage.com": {
     "file": null,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-11-30"
   },
   "brandspurng.com": {
     "file": null,
@@ -1095,6 +1099,10 @@
     "file": "favicons/inkorr.com.ico",
     "checkedAt": "2026-11-24"
   },
+  "inquisitr.com": {
+    "file": "favicons/inquisitr.com.ico",
+    "checkedAt": "2026-11-30"
+  },
   "inshorts.com": {
     "file": "favicons/inshorts.com.png",
     "checkedAt": "2026-11-13"
@@ -1559,6 +1567,10 @@
     "file": "favicons/natureworldnews.com.png",
     "checkedAt": "2026-11-23"
   },
+  "nbclosangeles.com": {
+    "file": "favicons/nbclosangeles.com.png",
+    "checkedAt": "2026-11-30"
+  },
   "nbcnews.com": {
     "file": "favicons/nbcnews.com.png",
     "checkedAt": "2026-11-17"
@@ -1690,6 +1702,10 @@
   "nigeriannewsdirect.com": {
     "file": null,
     "checkedAt": "2026-11-23"
+  },
+  "nigeriastartupact.ng": {
+    "file": "favicons/nigeriastartupact.ng.webp",
+    "checkedAt": "2026-11-30"
   },
   "noticiasambientales.com": {
     "file": null,
@@ -1895,6 +1911,10 @@
     "file": "favicons/rammadhav.in.png",
     "checkedAt": "2026-11-14"
   },
+  "realnewsmagazine.net": {
+    "file": "favicons/realnewsmagazine.net.webp",
+    "checkedAt": "2026-11-30"
+  },
   "rediff.com": {
     "file": "favicons/rediff.com.ico",
     "checkedAt": "2026-11-21"
@@ -2074,6 +2094,10 @@
   "sustainabilitymag.com": {
     "file": null,
     "checkedAt": "2026-11-20"
+  },
+  "tabnak.ir": {
+    "file": "favicons/tabnak.ir.png",
+    "checkedAt": "2026-11-30"
   },
   "tanahair.net": {
     "file": "favicons/tanahair.net.jpg",
