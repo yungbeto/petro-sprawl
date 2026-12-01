@@ -1,22 +1,24 @@
 {
-  "recordedAt": "2026-11-30T14:03:18.580Z",
+  "recordedAt": "2026-12-01T06:02:26.720Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 12,
+      "failed": 50,
+      "articles": 18,
       "errors": [
         "answered 429",
         "answered 429",
-        "fetch failed"
+        "answered 429",
+        "answered 429"
       ]
     },
     "google-news": {
-      "requests": 60,
-      "failed": 2,
-      "articles": 671,
+      "requests": 59,
+      "failed": 3,
+      "articles": 776,
       "errors": [
+        "answered 429",
         "answered 429",
         "answered 429"
       ]
@@ -24,16 +26,16 @@
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-11-30"
+    "lastOk": "2026-12-01"
   },
   "stories": 25,
   "candidates": 7,
   "usage": {
-    "input": 144728,
-    "output": 7397,
-    "searches": 8
+    "input": 39796,
+    "output": 3591,
+    "searches": 1
   },
-  "estimatedCostUsd": 0.098,
+  "estimatedCostUsd": 0.016,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -42,51 +44,51 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-        "publisher": "CNBC",
-        "quote": "A third tanker has exploded after striking a naval mine in the Strait of Hormuz, Iran's Revolutionary Guard Corps said early Monday.",
+        "url": "https://houseofsaud.com/iran-ascm-hormuz-nov29/",
+        "publisher": "House of Saud",
+        "quote": "Iran has begun using anti-ship cruise missiles against commercial tankers in the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-11-30",
-        "eventText": "Iran's Revolutionary Guard says a third tanker struck a naval mine near Ghanam Island in the Strait of Hormuz."
+        "eventAt": "2026-11-29",
+        "eventText": "A tanker is struck by an unidentified projectile in the Strait of Hormuz's southern transit lane near Oman, according to UKMTO."
       },
       "headlines": [
-        "- 2026-11-30 · U.S. Central Command (.mil): U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
-        "- 2026-11-30 · Al Jazeera: Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-        "- 2026-11-30 · CNBC: Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-        "- 2026-11-30 · Fox News: US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
-        "- 2026-11-30 · The Jerusalem Post: US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
-        "- 2026-11-30 · NPR: Iran says its mines struck three more ships in the Strait of Hormuz",
-        "- 2026-11-30 · NBC News: U.S. strikes alleged Iranian mine-laying boat in Hormuz",
-        "- 2026-11-30 · Fortune: Making the Strait of Hormuz less relevant would cost $40 billion, but still faces risks, IEA warns",
-        "- 2026-11-30 · Anadolu Ajansı: US military says it destroyed Iranian drone boat trying to lay mines in Strait of Hormuz",
-        "- 2026-11-30 · Jerusalem Center for Security and Foreign Affairs: Iran’s Hormuz Gamble Backfires as Economic Crisis Deepens",
-        "- 2026-11-30 · KING5.com: U.S. strikes unmanned vessel in Strait of Hormuz",
-        "- 2026-11-30 · NewsCord: Iran Strikes Six Ships Repeatedly in Strait of Hormuz, Security Data Shows: 5 outlets compared",
-        "- 2026-11-30 · TradeWinds News: Iran strikes tanker and tug in Strait of Hormuz",
-        "- 2026-11-30 · Al Jazeera: Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-        "- 2026-11-30 · i24NEWS: US Strikes Iranian Sea Drone In Strait Of Hormuz, CENTCOM Says | LIVE BLOG"
+        "- 2026-12-01 · WSJ: Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+        "- 2026-12-01 · ABC News & Headlines – Australian Broadcasting Corporation: Recent attacks in Strait of Hormuz threaten a return to all-out war",
+        "- 2026-12-01 · The SOFX Report: U.S. Strike Destroys Iranian Drone Boat Trying to Lay Mines in Hormuz",
+        "- 2026-12-01 · شفق نيوز: Shafaq News..Oil rises on Hormuz risks despite ample supply",
+        "- 2026-12-01 · houseofsaud.com: Iran Uses Anti-Ship Cruise Missiles as 17 Tankers Hit in Hormuz",
+        "- 2026-12-01 · ESCAP: Economic and welfare impacts of the 2026 Hormuz crisis on Asia and the Pacific: a review of the quantitative literature and a comparison with outcomes so far",
+        "- 2026-12-01 · Oil & Gas Middle East: Hormuz: Brent on track for 19% drop",
+        "- 2026-12-01 · KVOA: US military destroys Iranian sea drone in Strait of Hormuz",
+        "- 2026-12-01 · 8AM Media: US Official Claims Washington Controls Strait of Hormuz",
+        "- 2026-12-01 · NDTV: US Says It Destroyed Iranian Drone In Strait Of Hormuz",
+        "- 2026-12-01 · Investing.com: Oil rebounds as fresh Hormuz attacks offset global supply glut concerns",
+        "- 2026-12-01 · Riviera Maritime Media: US claims strikes on blockade-running bulker, IRGC sea drone laying mines in Hormuz",
+        "- 2026-12-01 · The Mary Sue: Is the Strait of Hormuz clear of naval mines? US and Iranian claims explained",
+        "- 2026-12-01 · Modern Ghana: US bombs ship in Strait of Hormuz",
+        "- 2026-12-01 · Traders Union: Strait of Hormuz attacks intensify as shipping risks rise and war threat persists"
       ]
     },
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
       "outcome": "review",
-      "detail": "event 2026-11-30",
+      "detail": "event 2026-11-29",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-        "publisher": "CNBC",
-        "quote": "A third tanker has exploded after striking a naval mine in the Strait of Hormuz, Iran's Revolutionary Guard Corps said early Monday.",
+        "url": "https://houseofsaud.com/iran-ascm-hormuz-nov29/",
+        "publisher": "House of Saud",
+        "quote": "Iran has begun using anti-ship cruise missiles against commercial tankers in the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-11-30",
-        "eventText": "Iran's Revolutionary Guard says a third tanker struck a naval mine near Ghanam Island in the Strait of Hormuz."
+        "eventAt": "2026-11-29",
+        "eventText": "A tanker is struck by an unidentified projectile in the Strait of Hormuz's southern transit lane near Oman, according to UKMTO."
       }
     },
     {
@@ -95,21 +97,21 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-11-30 · Bloomberg.com: Record Dangote Refinery IPO Offers Blueprint for Africa Listings",
-        "- 2026-11-30 · Businessfront: Nigeria’s Dangote refinery raises $2.05 billion in Africa’s largest IPO offering",
-        "- 2026-11-30 · Oil & Gas Middle East: Dangote refinery IPO draws 3.7m bids",
-        "- 2026-11-30 · Face2Face Africa: Dangote Refinery raises $2.05 billion in one of Africa’s biggest IPOs",
-        "- 2026-11-30 · ChemAnalyst: DRC Taps Dangote Refinery to Secure Petroleum Product Supplies",
-        "- 2026-11-30 · Finimize: Dangote Refinery’s IPO Drew A Huge Crowd In Nigeria",
-        "- 2026-11-30 · Real Broadcasting Network: Dangote Refinery Signs $60m Oil Supply Deal with DR Congo, Agreement Could Rise to $200m",
-        "- 2026-11-30 · Bloomberg.com: Watch Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
-        "- 2026-11-30 · Business News Nigeria: Dangote Refinery: 26 investors snap up 72.07% as big capital chases IPO",
-        "- 2026-11-30 · Businessfront: Dangote refinery expands IPO offering by 30% as 3.7 million investors demand shares ahead of Dec 1 listing",
-        "- 2026-11-30 · Business Post Nigeria: CSCS Upgrades Technology to Accommodate 3.7m Dangote Refinery IPO Subscribers",
-        "- 2026-11-30 · TheCable: Dangote refinery raises N2.7trn from IPO, offer oversubscribed by 271%",
-        "- 2026-11-30 · Premium Times Nigeria: Dangote Refinery completes allotment of 5.3 billion IPO shares worth N2.8 trillion",
-        "- 2026-11-30 · GBC Ghana Online: Dangote Refinery raises US$2.05bn in Africa’s biggest IPO",
-        "- 2026-11-30 · TheCable: CrediCorp summit, Dangote refinery listing… business updates to track this week"
+        "- 2026-12-01 · Business News Nigeria: Dangote Refinery boosts NGX retail base by historic 136%",
+        "- 2026-12-01 · THISDAYLIVE: Dangote Refinery Signs $60m Products Supply Deal with Democratic Republic of Congo",
+        "- 2026-12-01 · THISDAYLIVE: Dangote Refinery Begins Trading on NGX Today, Raises $2bn from IPO",
+        "- 2026-12-01 · The Guardian Nigeria News: Dangote Refinery allots 5.33 billion shares to 3.69m investors",
+        "- 2026-12-01 · Pulse Kenya: How Kenyan Investors Stand to Benefit After Pumping Sh8.4 Billion Into Dangote Refinery",
+        "- 2026-12-01 · Punch Newspapers: CSCS showcases technology backing Dangote Refinery’s N1bn IPO",
+        "- 2026-12-01 · National Accord Newspaper: Dangote Refinery records N5.85tn subscription as nearly 3.7 million investors buy into historic public offer",
+        "- 2026-12-01 · Daily Trust: Dangote Refinery lists on NGX, IPO oversubscribed by 272% as 3.7m Investors Apply",
+        "- 2026-12-01 · The Gazelle News: Ahead of NGX Share Listing, Dangote Refinery Reduces Petrol Price Again",
+        "- 2026-11-30 · Semafor: Nigeria’s Dangote Refinery raises more than $2B",
+        "- 2026-11-30 · Crude Oil Prices Today | OilPrice.com: Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
+        "- 2026-11-30 · Energy Intelligence: Dangote Refinery Supersizes Africa's Biggest IPO",
+        "- 2026-11-30 · IntelliNews: Nigeria’s Dangote refinery raises $2.05bn in IPO billed as Africa’s largest, ahead of December 1 listing",
+        "- 2026-11-30 · Briefs Finance: Dangote Refinery Lists Across Africa After Record Demand",
+        "- 2026-11-30 · OkayAfrica: DR Congo cobalt export ban takes effect as Dangote refinery raises $2.05 billion"
       ]
     },
     {
@@ -117,63 +119,49 @@
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-11-30 · VOV World: Tensions rise at Red Sea ports and Strait of Hormuz",
-        "- 2026-11-30 · Türkiye Today: Houthi strike leaves visible damage at Saudi Arabia's Ras Tanura refinery: Report",
-        "- 2026-11-30 · The Express Tribune: Houthis report strike on Red Sea port of Mokha near Bab el-Mandeb",
-        "- 2026-11-30 · Pars Today: Yemen: Red Sea safe for all ships except those of Saudi Arabia",
-        "- 2026-11-29 · خبرگزاری صدای افغان(آوا): Yemeni Armed Forces Advance Along the Bab al-Mandab Coast",
-        "- 2026-11-29 · Business Standard: Houthis warn Saudi ports of retaliation after reported attack on Ras Isa"
+        "- 2026-11-30 · Seatrade Maritime News: Four vessels hit in Hormuz as Houthis threaten Saudi ports",
+        "- 2026-11-30 · StreetInsider: Saudi Aramco head highlights supply recovery despite threat of Houthi attacks",
+        "- 2026-11-29 · France 24: The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
+        "- 2026-11-29 · Business Standard: Houthis warn Saudi ports of retaliation after reported attack on Ras Isa",
+        "- 2026-11-29 · Business Upturn: Saudi-Houthi tensions escalate as Iran reports tanker fire in Strait of Hormuz",
+        "- 2026-11-28 · albawaba.net: One killed in Houthi strikes on Saudi Aramco refinery in Jazan <https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177>"
       ]
     },
     {
-      "ref": "refinery/us-california-el-segundo",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-11-30 · Quantum Commodity Intelligence: Chevron flares at El Segundo refinery after California quakes",
-        "- 2026-11-30 · marketscreener.com: Chevron El Segundo refinery experiences flaring after earthquake, local media report",
-        "- 2026-11-28 · Al Arabiya English: Controlled safety flaring at Chevron's El Segundo refinery sends flames"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-11-30 · NewzTodays: Qatar LNG Output Falls Short Amid Rising Winter Gas Demand",
-        "- 2026-11-30 · Kalkine: What Does the 20-Year QatarEnergy LNG Agreement Mean for Woodside Energy Group Ltd (ASX:WDS) and Louisiana LNG?"
-      ]
-    },
-    {
-      "ref": "pipeline/trans-adriatic",
+      "ref": "pipeline/nord-stream-1",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-11-30 · Al Jazeera: Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-        "- 2026-11-27 · CediRates: After Nigeria’s landmark IPO, Dangote refinery targets listing on Africa’s biggest stock exchange to tap $331 billion pension fund market"
+        "- 2026-11-30 · UNITED24 Media: Germany’s Far-Right AfD Wants Nord Stream Back Online Immediately Despite Russia’s War on Ukraine"
       ]
     },
     {
-      "ref": "refinery/sa-ras-tanura",
+      "ref": "terminal/ras-tanura",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset",
-      "draft": {
-        "action": "new_disruption",
-        "disruptionId": "",
-        "url": "https://www.turkiyetoday.com/region/houthi-strike-leaves-visible-damage-at-saudi-arabias-ras-tanura-refinery-report-3233535",
-        "publisher": "Türkiye Today",
-        "quote": "S atellite images taken on Nov. 27 appear to show damage at Saudi Arabia's Ras Tanura oil refinery after an attack claimed by Yemen's Iran-backed Houthis on Nov. 25, according to satellite imagery analysis firm Soar Atlas.",
-        "cause": "conflict",
-        "startedAt": "2026-11-25",
-        "summary": "Satellite imagery analysis firm Soar Atlas says Sentinel images from Nov. 27 appear to show damage at the Ras Tanura refinery after a Houthi attack on Nov. 25. Earlier high-resolution images had suggested two tanks were damaged, which was not verified at the time. Saudi authorities have not commented, and the Houthis claimed the strike caused fires.",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
+      "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-11-30 · Türkiye Today: Houthi strike leaves visible damage at Saudi Arabia's Ras Tanura refinery: Report"
+        "- 2026-11-30 · Business Upturn: Saudi Arabia’s Ras Tanura Oil Loading Slowdown Raises New Questions for China-US Energy Trade and Global Supply Chains",
+        "- 2026-11-28 · Britannica: Ras Tanura | Oil Refinery, Port City, Eastern Province"
+      ]
+    },
+    {
+      "ref": "pipeline/east-west-crude",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-11-30 · ASHARQ AL-AWSAT English: Saudi Industries Safeguard Energy Infrastructure, Accelerate East-West Pipeline Recovery"
+      ]
+    },
+    {
+      "ref": "pipeline/tanap",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-11-30 · Caspian Post: Azerbaijan's Gas Exports Via TANAP Surpass 106 BCM"
       ]
     }
   ]

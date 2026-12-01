@@ -315,6 +315,10 @@
     "file": "favicons/businessfront.com.webp",
     "checkedAt": "2026-11-10"
   },
+  "businessinsider.com": {
+    "file": "favicons/businessinsider.com.png",
+    "checkedAt": "2026-12-01"
+  },
   "businessinsurance.com": {
     "file": "favicons/businessinsurance.com.png",
     "checkedAt": "2026-11-13"
@@ -1319,6 +1323,10 @@
     "file": "favicons/kuwaittimes.com.ico",
     "checkedAt": "2026-11-21"
   },
+  "kvoa.com": {
+    "file": "favicons/kvoa.com.ico",
+    "checkedAt": "2026-12-01"
+  },
   "kyivindependent.com": {
     "file": "favicons/kyivindependent.com.png",
     "checkedAt": "2026-11-27"
@@ -1583,6 +1591,10 @@
     "file": "favicons/nashaniva.com.png",
     "checkedAt": "2026-11-28"
   },
+  "nationalaccordnewspaper.com": {
+    "file": "favicons/nationalaccordnewspaper.com.png",
+    "checkedAt": "2026-12-01"
+  },
   "nationalheraldindia.com": {
     "file": "favicons/nationalheraldindia.com.png",
     "checkedAt": "2026-11-08"
@@ -1675,6 +1687,10 @@
     "file": "favicons/news24.com.png",
     "checkedAt": "2026-11-11"
   },
+  "news24.com.au": {
+    "file": "favicons/news24.com.au.ico",
+    "checkedAt": "2026-12-01"
+  },
   "newsbytesapp.com": {
     "file": "favicons/newsbytesapp.com.png",
     "checkedAt": "2026-11-09"
@@ -1746,6 +1762,10 @@
   "nigeriastartupact.ng": {
     "file": "favicons/nigeriastartupact.ng.webp",
     "checkedAt": "2026-11-30"
+  },
+  "northplattepost.com": {
+    "file": "favicons/northplattepost.com.ico",
+    "checkedAt": "2026-12-01"
   },
   "noticiasambientales.com": {
     "file": null,
@@ -1885,7 +1905,7 @@
   },
   "porttechnology.org": {
     "file": null,
-    "checkedAt": "2026-11-16"
+    "checkedAt": "2026-12-01"
   },
   "postregister.com": {
     "file": "favicons/postregister.com.png",
@@ -1910,6 +1930,10 @@
   "proshare.co": {
     "file": null,
     "checkedAt": "2026-11-21"
+  },
+  "pulse.co.ke": {
+    "file": "favicons/pulse.co.ke.ico",
+    "checkedAt": "2026-12-01"
   },
   "punchng.com": {
     "file": "favicons/punchng.com.webp",
@@ -2470,6 +2494,10 @@
   "ukrmedia.news": {
     "file": "favicons/ukrmedia.news.jpg",
     "checkedAt": "2026-11-07"
+  },
+  "unescap.org": {
+    "file": "favicons/unescap.org.ico",
+    "checkedAt": "2026-12-01"
   },
   "united24media.com": {
     "file": "favicons/united24media.com.png",
