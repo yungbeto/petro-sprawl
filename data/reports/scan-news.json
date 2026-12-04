@@ -1,61 +1,95 @@
 {
-  "recordedAt": "2026-12-04T15:04:46.907Z",
+  "recordedAt": "2026-12-04T22:48:19.135Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
+      "requests": 15,
+      "failed": 51,
       "articles": 0,
       "errors": [
-        "fetch failed",
-        "fetch failed",
-        "fetch failed"
-      ]
-    },
-    "google-news": {
-      "requests": 59,
-      "failed": 2,
-      "articles": 587,
-      "errors": [
+        "answered 429",
+        "answered 429",
+        "answered 429",
         "answered 429",
         "answered 429"
       ]
+    },
+    "google-news": {
+      "requests": 54,
+      "failed": 0,
+      "articles": 877,
+      "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
     "lastOk": "2026-12-04"
   },
-  "stories": 18,
+  "stories": 22,
   "candidates": 8,
   "usage": {
-    "input": 71300,
-    "output": 2091,
+    "input": 77731,
+    "output": 4010,
     "searches": 4
   },
-  "estimatedCostUsd": 0.048,
+  "estimatedCostUsd": 0.05,
   "results": [
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "committed",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://aa.com.tr/en/middle-east/iran-says-3-oil-tankers-exploded-in-strait-of-hormuz-after-striking-naval-mines/4147668",
+        "publisher": "Anadolu Ajansı",
+        "quote": "three oil tankers exploded and caught fire after striking naval mines in the Strait of Hormuz overnight",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      },
+      "headlines": [
+        "- 2026-12-04 · Al Jazeera: Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+        "- 2026-12-04 · Anadolu Ajansı: Iran says 3 oil tankers exploded in Strait of Hormuz after striking naval mines",
+        "- 2026-12-04 · Stars and Stripes: US forces destroy mine-laying drone boat in Strait of Hormuz",
+        "- 2026-12-04 · Middle East Eye: US hits second Iranian sea drone this week attempting to mine Hormuz",
+        "- 2026-12-04 · Arab News: US forces strike Iranian sea drone laying mines in Hormuz",
+        "- 2026-12-04 · gCaptain: U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
+        "- 2026-12-04 · The American Conservative: Iran War Day 280: Tehran ‘Ready for Dialogue’ Amid Hormuz Hostilities",
+        "- 2026-12-04 · KATV: US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM",
+        "- 2026-12-04 · Crude Oil Prices Today | OilPrice.com: Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+        "- 2026-12-04 · Reuters: BP uses US shale strategy to lift Oman gas output to record amid Hormuz crisis",
+        "- 2026-12-04 · Al Jazeera: Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+        "- 2026-12-04 · Anadolu Ajansı: Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz",
+        "- 2026-12-04 · CBS News: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+        "- 2026-12-04 · Crude Oil Prices Today | OilPrice.com: Iran Claims Three More Tankers Hit Mines in Hormuz",
+        "- 2026-12-04 · TelegraphHerald.com: Iran War Strait of Hormuz"
+      ]
+    },
     {
       "ref": "refinery/ng-dangote",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-04 · Businessfront: Dangote refinery: Zimbabwean investors secure $1.24 million in shares through Botswana stock",
-        "- 2026-12-04 · Business Insider Africa: Dangote refinery becomes Africa's most valuable company with a $48 billion IPO valuation, surpassing South Africa's Gold Fields and major banks",
-        "- 2026-12-04 · TradingView: Dangote Refinery Announces Names Of Board Members After Admission To Nigerian Exchange",
-        "- 2026-12-04 · Pumps Africa Magazine: Dangote Refinery signs US $60M DR Congo fuel supply deal",
-        "- 2026-12-04 · Renaissance Capital: IPO News - Dangote Refinery’s blockbuster IPO caps a record year for Africa-linked listings",
-        "- 2026-12-04 · Business News Nigeria: Dangote Refinery shares lose 23% from debut peak, near IPO price",
-        "- 2026-12-04 · Arise News: Owoturo: Dangote Refinery IPO Is ‘Fundamentally Game-Changing’ For Nigerian Capital Market",
-        "- 2026-12-04 · Tekedia: Dangote Refinery Shares Slide Towards IPO Price, Reigniting Questions Over $48bn Valuation",
-        "- 2026-12-04 · Business News Nigeria: Dangote Refinery to join MSCI global standard index two weeks after listing",
-        "- 2026-12-04 · Business News Nigeria: Dangote refinery unveils board with NNPC, Shell, McKinsey executives",
-        "- 2026-12-04 · Business News Nigeria: Dangote Refinery’s N30.7trn revenue nears FG’s full-year target",
-        "- 2026-12-04 · 3News: Ghana's stock market overtakes Nigeria's as Dangote refinery shares slump",
-        "- 2026-12-03 · Business News Nigeria: Dangote Refinery restructures $6bn debt as long-term borrowing replaces short-term loans",
-        "- 2026-12-03 · Proshare: Dangote Refinery IPO: Project Verdant Prospectus, Offer Details and Key Financial Highlights",
-        "- 2026-12-03 · Proshare: Weighing the Dangote Refinery IPO Extension Against the Evidence on Record"
+        "- 2026-12-04 · CNBC Africa: Dangote Refinery listing: What next for Nigerian equities?",
+        "- 2026-12-04 · Real Broadcasting Network: Dangote Refinery Beats Global Giants, Wins 2026 Global Energy Award",
+        "- 2026-12-04 · Business News Nigeria: Dangote Refinery shares rebound to N601 after falling to near-IPO price",
+        "- 2026-12-04 · MarketForces Africa: Dangote Refinery To Join MSCI Index On December 15",
+        "- 2026-12-04 · Financial Nigeria: Dangote Refinery confirms post-listing board following NGX debut",
+        "- 2026-12-04 · Premium Times Nigeria: Dangote Refinery unveils 10-member board after NGX listing",
+        "- 2026-12-04 · TheCable: Dangote refinery to join Anthropic, Saudi Aramco on MSCI global standard indexes",
+        "- 2026-12-04 · Business News Nigeria: Dangote Refinery’s traded value outpaces nine stocks combined on NGX",
+        "- 2026-12-04 · Business News Nigeria: Dangote refinery wins global downstream energy award",
+        "- 2026-12-04 · Dabafinance: Dangote Refinery to Join MSCI Global Index After NGX Listing",
+        "- 2026-12-04 · Channels Television: Dangote Refinery Set To Join MSCI Global Standard Indexes",
+        "- 2026-12-04 · Punch Newspapers: FULL LIST: Dangote Refinery unveils 10 board members",
+        "- 2026-12-04 · Proshare: Dangote Refinery Beats Global Giants to Win 2026 Platts Downstream Energy Award",
+        "- 2026-12-04 · شبكة تواصل الإخبارية: Dangote Refinery names Aliko Dangote board chairman, unveils 10-member board [Full List]",
+        "- 2026-12-04 · Proshare: Dangote Refinery Share Price Rebounds Ahead of December 15 MSCI Global Standard Index Inclusion"
       ]
     },
     {
@@ -63,28 +97,10 @@
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-12-04 · Lloyd's List: Red Sea transits hit post-crisis highs as container lines return despite Houthi port threat",
-        "- 2026-12-04 · Arab News PK: Pakistan calls for protection of ships, seafarers amid US-Iran tensions, Houthi attacks"
-      ]
-    },
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-04 · TradeWinds News: Vital Baltic chokepoint could become ‘Hormuz Strait’ for Russian ships, Estonian PM warns",
-        "- 2026-12-01 · EnergyNow.com: Bypass the Strait of Hormuz? Why That’s Not So Easy"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-04 · Oil & Gas Middle East: QatarEnergy LNG carriers Al Mazrooah and Qaffal named, completing a 12-ship K Line venture series",
-        "- 2026-12-04 · Gulf Daily News (Bahrain): Qatar Business: QatarEnergy LNG fleet expansion advances with naming of two new carriers"
+        "- 2026-12-04 · Dosya Haber: Houthi Strikes Threaten Saudi Oil Terminals and Red Sea Shipping",
+        "- 2026-12-04 · The Jamestown Foundation: Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait",
+        "- 2026-12-04 · Quantum Commodity Intelligence: UKMTO reports tanker on fire, Houthis claim Saudi E-W pipeline hit",
+        "- 2026-12-02 · EnergyNow.com: Houthis Say They Targeted Saudi East-West Oil Transport"
       ]
     },
     {
@@ -93,17 +109,7 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-04 · ESA: Nord Stream gas leak emissions modelled"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130598-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-04 · Oil & Gas Middle East: QatarEnergy LNG carriers Al Mazrooah and Qaffal named, completing a 12-ship K Line venture series",
-        "- 2026-12-04 · Gulf Daily News (Bahrain): Qatar Business: QatarEnergy LNG fleet expansion advances with naming of two new carriers"
+        "- 2026-12-03 · Harici: Pipeline schematics found on Nord Stream suspect’s phone"
       ]
     },
     {
@@ -111,7 +117,26 @@
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-12-04 · TradingView: Russian oil shipments face longest delays in Turkish Straits since January, sources say"
+        "- 2026-12-04 · Baird Maritime: Tanker bottlenecks in the Turkish Straits push up Russian oil export costs",
+        "- 2026-12-04 · Wisevoter: Russian Crude Tanker Delays Hit Turkish Straits Hard"
+      ]
+    },
+    {
+      "ref": "pipeline/nord-stream-2",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-04 · oEnergetice.cz: Nord Stream 2 pipeline agreed in 2015, criticized by a number of countries"
+      ]
+    },
+    {
+      "ref": "pipeline/turkstream",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-04 · Yeni Şafak English: By end of 2019 TurkStream will be operational: Gazprom"
       ]
     },
     {
@@ -120,7 +145,7 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-04 · Middle East Eye: Crew injuries as ship catches fire off UAE's Fujairah"
+        "- 2026-12-04 · DNE Africa: Hormuz tanker fire off UAE’s Fujairah injures crew, Iran reports blast"
       ]
     }
   ]

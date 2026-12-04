@@ -411,6 +411,10 @@
     "file": "favicons/channelnewsasia.com.ico",
     "checkedAt": "2026-11-14"
   },
+  "channelstv.com": {
+    "file": "favicons/channelstv.com.png",
+    "checkedAt": "2026-12-04"
+  },
   "chemanalyst.com": {
     "file": null,
     "checkedAt": "2026-11-27"
@@ -446,6 +450,10 @@
   "cnbc.com": {
     "file": null,
     "checkedAt": "2026-11-29"
+  },
+  "cnbcafrica.com": {
+    "file": "favicons/cnbcafrica.com.ico",
+    "checkedAt": "2026-12-04"
   },
   "cnbctv18.com": {
     "file": "favicons/cnbctv18.com.ico",
@@ -606,6 +614,10 @@
   "donga.com": {
     "file": "favicons/donga.com.ico",
     "checkedAt": "2026-11-06"
+  },
+  "dosyahaber.com": {
+    "file": "favicons/dosyahaber.com.png",
+    "checkedAt": "2026-12-04"
   },
   "dubaieye1038.com": {
     "file": "favicons/dubaieye1038.com.png",
@@ -883,6 +895,10 @@
     "file": "favicons/financefeeds.com.png",
     "checkedAt": "2026-11-25"
   },
+  "financialnigeria.com": {
+    "file": "favicons/financialnigeria.com.png",
+    "checkedAt": "2026-12-04"
+  },
   "financialwatchngr.com": {
     "file": "favicons/financialwatchngr.com.png",
     "checkedAt": "2026-11-29"
@@ -1099,6 +1115,10 @@
     "file": null,
     "checkedAt": "2026-11-15"
   },
+  "hydrocarbonprocessing.com": {
+    "file": "favicons/hydrocarbonprocessing.com.png",
+    "checkedAt": "2026-12-04"
+  },
   "i24news.tv": {
     "file": "favicons/i24news.tv.png",
     "checkedAt": "2026-11-08"
@@ -1286,6 +1306,10 @@
   "israelnationalnews.com": {
     "file": "favicons/israelnationalnews.com.png",
     "checkedAt": "2026-11-29"
+  },
+  "jamestown.org": {
+    "file": "favicons/jamestown.org.png",
+    "checkedAt": "2026-12-04"
   },
   "japantimes.co.jp": {
     "file": "favicons/japantimes.co.jp.ico",
@@ -2053,7 +2077,7 @@
   },
   "qazinform.com": {
     "file": null,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-04"
   },
   "qcintel.com": {
     "file": "favicons/qcintel.com.ico",
