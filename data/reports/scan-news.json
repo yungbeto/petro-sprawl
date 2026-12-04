@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-04T04:35:52.440Z",
+  "recordedAt": "2026-12-04T15:04:46.907Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -9,118 +9,72 @@
       "errors": [
         "fetch failed",
         "fetch failed",
-        "answered 429"
+        "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 53,
-      "failed": 0,
-      "articles": 854,
-      "errors": []
+      "requests": 59,
+      "failed": 2,
+      "articles": 587,
+      "errors": [
+        "answered 429",
+        "answered 429"
+      ]
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
     "lastOk": "2026-12-04"
   },
-  "stories": 21,
-  "candidates": 9,
+  "stories": 18,
+  "candidates": 8,
   "usage": {
-    "input": 98980,
-    "output": 6912,
-    "searches": 7
+    "input": 71300,
+    "output": 2091,
+    "searches": 4
   },
-  "estimatedCostUsd": 0.083,
+  "estimatedCostUsd": 0.048,
   "results": [
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "committed",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.bairdmaritime.com/security/incidents/glasgow-lng-carrier-hormuz-strike",
-        "publisher": "Baird Maritime",
-        "quote": "An unidentified projectile struck the Liberian-flagged LNG carrier Glasgow as she was leaving the Strait of Hormuz.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-02",
-        "eventText": "An unidentified projectile strikes the Liberian-flagged LNG carrier Glasgow as it leaves the Strait of Hormuz."
-      },
-      "headlines": [
-        "- 2026-12-04 · Baird Maritime: LNG carrier struck by projectile while leaving Strait of Hormuz",
-        "- 2026-12-04 · 巴士的報: US suffers greater losses around Hormuz than disclosed: NYT reports",
-        "- 2026-12-04 · nbc39.com: Tensions rise over reported Strait of Hormuz attacks",
-        "- 2026-12-04 · Modern Ghana: CNN visits the Strait of Hormuz to see the tankers seized by Iran",
-        "- 2026-12-04 · https://houseofsaud.com/: Houthis Claim Riyadh Airport And The Pipeline That Bypasses Hormuz",
-        "- 2026-12-04 · NewsCord: ‘Ghost ships’ litter Strait of Hormuz as crews flee vessels due to US blockade and Iranian attacks | The Independent coverage analysed",
-        "- 2026-12-04 · Iran International: UN Security Council members urge Iran to respect freedom of navigation through Hormuz",
-        "- 2026-12-04 · NDTV: Hormuz, Huang, US Senator's Name Among Most Mispronounced Words Of 2026",
-        "- 2026-12-04 · Devdiscourse: From Hormuz to Huang, the most mispronounced words of a difficult year",
-        "- 2026-12-04 · Anadolu Ajansı: Number of attacks on commercial vessels in and around the Strait of Hormuz reaches 150",
-        "- 2026-12-03 · Time Magazine: Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed",
-        "- 2026-12-03 · CNN: Inside Iranian fish market near Strait of Hormuz as war unfolds",
-        "- 2026-12-03 · Transport Topics: Oil prices ease as traders assess fighting over Hormuz",
-        "- 2026-12-03 · The Jerusalem Post: Strait of Hormuz fighting hits highest level since summer as US losses mount",
-        "- 2026-12-03 · The Times of Israel: US-Iran fighting around Hormuz said to reach highest intensity since summer"
-      ]
-    },
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "review",
-      "detail": "event 2026-12-02",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.bairdmaritime.com/security/incidents/glasgow-lng-carrier-hormuz-strike",
-        "publisher": "Baird Maritime",
-        "quote": "An unidentified projectile struck the Liberian-flagged LNG carrier Glasgow as she was leaving the Strait of Hormuz.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-02",
-        "eventText": "An unidentified projectile strikes the Liberian-flagged LNG carrier Glasgow as it leaves the Strait of Hormuz."
-      }
-    },
     {
       "ref": "refinery/ng-dangote",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-04 · THISDAYLIVE: Stock Market Drops by N34.04bn as Dangote Refinery Slides to N564.80",
-        "- 2026-12-04 · THISDAYLIVE: Dangote Refinery Shares Slide as Ghana Emerges Best-performing Stock Market",
-        "- 2026-12-03 · Reuters: Nigeria's Dangote refinery shares briefly fall back to near IPO price",
-        "- 2026-12-03 · CNBC Africa: Nigeria’s Dangote refinery shares slip to close to IPO price – stockbrokers and LSEG data",
-        "- 2026-12-03 · TradingView: Nigeria's Dangote refinery shares slip to close to IPO price - stockbrokers and LSEG data",
-        "- 2026-12-03 · PRESS Insider: Dangote refinery shares erase most debut gains after Nigeria’s $2 billion IPO",
-        "- 2026-12-03 · AfricaBrief: Zimbabwe Investors Secure Full Allocation In $2 Billion Dangote Refinery IPO",
-        "- 2026-12-03 · 21st CENTURY CHRONICLE: INFOGRAPHICS: Dangote Refinery hits N79 trillion, becomes Nigeria’s most valuable company",
-        "- 2026-12-03 · Business News Nigeria: Dangote Refinery nears IPO price level as stock sheds NGX debut gains",
-        "- 2026-12-03 · Business News Nigeria: Equatorial Guinea seeks Dangote refinery deal to process crude into fuels",
-        "- 2026-12-03 · Howl.Link: Dangote Refinery Shares Crash 10% After Record Debut | Westtrybe",
-        "- 2026-12-03 · marketscreener.com: Nigeria's Dangote refinery shares slip towards IPO price in early trades, LSEG data show",
-        "- 2026-12-03 · Business News Nigeria: Dangote Refinery proposes N16 dividend as shareholders eye January payout",
-        "- 2026-12-03 · Business News Nigeria: Nigeria Exchange rises 42% as Dangote Refinery listing widens lead over Morocco",
-        "- 2026-12-03 · Realnews Magazine: Dangote Refinery listing lifts NGX capitalisation by N70.67trn"
+        "- 2026-12-04 · Businessfront: Dangote refinery: Zimbabwean investors secure $1.24 million in shares through Botswana stock",
+        "- 2026-12-04 · Business Insider Africa: Dangote refinery becomes Africa's most valuable company with a $48 billion IPO valuation, surpassing South Africa's Gold Fields and major banks",
+        "- 2026-12-04 · TradingView: Dangote Refinery Announces Names Of Board Members After Admission To Nigerian Exchange",
+        "- 2026-12-04 · Pumps Africa Magazine: Dangote Refinery signs US $60M DR Congo fuel supply deal",
+        "- 2026-12-04 · Renaissance Capital: IPO News - Dangote Refinery’s blockbuster IPO caps a record year for Africa-linked listings",
+        "- 2026-12-04 · Business News Nigeria: Dangote Refinery shares lose 23% from debut peak, near IPO price",
+        "- 2026-12-04 · Arise News: Owoturo: Dangote Refinery IPO Is ‘Fundamentally Game-Changing’ For Nigerian Capital Market",
+        "- 2026-12-04 · Tekedia: Dangote Refinery Shares Slide Towards IPO Price, Reigniting Questions Over $48bn Valuation",
+        "- 2026-12-04 · Business News Nigeria: Dangote Refinery to join MSCI global standard index two weeks after listing",
+        "- 2026-12-04 · Business News Nigeria: Dangote refinery unveils board with NNPC, Shell, McKinsey executives",
+        "- 2026-12-04 · Business News Nigeria: Dangote Refinery’s N30.7trn revenue nears FG’s full-year target",
+        "- 2026-12-04 · 3News: Ghana's stock market overtakes Nigeria's as Dangote refinery shares slump",
+        "- 2026-12-03 · Business News Nigeria: Dangote Refinery restructures $6bn debt as long-term borrowing replaces short-term loans",
+        "- 2026-12-03 · Proshare: Dangote Refinery IPO: Project Verdant Prospectus, Offer Details and Key Financial Highlights",
+        "- 2026-12-03 · Proshare: Weighing the Dangote Refinery IPO Extension Against the Evidence on Record"
       ]
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
+      "headlines": [
+        "- 2026-12-04 · Lloyd's List: Red Sea transits hit post-crisis highs as container lines return despite Houthi port threat",
+        "- 2026-12-04 · Arab News PK: Pakistan calls for protection of ships, seafarers amid US-Iran tensions, Houthi attacks"
+      ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-04 · https://houseofsaud.com/: Houthis Claim Riyadh Airport And The Pipeline That Bypasses Hormuz",
-        "- 2026-12-03 · 8AM Media: Guterres Warns of Disruptions to Shipping Through the Strait of Hormuz and Bab el-Mandeb | Hasht-e Subh",
-        "- 2026-12-03 · Raksha Anirveda: The Chokepoint India Cannot Ignore: Why Bab-el-Mandeb Matters for Economic Security",
-        "- 2026-12-03 · TradeWinds News: QatarEnergy LNG carriers set to pass in re-pioneering of Red Sea routing",
-        "- 2026-12-03 · Newsquawk: Yemen's Houthis say they attacked King Khalid International Airport and a sensitive target in the Saudi capital Riyadh, as well as a pumping station on the Saudi East-West oil pipeline and Al-Shaqiq power station in Saudi Arabia",
-        "- 2026-12-02 · EnergyNow.com: Why Iranian, Houthi Threats to Red Sea Shipping Matter More For Oil Now"
+        "- 2026-12-04 · TradeWinds News: Vital Baltic chokepoint could become ‘Hormuz Strait’ for Russian ships, Estonian PM warns",
+        "- 2026-12-01 · EnergyNow.com: Bypass the Strait of Hormuz? Why That’s Not So Easy"
       ]
     },
     {
@@ -129,30 +83,8 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-03 · Daily Beirut: Beirut-Doha Talks Accelerate Qatar LNG Import Project",
-        "- 2026-12-03 · TradeWinds News: QatarEnergy LNG carriers set to pass in re-pioneering of Red Sea routing",
-        "- 2026-12-03 · Zawya: QatarEnergy LNG fleet expansion advances with naming of two new carriers",
-        "- 2026-12-03 · Portnews: Final two of 12 QatarEnergy LNG carriers named at South Korean shipyard"
-      ]
-    },
-    {
-      "ref": "refinery/us-california-el-segundo",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-11-28 · FOX One: Watch Smoke seen rising from Chevron El Segundo refinery after Los Angeles-area earthquake - FWX",
-        "- 2026-11-28 · AOL.com: Magnitude 5.0 earthquake rattles Los Angeles area as smoke rises from El Segundo refinery"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130598-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-03 · TradeWinds News: QatarEnergy LNG carriers set to pass in re-pioneering of Red Sea routing",
-        "- 2026-12-03 · Zawya: QatarEnergy LNG fleet expansion advances with naming of two new carriers",
-        "- 2026-12-03 · Portnews: Final two of 12 QatarEnergy LNG carriers named at South Korean shipyard"
+        "- 2026-12-04 · Oil & Gas Middle East: QatarEnergy LNG carriers Al Mazrooah and Qaffal named, completing a 12-ship K Line venture series",
+        "- 2026-12-04 · Gulf Daily News (Bahrain): Qatar Business: QatarEnergy LNG fleet expansion advances with naming of two new carriers"
       ]
     },
     {
@@ -161,69 +93,35 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-03 · Anadolu Ajansı: Baltic maps found on phone of Nord Stream suspect: Report",
-        "- 2026-12-03 · Insurance Business: Howden launches cover as Nord Stream ruling exposes infrastructure gap",
-        "- 2026-12-03 · Operativ Məlumat Mərkəzi: Baltic pipeline maps found on phone linked to Nord Stream suspect, report says",
-        "- 2026-12-03 · Türkiye Today: Baltic maps and pipeline routes found on phone of Nord Stream suspect, trial hears",
-        "- 2026-12-03 · Dan: Dan's investigation into a possible US-Russian energy deal: Taking over Nord Stream – a condition for peace in Ukraine?"
+        "- 2026-12-04 · ESA: Nord Stream gas leak emissions modelled"
       ]
-    },
-    {
-      "ref": "pipeline/cpc",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-03 · marketscreener.com: Caspian Pipeline Consortium ships 62.5 mln tons of oil year to date",
-        "- 2026-12-03 · Energy Intelligence: Lukoil to Keep Caspian Pipeline Stake, Eyes Global Comeback"
-      ]
-    },
-    {
-      "ref": "terminal/corpus-christi",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-02 · Yahoo: Port of Corpus Christi spreads holiday cheer with tree giveaway"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://unbiasedheadlines.com/article/qatars-lng-exports-rebound-to-about-half-of-prewar-levels-as-force-majeure-stays",
-        "publisher": "Unbiased Headlines",
-        "quote": "Qatar is shipping about 1.4 LNG cargoes a day from Ras Laffan in November, its best pace since the war began, but that is still roughly half of prewar volume and QatarEnergy's force majeure remains in effect.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
     },
     {
       "ref": "lng/gem-t100000130598-export",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "quote not found on the page; page is older than 14 days",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-south-2026-war",
-        "url": "https://www.upstreamonline.com/lng/qatarenergy-loses-lng-deal-due-to-force-majeure/2-1-2072589?zephr_sso_ott=zWXCyG",
-        "publisher": "Upstream",
-        "quote": "QatarEnergy has lost a long-term liquefied natural gas supply contract due to the ongoing force majeure on deliveries.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-04 · Oil & Gas Middle East: QatarEnergy LNG carriers Al Mazrooah and Qaffal named, completing a 12-ship K Line venture series",
+        "- 2026-12-04 · Gulf Daily News (Bahrain): Qatar Business: QatarEnergy LNG fleet expansion advances with naming of two new carriers"
+      ]
+    },
+    {
+      "ref": "chokepoint/turkish",
+      "kind": "story",
+      "outcome": "nothing",
+      "headlines": [
+        "- 2026-12-04 · TradingView: Russian oil shipments face longest delays in Turkish Straits since January, sources say"
+      ]
+    },
+    {
+      "ref": "terminal/fujairah",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-04 · Middle East Eye: Crew injuries as ship catches fire off UAE's Fujairah"
+      ]
     }
   ]
 }

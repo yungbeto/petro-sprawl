@@ -7,6 +7,10 @@
     "file": "favicons/21stcenturychronicle.com.png",
     "checkedAt": "2026-11-09"
   },
+  "3news.com": {
+    "file": "favicons/3news.com.ico",
+    "checkedAt": "2026-12-04"
+  },
   "8am.media": {
     "file": "favicons/8am.media.jpg",
     "checkedAt": "2026-11-30"
@@ -974,6 +978,10 @@
   "gcaptain.com": {
     "file": "favicons/gcaptain.com.jpg",
     "checkedAt": "2026-11-10"
+  },
+  "gdnonline.com": {
+    "file": "favicons/gdnonline.com.png",
+    "checkedAt": "2026-12-04"
   },
   "ghanaweb.com": {
     "file": "favicons/ghanaweb.com.ico",
@@ -2035,6 +2043,10 @@
     "file": "favicons/pulse.ng.ico",
     "checkedAt": "2026-12-04"
   },
+  "pumps-africa.com": {
+    "file": "favicons/pumps-africa.com.png",
+    "checkedAt": "2026-12-04"
+  },
   "punchng.com": {
     "file": "favicons/punchng.com.webp",
     "checkedAt": "2026-11-12"
@@ -2086,6 +2098,10 @@
   "rediff.com": {
     "file": "favicons/rediff.com.ico",
     "checkedAt": "2026-11-21"
+  },
+  "renaissancecapital.com": {
+    "file": "favicons/renaissancecapital.com.ico",
+    "checkedAt": "2026-12-04"
   },
   "report.az": {
     "file": null,
