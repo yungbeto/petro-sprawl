@@ -1,4 +1,8 @@
 {
+  "13newsnow.com": {
+    "file": "favicons/13newsnow.com.ico",
+    "checkedAt": "2026-12-05"
+  },
   "1tv.ge": {
     "file": null,
     "checkedAt": "2026-11-09"
@@ -6,6 +10,10 @@
   "21stcenturychronicle.com": {
     "file": "favicons/21stcenturychronicle.com.png",
     "checkedAt": "2026-11-09"
+  },
+  "2news.com": {
+    "file": "favicons/2news.com.ico",
+    "checkedAt": "2026-12-05"
   },
   "3news.com": {
     "file": "favicons/3news.com.ico",
@@ -169,7 +177,7 @@
   },
   "asabametro.com": {
     "file": null,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-05"
   },
   "asia.nikkei.com": {
     "file": "favicons/asia.nikkei.com.png",
@@ -202,6 +210,10 @@
   "awazthevoice.in": {
     "file": "favicons/awazthevoice.in.png",
     "checkedAt": "2026-11-28"
+  },
+  "axios.com": {
+    "file": "favicons/axios.com.ico",
+    "checkedAt": "2026-12-05"
   },
   "azernews.az": {
     "file": "favicons/azernews.az.png",
@@ -438,6 +450,10 @@
   "chronicle.ng": {
     "file": "favicons/chronicle.ng.jpg",
     "checkedAt": "2026-11-09"
+  },
+  "citizensvoice.com": {
+    "file": "favicons/citizensvoice.com.png",
+    "checkedAt": "2026-12-05"
   },
   "climatechangenews.com": {
     "file": null,
@@ -999,6 +1015,10 @@
     "file": "favicons/gdnonline.com.png",
     "checkedAt": "2026-12-04"
   },
+  "geo.tv": {
+    "file": "favicons/geo.tv.png",
+    "checkedAt": "2026-12-05"
+  },
   "ghanaweb.com": {
     "file": "favicons/ghanaweb.com.ico",
     "checkedAt": "2026-11-24"
@@ -1243,6 +1263,10 @@
     "file": null,
     "checkedAt": "2026-11-24"
   },
+  "interestingengineering.com": {
+    "file": "favicons/interestingengineering.com.png",
+    "checkedAt": "2026-12-05"
+  },
   "internationalfinance.com": {
     "file": "favicons/internationalfinance.com.png",
     "checkedAt": "2026-11-27"
@@ -1294,6 +1318,10 @@
   "irregularwarfare.org": {
     "file": "favicons/irregularwarfare.org.png",
     "checkedAt": "2026-11-16"
+  },
+  "islamtimes.com": {
+    "file": "favicons/islamtimes.com.ico",
+    "checkedAt": "2026-12-05"
   },
   "israeldefense.co.il": {
     "file": "favicons/israeldefense.co.il.ico",
@@ -1391,6 +1419,10 @@
     "file": null,
     "checkedAt": "2026-11-14"
   },
+  "kplctv.com": {
+    "file": "favicons/kplctv.com.png",
+    "checkedAt": "2026-12-05"
+  },
   "kristv.com": {
     "file": "favicons/kristv.com.png",
     "checkedAt": "2026-11-06"
@@ -1438,6 +1470,10 @@
   "latintimes.com": {
     "file": "favicons/latintimes.com.png",
     "checkedAt": "2026-11-28"
+  },
+  "lavocedinewyork.com": {
+    "file": null,
+    "checkedAt": "2026-12-05"
   },
   "law360.com": {
     "file": "favicons/law360.com.png",
@@ -1730,6 +1766,10 @@
   "nbcnews.com": {
     "file": "favicons/nbcnews.com.png",
     "checkedAt": "2026-11-17"
+  },
+  "nbcwashington.com": {
+    "file": "favicons/nbcwashington.com.png",
+    "checkedAt": "2026-12-05"
   },
   "ndtv.com": {
     "file": "favicons/ndtv.com.ico",
@@ -2371,6 +2411,10 @@
     "file": null,
     "checkedAt": "2026-11-23"
   },
+  "theaviationist.com": {
+    "file": "favicons/theaviationist.com.ico",
+    "checkedAt": "2026-12-05"
+  },
   "thebossnewspapers.com": {
     "file": null,
     "checkedAt": "2026-11-29"
@@ -2643,6 +2687,10 @@
     "file": null,
     "checkedAt": "2026-11-26"
   },
+  "twz.com": {
+    "file": "favicons/twz.com.png",
+    "checkedAt": "2026-12-05"
+  },
   "ua.news": {
     "file": "favicons/ua.news.ico",
     "checkedAt": "2026-11-06"
@@ -2727,9 +2775,17 @@
     "file": "favicons/washingtonexaminer.com.webp",
     "checkedAt": "2026-11-07"
   },
+  "wavy.com": {
+    "file": "favicons/wavy.com.ico",
+    "checkedAt": "2026-12-05"
+  },
   "westernpost.ng": {
     "file": null,
     "checkedAt": "2026-11-18"
+  },
+  "whas11.com": {
+    "file": "favicons/whas11.com.png",
+    "checkedAt": "2026-12-05"
   },
   "winknews.com": {
     "file": "favicons/winknews.com.ico",
@@ -2763,13 +2819,25 @@
     "file": "favicons/worldoil.com.png",
     "checkedAt": "2026-11-20"
   },
+  "wqad.com": {
+    "file": "favicons/wqad.com.png",
+    "checkedAt": "2026-12-05"
+  },
   "wral.com": {
     "file": "favicons/wral.com.png",
     "checkedAt": "2026-11-24"
   },
+  "wsaz.com": {
+    "file": "favicons/wsaz.com.png",
+    "checkedAt": "2026-12-05"
+  },
   "wsj.com": {
     "file": "favicons/wsj.com.ico",
     "checkedAt": "2026-11-07"
+  },
+  "wsmv.com": {
+    "file": "favicons/wsmv.com.png",
+    "checkedAt": "2026-12-05"
   },
   "www3.nhk.or.jp": {
     "file": "favicons/www3.nhk.or.jp.png",
