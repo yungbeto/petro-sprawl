@@ -343,6 +343,10 @@
     "file": "favicons/business-standard.com.png",
     "checkedAt": "2026-11-12"
   },
+  "businessamlive.com": {
+    "file": "favicons/businessamlive.com.png",
+    "checkedAt": "2026-12-05"
+  },
   "businessday.ng": {
     "file": "favicons/businessday.ng.jpg",
     "checkedAt": "2026-11-09"
@@ -646,6 +650,10 @@
   "eastasiaforum.org": {
     "file": null,
     "checkedAt": "2026-11-29"
+  },
+  "easternherald.com": {
+    "file": "favicons/easternherald.com.ico",
+    "checkedAt": "2026-12-05"
   },
   "eastleighvoice.co.ke": {
     "file": null,
@@ -1887,6 +1895,10 @@
     "file": "favicons/newtelegraphng.com.png",
     "checkedAt": "2026-11-27"
   },
+  "newzimbabwe.com": {
+    "file": null,
+    "checkedAt": "2026-12-05"
+  },
   "newztodays.com": {
     "file": "favicons/newztodays.com.png",
     "checkedAt": "2026-11-14"
@@ -2339,6 +2351,10 @@
     "file": "favicons/streetinsider.com.ico",
     "checkedAt": "2026-11-16"
   },
+  "stripes.com": {
+    "file": "favicons/stripes.com.ico",
+    "checkedAt": "2026-12-05"
+  },
   "subscription.ukrweekly.com": {
     "file": "favicons/subscription.ukrweekly.com.png",
     "checkedAt": "2026-11-13"
@@ -2462,6 +2478,10 @@
   "thegazellenews.com": {
     "file": "favicons/thegazellenews.com.jpg",
     "checkedAt": "2026-11-16"
+  },
+  "theglobeandmail.com": {
+    "file": "favicons/theglobeandmail.com.png",
+    "checkedAt": "2026-12-05"
   },
   "theguardian.com": {
     "file": "favicons/theguardian.com.ico",
@@ -2646,6 +2666,10 @@
   "trend.az": {
     "file": "favicons/trend.az.png",
     "checkedAt": "2026-11-08"
+  },
+  "trendsnafrica.com": {
+    "file": "favicons/trendsnafrica.com.png",
+    "checkedAt": "2026-12-05"
   },
   "tribdem.com": {
     "file": "favicons/tribdem.com.ico",

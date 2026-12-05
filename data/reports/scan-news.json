@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-05T08:04:53.457Z",
+  "recordedAt": "2026-12-05T18:15:10.267Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -7,15 +7,15 @@
       "failed": 53,
       "articles": 0,
       "errors": [
-        "fetch failed",
-        "fetch failed",
-        "fetch failed"
+        "answered 429",
+        "answered 429",
+        "answered 429"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 851,
+      "articles": 837,
       "errors": []
     }
   },
@@ -26,33 +26,45 @@
   "stories": 23,
   "candidates": 5,
   "usage": {
-    "input": 88047,
-    "output": 4863,
-    "searches": 7
+    "input": 95574,
+    "output": 4104,
+    "searches": 5
   },
-  "estimatedCostUsd": 0.081,
+  "estimatedCostUsd": 0.062,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
+      "outcome": "committed",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://newarab.com/news/tanker-attacked-near-hormuz-irgc-says-captured-us-vessel",
+        "publisher": "The New Arab",
+        "quote": "An oil tanker caught fire in the Gulf of Oman south of the Strait of Hormuz after it was attacked, with several people wounded, British maritime security agencies reported.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      },
       "headlines": [
-        "- 2026-12-05 · Al Jazeera: Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "- 2026-12-05 · Axios: U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
-        "- 2026-12-05 · DW.com: US Military F-16 goes down near Strait of Hormuz, Trump confirms pilot rescued",
-        "- 2026-12-05 · The Times of Israel: US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile",
-        "- 2026-12-05 · The New York Times: Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-        "- 2026-12-05 · Sky News: US fighter jet goes down over Strait of Hormuz",
-        "- 2026-12-05 · USA Today: US pilot rescued after F-16 goes down near Strait of Hormuz",
-        "- 2026-12-05 · The Guardian: US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-        "- 2026-12-05 · AP News: F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
-        "- 2026-12-05 · Radio Free Europe/Radio Liberty: Trump Warns Iran As US Pilot Rescued After F-16 Crashes Near Hormuz",
-        "- 2026-12-05 · NewsNation: F-16 pilot rescued near Strait of Hormuz",
-        "- 2026-12-05 · Anadolu Ajansı: US F-16 crashed near Hormuz after being targeted by Iran's air defenses, Iranian media claims",
-        "- 2026-12-05 · Fox News: U.S. F-16 fighter jet goes down near the Strait of Hormuz, pilot rescued by drone boat",
-        "- 2026-12-05 · New York Post: F-16 goes down near Strait of Hormuz, pilot rescued by US drone boat: report",
-        "- 2026-12-05 · WUSA9: US fighter pilot rescued after jet goes down near Strait of Hormuz"
+        "- 2026-12-05 · The Guardian: Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+        "- 2026-12-05 · Al Jazeera: US F-16 aircraft downed near Hormuz: What happened and how?",
+        "- 2026-12-05 · CNBC: Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+        "- 2026-12-05 · CNN: Iran claims US military jet downed by friendly fire near Strait of Hormuz",
+        "- 2026-12-05 · Reuters: Hormuz disruption to delay Qatar's North Field expansion, minister says",
+        "- 2026-12-05 · The American Conservative: Iran War Day 281: U.S. F-16 Goes Down Near Hormuz",
+        "- 2026-12-05 · The Media Line: US F-16 Crashes Near Strait of Hormuz; Possible Missile Strike Under Investigation",
+        "- 2026-12-05 · Anadolu Ajansı: Iran claims it seized unmanned US vessel in Strait of Hormuz",
+        "- 2026-12-05 · Gephardt Daily News: U.S. pilot rescued after F-16 crashes near Strait of Hormuz",
+        "- 2026-12-05 · The New Arab: Tanker attacked near Hormuz, IRGC says captured US vessel",
+        "- 2026-12-05 · France 24: Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+        "- 2026-12-05 · France 24: Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+        "- 2026-12-05 · CNBC: Hormuz disruption has cost Qatar 'billions and billions of dollars,' Energy Minister says",
+        "- 2026-12-05 · South China Morning Post: A Chinese captain’s guide for cargo ships navigating the Strait of Hormuz",
+        "- 2026-12-05 · Tasnim: Iran Blames US-Israeli Aggression for Hormuz Disruption"
       ]
     },
     {
@@ -61,84 +73,53 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-05 · Arise News: Dangote Refinery Generates ₦30.74trn Revenue In Nine Months, Nears FG’s Annual Target",
-        "- 2026-12-05 · Business News Nigeria: Dangote refinery wins global downstream energy award",
-        "- 2026-12-05 · THISDAYLIVE: Dangote Refinery to Join MSCI Global Standard, Large Cap Indexes",
-        "- 2026-12-05 · 3News: Dangote refinery shares rebound 6% to ₦601 on Friday after volatile NGX debut",
-        "- 2026-12-04 · Proshare: The Dangote Refinery Offer at N525 and the Case for Valuation Discipline",
-        "- 2026-12-04 · Proshare: Dangote Refinery IPO and the Case for a United African Capital Market – Umaru Kwairanga",
-        "- 2026-12-03 · Proshare: Dangote Refinery Secures SEC Approval for Landmark N2.15trn IPO at N525 Per Share",
-        "- 2026-12-03 · MSME Africa: How to Open a Dollar Account and Link It to Your Dangote Refinery Shares Before January 29",
-        "- 2026-12-03 · Proshare: Dangote Refinery IPO opens as Group targets wider ownership and wealth creation through capital market",
-        "- 2026-12-03 · Proshare: Dangote Refinery IPO: Kwairanga Calls for Greater African Capital Support for Industrialisation"
+        "- 2026-12-05 · Trendsnafrica: Dangote Refinery Shares Retreat 10% After Strong Nigerian Exchange Debut, Remain Above IPO Price",
+        "- 2026-12-05 · Energy Focus Report: Dangote Refinery Beats Global Giants to win Downstream Energy Award",
+        "- 2026-12-05 · Galaxy Television: Dangote Refinery names 10 board members after NGX listing",
+        "- 2026-12-05 · Business Post Nigeria: Dangote Refinery Constitutes 10-Man Board",
+        "- 2026-12-05 · شبكة تواصل الإخبارية: Dangote Refinery shares gain 14.5% in first week on NGX as Egypt Refinery plan emerges",
+        "- 2026-12-05 · Investors King: Dangote Refinery Unveils 10-Member Board With Three Independent Directors Following NGX Listing",
+        "- 2026-12-05 · Investors King: Dangote Refinery’s MSCI Inclusion Could Expand Access to Global Institutional Capital",
+        "- 2026-12-05 · Businessamlive: Dangote refinery names 10-member board after ₦65.87trn NGX listing",
+        "- 2026-12-05 · NewZimbabwe.com: Dangote refinery: Zimbabwean investors secure $1.24 million in shares through Botswana stock",
+        "- 2026-12-05 · Investors King: Equatorial Guinea Explores Crude Processing Partnership With Dangote Refinery",
+        "- 2026-12-05 · naijapreneur: Ex-Shell Executive David Bird to Lead Dangote Refinery as Board Is Unveiled",
+        "- 2026-12-04 · Dabafinance: Dangote Refinery to Join MSCI Global Index After NGX Listing",
+        "- 2026-12-04 · Business News Nigeria: Dangote Refinery’s traded value outpaces nine stocks combined on NGX",
+        "- 2026-12-04 · Business News Nigeria: Dangote Refinery shares lose 23% from debut peak, near IPO price",
+        "- 2026-12-04 · Traders Union: Equatorial Guinea seeks crude-for-fuel deal with Dangote refinery"
       ]
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-05 · Middle East Eye: Bab al-Mandab ship traffic hits highest level since December 2023"
-      ]
-    },
-    {
-      "ref": "pipeline/nord-stream-1",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-04 · ESA: Nord Stream gas leak emissions modelled"
+        "- 2026-12-05 · MLQ.ai: Farasan port pier hit and Riyadh-bound ballistic launch downed in Dec. 5 Red Sea attacks",
+        "- 2026-12-05 · Al Jazeera: How are ships getting through Bab al-Mandeb despite Houthi threat?",
+        "- 2026-12-04 · Mereja: Shipping lines return to Suez as Houthi attacks on Saudi Arabia shadow G20"
       ]
     },
     {
       "ref": "chokepoint/turkish",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-05 · Fakti.bg: Oil Tankers’ Stay in the Turkish Straits Reaches 12 Days ᐉ News from Fakti.bg - Business"
+        "- 2026-12-05 · The Eastern Herald: Turkish Straits Tanker Delays Hit 12 Days as Waiting Costs Reach $3 Million"
       ]
     },
     {
-      "ref": "terminal/primorsk",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "page is older than 14 days",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "bps-1-2026-primorsk-strikes",
-        "url": "https://www.france24.com/en/europe/20260503-ukrainian-drones-strike-russia-baltic-sea-port-primorsk",
-        "publisher": "France 24",
-        "quote": "Ukrainian drones struck Russia's Primorsk port and a number of vessels in the Baltic Sea on Sunday",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-05-03",
-        "eventText": "Ukrainian drones strike the Primorsk port and vessels in the Baltic Sea."
-      }
+      "ref": "lng/gem-t100000130598-export",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-05 · MLQ.ai: Qatar says Hormuz disruption cost 'billions,' expects full Ras Laffan LNG recovery by 2029"
+      ]
     },
     {
-      "ref": "lng/gem-t100000130601-export",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset; page has no publication date",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "das-island-2026-hormuz",
-        "url": "https://hormuz.now/ports/das-island",
-        "publisher": "Hormuz.now",
-        "quote": "Das Island lies inside the Persian Gulf, so every ship that calls there has to cross the Strait of Hormuz.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
-    },
-    {
-      "ref": "pipeline/nord-stream-2",
+      "ref": "terminal/sheskharis",
       "kind": "end check",
       "outcome": "nothing"
     }
