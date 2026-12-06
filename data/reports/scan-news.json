@@ -1,21 +1,23 @@
 {
-  "recordedAt": "2026-12-06T00:20:00.691Z",
+  "recordedAt": "2026-12-06T08:00:47.740Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 20,
+      "failed": 48,
+      "articles": 69,
       "errors": [
         "answered 429",
-        "fetch failed",
+        "answered 429",
+        "answered 429",
+        "answered 429",
         "answered 429"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 837,
+      "articles": 844,
       "errors": []
     }
   },
@@ -24,67 +26,49 @@
     "lastOk": "2026-12-06"
   },
   "stories": 21,
-  "candidates": 3,
+  "candidates": 4,
   "usage": {
-    "input": 93290,
-    "output": 3142,
-    "searches": 4
+    "input": 8720,
+    "output": 2120,
+    "searches": 0
   },
-  "estimatedCostUsd": 0.051,
+  "estimatedCostUsd": 0.002,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "committed",
+      "outcome": "rejected",
+      "detail": "page has no publication date",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
-        "publisher": "Al Jazeera",
-        "quote": "five tankers caught fire in the Strait of Hormuz",
+        "url": "https://peakoil.com/publicpolicy/five-oil-tankers-catch-fire-in-strait-of-hormuz-iran-says",
+        "publisher": "Peak Oil News",
+        "quote": "The explosions occurred on Saturday in the eastern part of the Strait of Hormuz as the vessels, which had switched off their tracking systems, attempted to transfer oil, according to IRNA.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-05",
-        "eventText": "Iran's Revolutionary Guards say five oil tankers catch fire in the eastern Strait of Hormuz."
+        "eventText": "Iran's IRGC navy says five oil tankers caught fire in the eastern Strait of Hormuz after explosions."
       },
       "headlines": [
-        "- 2026-12-05 · Anadolu Ajansı: Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran",
-        "- 2026-12-05 · Al Jazeera: Five oil tankers catch fire in Strait of Hormuz, Iran says",
-        "- 2026-12-05 · DW.com: Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
-        "- 2026-12-05 · Al Jazeera: As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-        "- 2026-12-05 · The Jerusalem Post: Guterres says Iran-US war can end if Hormuz reopens and Iran keeps enrichment",
-        "- 2026-12-05 · NewsCord: Iran’s Revolutionary Guards Say Five Tankers Caught Fire in Strait of Hormuz: how 10 outlets framed it",
-        "- 2026-12-05 · شفق نيوز: Shafaq News..Iran reports blasts on five tankers near Hormuz",
-        "- 2026-12-05 · WANA News Agency: Five Oil Tankers Explode and Catch Fire in Eastern Strait of Hormuz",
-        "- 2026-12-05 · https://houseofsaud.com/: Iran Says 5 Oil Tankers Exploded In Strait Of Hormuz And Blames The Ships",
-        "- 2026-12-05 · Yahoo: F-16 downed near Strait of Hormuz, pilot rescued",
-        "- 2026-12-05 · KRDO: US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident",
-        "- 2026-12-05 · الحرة: US Pilot Rescued After Fighter Jet Crashes Near Strait of Hormuz",
-        "- 2026-12-05 · The Defense Post: US F-16 Goes Down Near Strait of Hormuz, Pilot Rescued",
-        "- 2026-12-05 · The New Region: Five tankers caught in Hormuz explosion following alleged violations: IRGC",
-        "- 2026-12-05 · South China Morning Post: A Chinese captain’s guide for cargo ships navigating the Strait of Hormuz"
+        "- 2026-12-06 · peakoil.com: Five oil tankers catch fire in Strait of Hormuz , Iran says | Peak Oil News and Message Boards <https://peakoil.com/publicpolicy/five-oil-tankers-catch-fire-in-strait-of-hormuz-iran-says>",
+        "- 2026-12-06 · WANA News Agency: Iran’s $1.5 Million Catch in the Strait of Hormuz",
+        "- 2026-12-06 · Open Magazine: Explosions Reported Aboard Five Oil Tankers in Strait of Hormuz as US-Iran Tensions Escalate",
+        "- 2026-12-06 · The Defense Post: Iran Says Five Tankers Caught Fire on ‘Unauthorized’ Hormuz Route",
+        "- 2026-12-06 · The Defense Post: US Destroys Second Iranian Mine-Laying Sea Drone in Strait of Hormuz",
+        "- 2026-12-06 · NewsCord: U.S. Investigates Friendly Fire After F-16 Downed Near Strait of Hormuz, Pilot Rescued: 27 outlets compared",
+        "- 2026-12-06 · CGTN: Iran signals openness to talks with US amid Strait of Hormuz tensions",
+        "- 2026-12-06 · WANA News Agency: Araghchi Meets UN Chief, Rejects Blame for Hormuz Insecurity",
+        "- 2026-12-06 · Middle East Eye: IRGC says five tankers using 'unauthorised route' catch fire in Hormuz",
+        "- 2026-12-06 · The Times of Israel: Iran claims 5 oil tankers exploded trying to cross Hormuz as Araghchi meets Saudi FM",
+        "- 2026-12-06 · Nation Thailand: Iran claims five tanker explosions in Hormuz as US probes F-16 crash",
+        "- 2026-12-06 · AzerNews: Iran says five oil tankers struck mines in Strait of Hormuz",
+        "- 2026-12-06 · Kurdistan24: US Probes Friendly Fire In Hormuz F-16 Crash",
+        "- 2026-12-06 · Jordan News: Iran’s IRGC Reports Fires on Five Tankers in Hormuz...",
+        "- 2026-12-06 · Rediff.com: Persian Gulf tense as explosions, fires rock five oil tankers in Hormuz"
       ]
-    },
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "review",
-      "detail": "event 2026-12-05",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
-        "publisher": "Al Jazeera",
-        "quote": "five tankers caught fire in the Strait of Hormuz",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-05",
-        "eventText": "Iran's Revolutionary Guards say five oil tankers catch fire in the eastern Strait of Hormuz."
-      }
     },
     {
       "ref": "refinery/ng-dangote",
@@ -92,13 +76,31 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-05 · Proshare: Dangote Refinery IPO: Before Admiration Becomes Subscription",
-        "- 2026-12-05 · Investors King: Dangote Refinery Unveils 10-Member Board With Three Independent Directors Following NGX Listing",
-        "- 2026-12-05 · Newspeakonline: FULL LIST: Dangote Refinery names 10 board members after NGX listing",
-        "- 2026-12-04 · Arbiterz: Profile: Dangote Refinery Board Members",
-        "- 2026-12-04 · Business Hallmark: Dangote Refinery shares rebound after early sell-offs, rise to N553",
-        "- 2026-12-03 · Head Topics: Dangote Refinery Eyes US Secondary Listing on NYSE Within Two to Three Years",
-        "- 2026-12-03 · Legit.ng: Dangote Refinery Shares Fall 6.2% as Investors Lose N4.89 Trillion in Market Value"
+        "- 2026-12-06 · Businessamlive: Nigeria’s Dangote Refinery emerges as Africa’s most valued company with $48bn",
+        "- 2026-12-05 · Proshare: UBA Opens Subscription Channel for Dangote Refinery IPO, Invites Investors to Participate",
+        "- 2026-12-04 · Financial Nigeria: Dangote Refinery confirms post-listing board following NGX debut",
+        "- 2026-12-04 · DAILY TIMES Nigeria: Dangote Refinery Shares Archives",
+        "- 2026-12-04 · DAILY TIMES Nigeria: Dangote Refinery Shares Retreat as Market Valuation Hits ₦95 Trillion",
+        "- 2026-12-04 · Investors King: Dangote Refinery Trading Value Surges 47% to N26.25bn, Dominates NGX Turnover",
+        "- 2026-12-04 · Nairametrics: Dangote Refinery to join MSCI Global Standard Index two weeks after listing",
+        "- 2026-12-04 · naijapreneur: Dangote Refinery Stock Dips Toward IPO Price as Frenzied Trading Cools",
+        "- 2026-12-04 · Nigerian Bulletin: FULL LIST: Dangote Refinery Announces 10 Board Members",
+        "- 2026-12-04 · Daily Post Nigeria: Dangote Refinery names Aliko Dangote board chairman, unveils 10-member board [Full List]",
+        "- 2026-12-04 · Daily Post Nigeria: Dangote Refinery beats global giants to win downstream energy award",
+        "- 2026-12-03 · Legit.ng: Dangote Refinery: How its NGX listing could affect petrol prices and fuel supply",
+        "- 2026-12-03 · Nairametrics: Ghana overtakes Nigeria as Africa’s best-performing stock market after Dangote Refinery slide",
+        "- 2026-12-03 · Investors King: Dangote Refinery Becomes Europe’s Second-Largest Jet Fuel Supplier With 5.7 Million Barrels",
+        "- 2026-12-03 · Nairametrics: Dangote Refinery shares tumble to N526 in early trading"
+      ]
+    },
+    {
+      "ref": "chokepoint/babelm",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-05 · winnipegfreepress.com: Saudi Arabia accuses Houthis of port attack , and other Mideast news – Winnipeg Free Press <https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news>",
+        "- 2026-12-05 · dailyadvance.com: Saudi Arabia accuses Houthis of port attack , and other Mideast news <http://www.dailyadvance.com/news/national/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/article_eed4bfab-9924-557f-90d3-6ad20ed4cd77.html>"
       ]
     },
     {
@@ -107,28 +109,8 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-05 · Gulf Times: 'First North Field East LNG train due in first half of '27' | Gulf Times",
-        "- 2026-12-05 · SaudiGulf Projects: QatarEnergy Says First North Field East LNG Train Starts 1H 2027"
+        "- 2026-12-06 · Qatar Tribune: First North Field East LNG train to start production in H1 2027: Al Kaabi"
       ]
-    },
-    {
-      "ref": "pipeline/druzhba-north",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "page has no publication date",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "druzhba-north-2026-kazakh-halt",
-        "url": "https://interfax.com/newsroom/top-stories/119849/",
-        "publisher": "Interfax",
-        "quote": "Oil shipments from Kazakhstan to Germany via the Druzhba pipeline ceased from May 2026",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
     }
   ]
 }
