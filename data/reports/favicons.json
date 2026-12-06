@@ -793,7 +793,7 @@
   },
   "energynow.com": {
     "file": null,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-06"
   },
   "energywatch.com": {
     "file": null,
@@ -1071,6 +1071,10 @@
     "file": null,
     "checkedAt": "2026-11-28"
   },
+  "gulf-times.com": {
+    "file": "favicons/gulf-times.com.png",
+    "checkedAt": "2026-12-06"
+  },
   "gulfbusiness.com": {
     "file": "favicons/gulfbusiness.com.ico",
     "checkedAt": "2026-11-18"
@@ -1285,7 +1289,7 @@
   },
   "investing.com": {
     "file": null,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-06"
   },
   "investinglive.com": {
     "file": "favicons/investinglive.com.png",
@@ -2105,7 +2109,7 @@
   },
   "proshare.co": {
     "file": null,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-06"
   },
   "psuconnect.in": {
     "file": "favicons/psuconnect.in.png",
@@ -2250,6 +2254,10 @@
   "saudigazette.com.sa": {
     "file": "favicons/saudigazette.com.sa.png",
     "checkedAt": "2026-11-09"
+  },
+  "saudigulfprojects.com": {
+    "file": null,
+    "checkedAt": "2026-12-06"
   },
   "sbs.com.au": {
     "file": "favicons/sbs.com.au.png",
