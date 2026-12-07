@@ -1,19 +1,19 @@
 {
-  "recordedAt": "2026-12-06T18:04:24.626Z",
+  "recordedAt": "2026-12-07T00:28:15.057Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 7,
-      "failed": 52,
-      "articles": 74,
+      "requests": 6,
+      "failed": 53,
+      "articles": 0,
       "errors": [
         "answered 429",
-        "fetch failed",
-        "fetch failed"
+        "answered 429",
+        "answered 429"
       ]
     },
     "google-news": {
-      "requests": 59,
+      "requests": 54,
       "failed": 1,
       "articles": 820,
       "errors": [
@@ -23,51 +23,38 @@
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-06"
+    "lastOk": "2026-12-07"
   },
-  "stories": 20,
-  "candidates": 7,
+  "stories": 19,
+  "candidates": 6,
   "usage": {
-    "input": 98250,
-    "output": 4827,
-    "searches": 4
+    "input": 6418,
+    "output": 938,
+    "searches": 0
   },
-  "estimatedCostUsd": 0.052,
+  "estimatedCostUsd": 0.001,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "quote is 69 words; page has no publication date",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe",
-        "publisher": "Hays Post",
-        "quote": "U.S. forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, Dec. 3, according to a media release from the U.S. Central Command. A U.S. military aircraft destroyed the unmanned vessel after the Islamic Revolutionary Guard Corps (IRGC) launched the drone from Iran's central coastal region, marking the second time CENTCOM has thwarted an Iranian mine-laying threat this week.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-03",
-        "eventText": "US forces destroy an Iranian sea drone attempting to lay mines in the Strait of Hormuz."
-      },
+      "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-06 · hayspost.com: ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz <https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe>",
-        "- 2026-12-06 · Al Jazeera: What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-        "- 2026-12-06 · Fox News: US Air Force investigating whether F16 pilot was shot down by friendly fire over Strait of Hormuz",
-        "- 2026-12-06 · Anadolu Ajansı: Iran says it captured US drone intact in Strait of Hormuz",
-        "- 2026-12-06 · Tasnim: Strait of Hormuz Effectively Closed: IRGC Navy Chief",
-        "- 2026-12-06 · Hays Post: 🎥U.S. forces destroy another Iranian sea drone in Straight of Hormuz",
-        "- 2026-12-06 · Daily Sabah: Iran says tanker catches fire after hitting mine in Hormuz | Daily Sabah",
-        "- 2026-12-06 · The American Conservative: Iran War Day 282: Five Tankers Reported Hit in Hormuz as Diplomats Meet in Doha",
-        "- 2026-12-06 · Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-        "- 2026-12-06 · La Voce di New York: What We Know About the F-16 Crash Near Hormuz",
-        "- 2026-12-06 · The Independent: US fighter jet shot down near Strait of Hormuz being investigated as friendly fire",
-        "- 2026-12-06 · Fox News: British swimmer recounts 'war movie' explosions in Strait of Hormuz amid Iran conflict",
-        "- 2026-12-06 · Interesting Engineering: Five tankers rocked by major explosions while using unauthorized Strait of Hormuz routes: Report",
-        "- 2026-12-06 · ASHARQ AL-AWSAT English: Iranian Army Says Tanker Hits Mine East of Hormuz",
-        "- 2026-12-06 · شفق نيوز: Shafaq News..Oil tanker strikes mine east of Hormuz, Iran says"
+        "- 2026-12-07 · The Media Line: Gulf Railway Gains Momentum as Hormuz Attacks Strengthen Case for IMEC",
+        "- 2026-12-06 · CBS News: Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says",
+        "- 2026-12-06 · PBS: F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+        "- 2026-12-06 · MS NOW: Iran says U.S. has signaled interest in Hormuz plan despite Trump’s rhetoric",
+        "- 2026-12-06 · The Hill: Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
+        "- 2026-12-06 · Sky News: F-16 went down near Strait of Hormuz after 'incorrect targeting' by another US aircraft",
+        "- 2026-12-06 · WSJ: U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz",
+        "- 2026-12-06 · CNN: US military says friendly fire likely downed fighter jet near Strait of Hormuz",
+        "- 2026-12-06 · Reuters: Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+        "- 2026-12-06 · Scripps News: F-16 crashed near Strait of Hormuz due to 'incorrect targeting' by friendly aircraft, military says",
+        "- 2026-12-06 · Anadolu Ajansı: Iranian army says it downed US drone near Strait of Hormuz",
+        "- 2026-12-06 · Arab News: US military says F-16 went down in Hormuz Strait after ‘incorrect targeting’ by another US aircraft",
+        "- 2026-12-06 · Arab News: US military says F-16 went down near Hormuz Strait after ‘incorrect targeting’ by another US aircraft",
+        "- 2026-12-06 · The Jerusalem Post: US military aircraft mistakenly targeted American F-16 near Hormuz, CENTCOM says",
+        "- 2026-12-06 · MS NOW: Downed F-16 near Strait of Hormuz was result of friendly fire, CENTCOM says"
       ]
     },
     {
@@ -76,31 +63,22 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-06 · Proshare: How the Dangote Refinery Could Borrow the AI Cross-Financing Model to Secure Nigerian Crude Supply",
-        "- 2026-12-06 · TheCable: Dangote refinery’s MSCI inclusion: A new dawn for investors and Nigeria’s capital market",
-        "- 2026-12-06 · Channels Television: Quiz Of The Week: When Were Dangote Refinery Shares Listed on the Nigerian Exchange?",
-        "- 2026-12-06 · Legit.ng: Dangote Refinery Unveils 10-Member Board After NGX Listing: Meet the Powerful Names, Their Profiles",
-        "- 2026-12-06 · Legit.ng: Dangote Refinery investors gain as shares end first week 14.5% higher",
-        "- 2026-12-06 · EnviroNews Nigeria: Shareholders laud Dangote Refinery listing, N16 dividend, seek govt support",
-        "- 2026-12-06 · Kanyi Daily News: Dangote Refinery tops oil and gas profit rankings | Kanyi Daily News",
-        "- 2026-12-06 · EnviroNews Nigeria: Dangote Refinery joins MSCI Global Standard Index as large-cap security from December 15",
-        "- 2026-12-06 · Nairametrics: Dangote Refinery leads Nigeria’s most profitable listed oil and gas companies in 9M 2026",
-        "- 2026-12-06 · TheRadar: Selling Dangote refinery shares? When the gain is taxed",
-        "- 2026-12-05 · GhanaWeb: Afreximbank underwrites $2.5bn in $4bn syndicated loan for Dangote Refinery",
-        "- 2026-12-05 · Brand Icon Image: Dangote Refinery Beats Global Rivals to Win 2026 Platts Energy Award",
-        "- 2026-12-05 · Financial Watch: Dangote refinery lists three independent directors on its ten-member board",
-        "- 2026-12-05 · Financial Watch: Dangote refinery receipt offer draws 151.75 million pula in Botswana",
-        "- 2026-12-04 · TV47 Digital: “Dangote refinery an opportunity, not a threat” – KPC eyes partnership and new revenue lines as shareholders vote on KSh5.8 billion dividend"
+        "- 2026-12-06 · MarketForces Africa: Dangote Refinery Climbs To N75.40trn In Market Value",
+        "- 2026-12-06 · Nigerian NewsDirect: Dangote Refinery unveils board members",
+        "- 2026-12-06 · Punch Newspapers: Coronation Group celebrates historic Dangote Refinery listing",
+        "- 2026-12-06 · Punch Newspapers: Dangote refinery listing lifts market cap 47.1% to N233.92tn",
+        "- 2026-12-06 · Head Topics: Coronation Group celebrates historic Dangote Refinery listing",
+        "- 2026-12-06 · P.M.EXPRESS: Aliko Dangote Chairs Dangote Refinery 10-Member Board After NGX Listing"
       ]
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-06 · Defense Express: France Flies Its MQ-9 Reapers From Djibouti for the First Time, Putting the Bab el-Mandeb Chokepoint Under Constant Watch",
-        "- 2026-12-06 · Bankingnews: Houthis close in on Aden, threatening Saudi Arabia and shaking Bab al-Mandab trade",
-        "- 2026-12-05 · The New York Times: Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets"
+        "- 2026-12-06 · Modern Diplomacy: Saudi Red Sea Oil Exports: Risk Assessment — Next 90 Days",
+        "- 2026-12-06 · وكالة سبأ: Ministry of Transport and Public Works: 1,100 Commercial Vessels Transited Bab al-Mandab Strait During November"
       ]
     },
     {
@@ -109,9 +87,7 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-06 · Bonik Barta: Bangladesh adapts to Qatar LNG disruption with short-term deals",
-        "- 2026-12-06 · IndexBox: COOEC Starts Building Two 30,000-Tonne Offshore Compression Platforms for QatarEnergy LNG - News and Statistics",
-        "- 2026-12-06 · Gulf Daily News (Bahrain): Qatar Business: Chinese group COOEC starts work on $4bn QatarEnergy LNG projects"
+        "- 2026-12-06 · Upstream Online: QatarEnergy LNG megaprojects poised for delay amid shipping disruption"
       ]
     },
     {
@@ -120,25 +96,16 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-06 · IndexBox: COOEC Starts Building Two 30,000-Tonne Offshore Compression Platforms for QatarEnergy LNG - News and Statistics",
-        "- 2026-12-06 · Gulf Daily News (Bahrain): Qatar Business: Chinese group COOEC starts work on $4bn QatarEnergy LNG projects"
+        "- 2026-12-06 · Upstream Online: QatarEnergy LNG megaprojects poised for delay amid shipping disruption"
       ]
     },
     {
       "ref": "terminal/fujairah",
       "kind": "story",
       "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-06 · Informat.ro: A Romanian sailor was injured after the Andromeda oil tanker was hit and caught fire at the port of Fujairah"
-      ]
-    },
-    {
-      "ref": "refinery/in-panipat",
-      "kind": "story",
-      "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-04 · FreeJobAlert.Com: IOCL Panipat Refinery Apprentice Recruitment 2026 - Apply Online for 324 Posts"
+        "- 2026-12-06 · Informat.ro: The MFA's reaction after the incident at the port of Fujairah, in which a Romanian sailor was injured"
       ]
     }
   ]
