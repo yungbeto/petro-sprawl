@@ -221,6 +221,15 @@
       {
         "status": "operating",
         "sourceType": "press",
+        "statement": "The US Treasury extended a sanctions waiver allowing Russian crude imports to Hungary via the Druzhba pipeline to continue until March 19, 2027, and does not describe current flow volumes or the southern branch specifically (Interfax).",
+        "url": "https://en.interfax.com.ua/news/general/1238183.html",
+        "observedAt": "2026-11-17",
+        "recordedAt": "2026-12-07",
+        "unreviewed": true
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
         "statement": "All crude the EU imported from Russia in September was carried through the Druzhba pipeline to Slovakia and Hungary, worth about EUR 290 million (CREA).",
         "url": "https://energyandcleanair.org/september-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
         "observedAt": "2026-09-30",
@@ -1043,6 +1052,14 @@
     ],
     "autoMatch": false,
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "After a drone strike put the Energos Winter FSRU at Damietta out of service, Egypt diverted an incoming LNG cargo to Aqaba and drew backup gas via the Arab Gas Pipeline (EnterpriseAM).",
+        "url": "https://enterpriseam.com/egypt/2026/08/05/govt-has-five-new-gas-wells-planned-to-come-online-in-october-but-they-arent-enough-to-stop-the-costly-import-cycle/",
+        "observedAt": "2026-08-05",
+        "recordedAt": "2026-12-07"
+      },
       {
         "status": "operating",
         "sourceType": "press",

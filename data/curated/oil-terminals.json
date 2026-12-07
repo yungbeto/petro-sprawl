@@ -773,6 +773,15 @@
     "evidence": [
       {
         "status": "operating",
+        "sourceType": "operator",
+        "statement": "ExxonMobil's November 16, 2026 release reports that the Errea Wittu FPSO started production at Uaru in the Stabroek Block, joining the Destiny, Unity, Prosperity and ONE GUYANA FPSOs (ExxonMobil).",
+        "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1116-exxonmobil-starts-production-at-uaru",
+        "observedAt": "2026-11-16",
+        "recordedAt": "2026-12-07",
+        "unreviewed": true
+      },
+      {
+        "status": "operating",
         "sourceType": "press",
         "statement": "ExxonMobil said Stabroek Block output had passed 1 billion barrels in total as of 30 October 2026, in its third-quarter results release (Rio Times)",
         "url": "https://www.riotimesonline.com/guyana-oil-passes-1-billion-barrels-exxon-uaru-2026/",
