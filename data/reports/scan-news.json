@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-07T00:28:15.057Z",
+  "recordedAt": "2026-12-07T08:41:50.245Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -9,104 +9,31 @@
       "errors": [
         "answered 429",
         "answered 429",
-        "answered 429"
+        "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 54,
-      "failed": 1,
-      "articles": 820,
+      "requests": 6,
+      "failed": 53,
+      "articles": 0,
       "errors": [
-        "answered 429"
+        "answered 503",
+        "answered 503",
+        "answered 503"
       ]
     }
   },
   "googleNews": {
-    "consecutiveFailures": 0,
+    "consecutiveFailures": 1,
     "lastOk": "2026-12-07"
   },
-  "stories": 19,
-  "candidates": 6,
+  "stories": 0,
+  "candidates": 0,
   "usage": {
-    "input": 6418,
-    "output": 938,
+    "input": 0,
+    "output": 0,
     "searches": 0
   },
-  "estimatedCostUsd": 0.001,
-  "results": [
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-07 · The Media Line: Gulf Railway Gains Momentum as Hormuz Attacks Strengthen Case for IMEC",
-        "- 2026-12-06 · CBS News: Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says",
-        "- 2026-12-06 · PBS: F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
-        "- 2026-12-06 · MS NOW: Iran says U.S. has signaled interest in Hormuz plan despite Trump’s rhetoric",
-        "- 2026-12-06 · The Hill: Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
-        "- 2026-12-06 · Sky News: F-16 went down near Strait of Hormuz after 'incorrect targeting' by another US aircraft",
-        "- 2026-12-06 · WSJ: U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz",
-        "- 2026-12-06 · CNN: US military says friendly fire likely downed fighter jet near Strait of Hormuz",
-        "- 2026-12-06 · Reuters: Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-        "- 2026-12-06 · Scripps News: F-16 crashed near Strait of Hormuz due to 'incorrect targeting' by friendly aircraft, military says",
-        "- 2026-12-06 · Anadolu Ajansı: Iranian army says it downed US drone near Strait of Hormuz",
-        "- 2026-12-06 · Arab News: US military says F-16 went down in Hormuz Strait after ‘incorrect targeting’ by another US aircraft",
-        "- 2026-12-06 · Arab News: US military says F-16 went down near Hormuz Strait after ‘incorrect targeting’ by another US aircraft",
-        "- 2026-12-06 · The Jerusalem Post: US military aircraft mistakenly targeted American F-16 near Hormuz, CENTCOM says",
-        "- 2026-12-06 · MS NOW: Downed F-16 near Strait of Hormuz was result of friendly fire, CENTCOM says"
-      ]
-    },
-    {
-      "ref": "refinery/ng-dangote",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-06 · MarketForces Africa: Dangote Refinery Climbs To N75.40trn In Market Value",
-        "- 2026-12-06 · Nigerian NewsDirect: Dangote Refinery unveils board members",
-        "- 2026-12-06 · Punch Newspapers: Coronation Group celebrates historic Dangote Refinery listing",
-        "- 2026-12-06 · Punch Newspapers: Dangote refinery listing lifts market cap 47.1% to N233.92tn",
-        "- 2026-12-06 · Head Topics: Coronation Group celebrates historic Dangote Refinery listing",
-        "- 2026-12-06 · P.M.EXPRESS: Aliko Dangote Chairs Dangote Refinery 10-Member Board After NGX Listing"
-      ]
-    },
-    {
-      "ref": "chokepoint/babelm",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-06 · Modern Diplomacy: Saudi Red Sea Oil Exports: Risk Assessment — Next 90 Days",
-        "- 2026-12-06 · وكالة سبأ: Ministry of Transport and Public Works: 1,100 Commercial Vessels Transited Bab al-Mandab Strait During November"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-06 · Upstream Online: QatarEnergy LNG megaprojects poised for delay amid shipping disruption"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130598-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-06 · Upstream Online: QatarEnergy LNG megaprojects poised for delay amid shipping disruption"
-      ]
-    },
-    {
-      "ref": "terminal/fujairah",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-06 · Informat.ro: The MFA's reaction after the incident at the port of Fujairah, in which a Romanian sailor was injured"
-      ]
-    }
-  ]
+  "estimatedCostUsd": 0,
+  "results": []
 }
