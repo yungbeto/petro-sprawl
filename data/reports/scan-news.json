@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-07T23:04:33.585Z",
+  "recordedAt": "2026-12-08T11:04:37.109Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -13,36 +13,35 @@
       ]
     },
     "google-news": {
-      "requests": 54,
+      "requests": 53,
       "failed": 0,
-      "articles": 828,
+      "articles": 836,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-07"
+    "lastOk": "2026-12-08"
   },
-  "stories": 16,
-  "candidates": 8,
+  "stories": 20,
+  "candidates": 7,
   "usage": {
-    "input": 121040,
-    "output": 5213,
-    "searches": 7
+    "input": 44110,
+    "output": 4864,
+    "searches": 2
   },
-  "estimatedCostUsd": 0.085,
+  "estimatedCostUsd": 0.027,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
+      "outcome": "committed",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-within-hormuz-strait-says-monitor/",
-        "publisher": "Times of Israel",
-        "quote": "An unknown projectile has struck a tanker within the Strait of Hormuz, the United Kingdom Maritime Trade Operations says.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+        "publisher": "Bloomberg",
+        "quote": "A Qatari liquefied natural gas tanker caught fire in the Strait of Hormuz after being struck late on Monday, increasing concerns in the market that a fresh spate of attacks could threaten a revival of shipments to Europe and Asia.",
         "cause": "",
         "startedAt": "",
         "summary": "",
@@ -51,21 +50,21 @@
         "eventText": ""
       },
       "headlines": [
-        "- 2026-12-07 · Business Insider: Why oil prices have plunged 20% while the Strait of Hormuz is still blocked",
-        "- 2026-12-07 · BBC: Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "- 2026-12-07 · Crude Oil Prices Today | OilPrice.com: Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
-        "- 2026-12-07 · CNBC: U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-        "- 2026-12-07 · Democracy Now!: Iran Says Five Tankers Caught Fire in Strait of Hormuz After Hitting Mines",
-        "- 2026-12-07 · gCaptain: LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
-        "- 2026-12-07 · Fox Business: Friendly fire likely brought down US F-16 near Strait of Hormuz: CENTCOM",
-        "- 2026-12-07 · World Politics Review: Iran, Emboldened by Trump’s Midterm Defeat, Takes a Hard Line on Hormuz",
-        "- 2026-12-07 · Anadolu Ajansı: LNG tanker catches fire after projectile strike in Strait of Hormuz off Oman",
-        "- 2026-12-07 · Stars and Stripes: Conflict intensifies around Strait of Hormuz as Democrats seek to curb Iran war",
-        "- 2026-12-07 · CNN: US military says friendly fire likely downed fighter jet near Strait of Hormuz",
-        "- 2026-12-07 · Arab News: Iran says oil tanker hit mine in Hormuz; UKMTO reports tanker struck by unknown projectile",
-        "- 2026-12-07 · The Media Line: US Military Says F-16 Crash Near Strait of Hormuz Likely Caused by ‘Incorrect Targeting’ by Another US Aircraft",
-        "- 2026-12-07 · The Times of Israel: Tanker struck by unknown projectile within Hormuz strait, says monitor",
-        "- 2026-12-07 · Middle East Eye: UKMTO says tanker hit by 'unknown projectile' in Hormuz"
+        "- 2026-12-08 · Reuters: Oil prices steady as surplus concern outweighs Hormuz shipping risk",
+        "- 2026-12-08 · CNBC: LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+        "- 2026-12-08 · Bloomberg.com: Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+        "- 2026-12-08 · Crude Oil Prices Today | OilPrice.com: Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+        "- 2026-12-08 · Euronews.com: QatarEnergy steps up US LNG purchases amid Hormuz crisis",
+        "- 2026-12-08 · The Brussels Times: Oil tankers on fire after striking mines in the Strait of Hormuz",
+        "- 2026-12-08 · Tasnim: IRGC Spokesperson: Iran to Keep US Navy Away from Strait of Hormuz",
+        "- 2026-12-08 · IranWire: IRGC Says Three Tankers Exploded After Hitting Mines in Strait of Hormuz",
+        "- 2026-12-08 · The Defense Post: LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+        "- 2026-12-08 · Reuters: Major Gulf stocks subdued as Saudi-Houthi clashes, Hormuz disruptions weigh",
+        "- 2026-12-08 · Tasnim: Four Tankers Catch Fire after Striking Mines in Strait of Hormuz: Iranian Military Forces",
+        "- 2026-12-08 · شفق نيوز: Shafaq News..IRGC: Three oil tankers caught fire in Hormuz",
+        "- 2026-12-08 · WANA News Agency: Reports of Tanker Fire in the Strait of Hormuz Following Explosions",
+        "- 2026-12-08 · Bloomberg.com: Watch Oil Prices Hold Decline Even as Tankers Attacked Near Hormuz",
+        "- 2026-12-08 · Columbia Missourian: Strait of Hormuz"
       ]
     },
     {
@@ -74,55 +73,55 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-07 · Investing.com: Nigeria’s jet fuel export earnings double on Dangote refinery output",
-        "- 2026-12-07 · Arise News: Dangote Refinery Wins Global Downstream Energy Award, Beats International Giants",
-        "- 2026-12-07 · MarketForces Africa: Equities Investors Lose N4.26trn As Dangote Refinery Dips",
-        "- 2026-12-07 · Africa M.E.: Dangote Refinery IPO: $2 Billion Listing on Nigerian Exchange",
-        "- 2026-12-07 · TVC News: Dangote Refinery Joins MSCI Global Standard Indexes, Inclusion Takes Effect December 15",
-        "- 2026-12-07 · Nigerian NewsDirect: Dangote Refinery bags Downstream Energy recognition at Platts Global awards",
-        "- 2026-12-07 · Peoples Gazette Nigeria: Dangote refinery investors to receive Sh241 million dividend in Kenya",
-        "- 2026-12-07 · Business News Nigeria: Dangote Refinery’s MSCI inclusion: A new dawn for investors and Nigeria’s capital market",
-        "- 2026-12-07 · Punch Newspapers: Dangote refinery listing lifts market cap 47.1% to N233.92tn",
-        "- 2026-12-07 · THISDAYLIVE: NGX Market Cap Adds N74.9tn on Dangote Refinery Listings",
-        "- 2026-12-07 · Howl.Link: Business News: Dangote Refinery’s Profit Growth, Ghana’s Cocoa Industry And Nigeria’s Fx Reserves - YouTube",
-        "- 2026-12-07 · Howl.Link: Dangote Refinery’s MSCI Large-Cap Entry Opens New Window to Global Investors",
-        "- 2026-12-07 · Serrari Group: Dangote Refinery’s MSCI Entry Opens Global Capital Access",
-        "- 2026-12-07 · Legit.ng: Dangote Refinery’s Market Value Hits N75.40 Trillion as Investors Record Gains in Debut Trading Week",
-        "- 2026-12-07 · Legit.ng: Dangote Refinery Beats Seplat, Others to Emerge as Nigeria’s Most Profitable Oil Firm"
+        "- 2026-12-08 · Majorwaves Energy Report: Dangote Refinery Beats Global Giants To Win Downstream Energy Award",
+        "- 2026-12-08 · Business News Nigeria: Dangote Refinery makes history as first Nigerian, West African firm to list GDRs in Kenya",
+        "- 2026-12-08 · Techeconomy: Dangote Refinery Becomes First Nigerian Company to List GDRs on Nairobi Exchange",
+        "- 2026-12-08 · People Daily: Dangote Refinery listing: How Kenyans can invest without buying shares in Nigeria",
+        "- 2026-12-08 · Investors King: Dangote Refinery Records N15.35bn Trading Value as 26.36 Million Shares Change Hands",
+        "- 2026-12-08 · Legit.ng: Dangote Refinery shares slide to N580 as Nigerian stock market turns bearish",
+        "- 2026-12-08 · Businessamlive: A win-win if Dangote Refinery borrows AI buildout model",
+        "- 2026-12-08 · Legit.ng: Dealers Explain New Cooking Gas Prices as Buyers Queue at Dangote Refinery",
+        "- 2026-12-08 · Blueprint Newspapers: Dangote Refinery beats global giants to win Downstream Energy Award",
+        "- 2026-12-08 · Brand Icon Image: Dangote Refinery Drives Nigeria’s Jet Fuel Export Earnings to N2.62tn",
+        "- 2026-12-07 · THISDAYLIVE: Stock Market Drops by N4.26tn on Profit-taking in Dangote Refinery",
+        "- 2026-12-07 · Investing.com Canada: Nigeria’s jet fuel export earnings double on Dangote refinery output By Investing.com",
+        "- 2026-12-07 · Investing.com Nigeria: Nigeria’s jet fuel export earnings double on Dangote refinery output",
+        "- 2026-12-07 · Daily Trust: ‘Dangote Refinery’s MSCI inclusion opens door to global institutional investors’",
+        "- 2026-12-07 · Tribune Online: Dangote Refinery secures MSCI Global Index inclusion 14 days after listing"
       ]
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-07 · Facebook: The New York Times. . Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch. Here’s what they told us.",
-        "- 2026-12-07 · Substack: Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait",
-        "- 2026-12-07 · Kpler: Countering Houthi Illicit Networks: Bab el-Mandeb Risk",
-        "- 2026-12-07 · Lloyd's List: The Week in Charts: Red Sea transits hit post-crisis highs despite Houthi threat | Not quite the boom seen in tankers, but dry bulk enjoys a strong year"
+        "- 2026-12-08 · Facebook: DMW aids 6 Filipino seafarers refusing Red Sea voyage \n\nBy Marita Moaje\n\nMANILA – The Department of Migrant Workers (DMW) has extended immediate financial and repatriation assistance to six Filipino seafarers aboard the MV Asian Prosperity who refused to sail through the high-risk Red Sea corridor.\n\nThe DMW, in a news release Tuesday, said a joint team from the Migrant Workers Office (MWO)-Jeddah and its Rapid Response Team (RRT) was immediately deployed and boarded the vessel at the Yanbu Commercial Port in Saudi Arabia on Monday to check on the crew. \n\n“Nakatakdang dumaan ang barko sa mga itinalagang high-risk areas kabilang ang Southern Red Sea, Bab el-Mandeb Strait, at Gulf of Aden, patungong Singapore (The ship is scheduled to pass through designated high-risk areas including the Southern Red Sea, Bab el-Mandeb Strait, and Gulf of Aden, heading to Singapore),” the DMW said. \n\nDue to the threat of armed conflict and the worsening security situation in the region, the six Filipino c"
       ]
     },
     {
       "ref": "lng/gem-t100000130594-export",
       "kind": "story",
       "outcome": "rejected",
-      "detail": "the quote doesn't name the asset; page has no publication date",
+      "detail": "the quote doesn't name the asset",
       "draft": {
         "action": "add_source",
         "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://tradearabia.com/News/490925/First-North-Field-East-LNG-train-to-start-production-in-H1-2027-Al-Kaabi",
-        "publisher": "TradeArabia",
-        "quote": "Repair work on LNG Trains 4 and 6, accounting for 17 per cent of our LNG production, will take three years and we expect to get production back online by mid to end of 2029.",
+        "url": "https://africa.dailynewsegypt.com/qatar-lng-tanker-hormuz/",
+        "publisher": "DNE Africa",
+        "quote": "Its Ras Laffan terminal has loaded about two cargoes a day since the start of December",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-07",
+        "eventText": "Qatar says Iran targeted the LNG tanker Umm Salal in the Strait of Hormuz, while Iran's navy says a tanker hit a mine."
       },
       "headlines": [
-        "- 2026-12-07 · Mereja: Qatar LNG and Hormuz: energy minister says disruption cost billions, two trains out until 2029",
-        "- 2026-12-06 · TradeArabia: Chinese group COOEC starts work on $4bn QatarEnergy LNG projects"
+        "- 2026-12-08 · Crude Oil Prices Today | OilPrice.com: Qatar LNG Squeeze to Extend into 2029",
+        "- 2026-12-08 · DNE Africa: Qatar LNG tanker, 8 Dec: Doha condemns 'hostile act'",
+        "- 2026-12-08 · Investify: Pakistan receives first December Qatar LNG cargo carrying 144,600 cubic metres",
+        "- 2026-12-08 · Bloom Pakistan: Pakistan Receives First Qatar LNG Shipment of December"
       ]
     },
     {
@@ -131,38 +130,28 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-07 · Pipeline and Gas Journal: 130-mile Medgaz pipeline from Algeria to Spain reaches maximum 10.9-Bm3 annual capacity",
-        "- 2026-12-07 · Egypt Oil & Gas: Medgaz Raises Algeria-Spain Gas Pipeline Capacity to 10.9 Bcm Annually",
-        "- 2026-12-07 · Agenzia Nova: Spain: Algeria boosts supplies through the Medgaz pipeline, capacity at 10,9 billion cubic meters.",
-        "- 2026-12-07 · EXPRO Consulting: Winter capacity of Algeria-Spain Medgaz pipeline rises 7.4%",
-        "- 2026-12-07 · Demócrata: Medgaz reaches 10.9 bcm and establishes itself as a key piece for gas security in Spain"
+        "- 2026-12-08 · energynews.pro: Medgaz Lifts Algeria-Spain Gas Pipeline Capacity to Its Technical Maximum",
+        "- 2026-12-07 · Discovery Alert: Medgaz Pipeline Capacity Rises to 10.9 bcm, but Flows Lag Behind"
       ]
     },
     {
-      "ref": "terminal/fujairah",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-07 · energynews.pro: Three tankers are hit by projectiles off the port of Fujairah",
-        "- 2026-12-05 · Middle East Eye: UKMTO reports tanker 'incident' off UAE's Fujairah"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130598-export",
+      "ref": "refinery/in-panipat",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-06 · TradeArabia: Chinese group COOEC starts work on $4bn QatarEnergy LNG projects"
+        "- 2026-12-08 · LinkedIn: L&T, Torrent Power form JV for green hydrogen project at IOC's Panipat refinery - CNBC TV18",
+        "- 2026-12-08 · CNBC TV18: L&T, Torrent Power form JV for green hydrogen project at IOC's Panipat refinery",
+        "- 2026-12-08 · Urban Acres: Green hydrogen project planned at Panipat refinery"
       ]
     },
     {
-      "ref": "terminal/corpus-christi",
+      "ref": "pipeline/nord-stream-1",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-07 · kiiitv.com: Port of Corpus Christi CEO discusses 2027 priorities, potential changes to Port Commission"
+        "- 2026-12-07 · Netflix Junkie: Sean Penn and Adrien Brody Join Doug Liman's 'Snake Island' as Nord Stream Thriller Begins Filming"
       ]
     }
   ]
