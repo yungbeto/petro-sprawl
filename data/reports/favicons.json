@@ -619,6 +619,10 @@
     "file": "favicons/defence.newsd.in.jpg",
     "checkedAt": "2026-11-16"
   },
+  "defence24.com": {
+    "file": "favicons/defence24.com.png",
+    "checkedAt": "2026-12-09"
+  },
   "defencesecurityasia.com": {
     "file": "favicons/defencesecurityasia.com.png",
     "checkedAt": "2026-11-10"
@@ -1087,6 +1091,10 @@
     "file": "favicons/ghanaweb.com.ico",
     "checkedAt": "2026-11-24"
   },
+  "gisreportsonline.com": {
+    "file": "favicons/gisreportsonline.com.png",
+    "checkedAt": "2026-12-09"
+  },
   "glavnoe.in.ua": {
     "file": "favicons/glavnoe.in.ua.png",
     "checkedAt": "2026-11-28"
@@ -1337,7 +1345,7 @@
   },
   "intellinews.com": {
     "file": null,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-09"
   },
   "interestingengineering.com": {
     "file": "favicons/interestingengineering.com.png",
@@ -2239,9 +2247,17 @@
     "file": null,
     "checkedAt": "2026-11-29"
   },
+  "primexbt.com": {
+    "file": "favicons/primexbt.com.png",
+    "checkedAt": "2026-12-09"
+  },
   "prm.ua": {
     "file": "favicons/prm.ua.ico",
     "checkedAt": "2026-11-11"
+  },
+  "projectsmonitor.com": {
+    "file": null,
+    "checkedAt": "2026-12-09"
   },
   "proshare.co": {
     "file": null,
@@ -2250,6 +2266,10 @@
   "psuconnect.in": {
     "file": "favicons/psuconnect.in.png",
     "checkedAt": "2026-12-02"
+  },
+  "pubaffairsbruxelles.eu": {
+    "file": "favicons/pubaffairsbruxelles.eu.webp",
+    "checkedAt": "2026-12-09"
   },
   "pulse.co.ke": {
     "file": "favicons/pulse.co.ke.ico",
@@ -2365,7 +2385,7 @@
   },
   "saba.ye": {
     "file": null,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-09"
   },
   "sabq.org": {
     "file": "favicons/sabq.org.ico",
@@ -2511,6 +2531,10 @@
     "file": "favicons/subscription.ukrweekly.com.png",
     "checkedAt": "2026-11-13"
   },
+  "sunsirs.com": {
+    "file": null,
+    "checkedAt": "2026-12-09"
+  },
   "sustainabilitymag.com": {
     "file": null,
     "checkedAt": "2026-11-20"
@@ -2574,6 +2598,10 @@
   "texasgopvote.com": {
     "file": "favicons/texasgopvote.com.png",
     "checkedAt": "2026-11-06"
+  },
+  "texasscorecard.com": {
+    "file": "favicons/texasscorecard.com.png",
+    "checkedAt": "2026-12-09"
   },
   "the-star.co.ke": {
     "file": "favicons/the-star.co.ke.ico",

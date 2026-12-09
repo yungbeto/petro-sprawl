@@ -1,71 +1,59 @@
 {
-  "recordedAt": "2026-12-08T23:44:01.115Z",
+  "recordedAt": "2026-12-09T11:49:48.883Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
+      "requests": 15,
+      "failed": 50,
       "articles": 0,
       "errors": [
         "answered 429",
+        "answered 429",
+        "fetch failed",
         "fetch failed",
         "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 54,
+      "requests": 53,
       "failed": 0,
-      "articles": 855,
+      "articles": 880,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-08"
+    "lastOk": "2026-12-09"
   },
-  "stories": 23,
+  "stories": 24,
   "candidates": 9,
   "usage": {
-    "input": 83364,
-    "output": 5407,
-    "searches": 4
+    "input": 28917,
+    "output": 2250,
+    "searches": 1
   },
-  "estimatedCostUsd": 0.051,
+  "estimatedCostUsd": 0.014,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "page has no publication date",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-two-oil-tankers-hit-naval-mines-hormuz-last-few-hours",
-        "publisher": "Middle East Eye",
-        "quote": "encountered naval mines in the eastern part of the Strait of Hormuz",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-08",
-        "eventText": "Iran's navy says two oil tankers hit naval mines in the eastern Strait of Hormuz, causing explosions and fires."
-      },
+      "outcome": "nothing",
       "headlines": [
-        "- 2026-12-08 · Al-Monitor: Qatar blames Iran for LNG tanker attack in Strait of Hormuz as exports lag",
-        "- 2026-12-08 · Windward: Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
-        "- 2026-12-08 · Bloomberg.com: Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
-        "- 2026-12-08 · Middle East Eye: Iran’s navy says two oil tankers hit naval mines in Hormuz in last few hours",
-        "- 2026-12-08 · The American Conservative: TAC Right Now: As Hormuz Heats Up, Will Trump Restart War? w/ Robert Wright",
-        "- 2026-12-08 · The Jerusalem Post: Is the US-Iran war over? Iran is retaliating in Hormuz, expert says",
-        "- 2026-12-08 · شفق نيوز: Shafaq News..Oil tanker catches fire after hitting sea mine in Hormuz",
-        "- 2026-12-08 · gCaptain: Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
-        "- 2026-12-08 · The Loadstar: News A family business now in danger, thanks to the Hormuz closure",
-        "- 2026-12-08 · Al Jazeera: Former British ambassador smokes shisha at the Strait of Hormuz",
-        "- 2026-12-08 · Quartz: Brent trades near $90 as supply surplus concerns outweigh Hormuz shipping risks",
-        "- 2026-12-08 · Inspenet: Oil prices rise amid risks in the Strait of Hormuz",
-        "- 2026-12-08 · safety4sea: Strait of Hormuz disruptions delay Qatar’s LNG expansion plans",
-        "- 2026-12-08 · Idaho State Journal: APTOPIX Iran War Strait of Hormuz",
-        "- 2026-12-08 · NBC26: F-16 crashed near Strait of Hormuz due to 'incorrect targeting' by friendly aircraft, military says"
+        "- 2026-12-09 · Carbon Brief: Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+        "- 2026-12-09 · PubAffairs Bruxelles: Energy and Defence: The closure of Hormuz and its military impact on the European Union",
+        "- 2026-12-09 · Bloomberg.com: Watch Hormuz Energy Shock Hit EU Jobs, says EU Commissioner",
+        "- 2026-12-09 · WANA News Agency: Mohebi: Strait of Hormuz Will Remain Under Iran’s Control",
+        "- 2026-12-09 · MiGFlug: Hormuz F-16: Competing Accounts and Iran’s Unverified Boat Claim",
+        "- 2026-12-09 · Crude Oil Prices Today | OilPrice.com: India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
+        "- 2026-12-09 · Investing.com: European gas slides as resilient Gulf exports deflate Hormuz spike",
+        "- 2026-12-09 · Xinhua: Explainer: What's behind frequent tanker attacks in Strait of Hormuz",
+        "- 2026-12-09 · Yahoo Finance UK: Brent Trades Near $91 as US Inventory Growth and Strait of Hormuz Risks Influence Oil Markets",
+        "- 2026-12-09 · Defence24.com: A battle like in the Atlantic during World War II. Chaos over Hormuz and a lost F-16",
+        "- 2026-12-09 · Splash247: Hormuz crisis forces India to turn to Chinese tankers",
+        "- 2026-12-09 · Breakingthenews.net: US says it escorted 4,500 ships through Hormuz",
+        "- 2026-12-09 · Yahoo: Ex-British Diplomat Smokes Shisha At Strait of Hormuz",
+        "- 2026-12-09 · PrimeXBT: Brent Climbs Back Above $90 as Hormuz Mine Reports Lift Oil",
+        "- 2026-12-09 · The SOFX Report: Qatar Blames Iran for Striking LNG Tanker Umm Slal in Hormuz Days After Doha Talks"
       ]
     },
     {
@@ -74,47 +62,21 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-08 · Business Insider Africa: Dangote refinery floods African markets with record fuel shipments as Africa's richest man expands regional energy ambitions",
-        "- 2026-12-08 · MarketForces Africa: Dangote Refinery Selloff Drags NGX Index, Investors Lose N1.02trn",
-        "- 2026-12-08 · Businessday NG: Dangote Refinery shares open at N650, 23.8% above IPO price",
-        "- 2026-12-08 · TheCable: Dangote refinery becomes first Nigerian firm to list on Kenya’s stock market, joins via GDRs",
-        "- 2026-12-08 · https://theeconomictimes.com.ng/: Over 3.7 Million African Shareholders Take Stake in Dangote Refinery as Afreximbank Hails NGX Listing",
-        "- 2026-12-08 · Western Post: Equities market drops by N1.02trn as Dangote Refinery sustains downward trend",
-        "- 2026-12-08 · Proshare: Dangote Refinery GDRs Listed on Nairobi Securities Exchange, Extending Cross-Border Investor Access to Kenya",
-        "- 2026-12-08 · Businessday NG: Dangote Refinery GDR investors in Kenya to receive Sh241m dividend",
-        "- 2026-12-08 · Businessday NG: Nigeria Exchange rises 42% as Dangote Refinery listing widens lead over Morocco",
-        "- 2026-12-08 · Businessday NG: Dangote Refinery makes history as first Nigerian, West African firm to list GDRs in Kenya",
-        "- 2026-12-08 · People Daily: When Kenyans who invested in Dangote Refinery will get their first dividends",
-        "- 2026-12-08 · African Insider: Dangote refinery eyes bigger share of Africa’s multi-billion-dollar fuel market",
-        "- 2026-12-08 · Crime Fighters: ,DANGOTE REFINERY RECORDS ₦15.35BN TURNOVER, SURPASSES FOUR BANKS",
-        "- 2026-12-08 · Investors King: Dangote Refinery Records N15.35bn Trading Value as 26.36 Million Shares Change Hands",
-        "- 2026-12-08 · Businessamlive: Dangote Refinery: MSCI and Nigeria’s investment reawakening"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://www.oilandgas360.com/qatar-lng-disruptions-could-reshape-global-gas-markets-through-2029/",
-        "publisher": "Oil & Gas 360",
-        "quote": "However, additional production capacity will not necessarily translate into equivalent export volumes until maritime transportation conditions improve.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-08 · Oil & Gas 360: Qatar LNG disruptions could reshape global gas markets through 2029",
-        "- 2026-12-08 · MENAFN.com: Iran Attacks Qatar LNG Tanker, Triggering Doha's Warning",
-        "- 2026-12-08 · TechJuice: Pakistan Receives First Qatar LNG Shipment of December",
-        "- 2026-12-08 · Minute Mirror: Qatar LNG tanker attack draws a warning from Doha to Tehran",
-        "- 2026-12-08 · NewzTodays: Qatar LNG Output Delayed Until 2029 Amid Supply Challenges"
+        "- 2026-12-09 · IntelliNews: Nigerian stocks extend losses as MTN rebounds and Dangote Refinery slips",
+        "- 2026-12-09 · 21st CENTURY CHRONICLE: Dangote Refinery beats global giants to win downstream energy award",
+        "- 2026-12-09 · Arise News: IATA Hails Dangote Refinery As ‘Lifesaver’ For European Airlines During Middle East Crisis",
+        "- 2026-12-09 · LEADERSHIP Newspapers: Dangote Refinery Ships Over 410,000bpd Of Petrol Across Africa In November",
+        "- 2026-12-09 · The Guardian Nigeria News: Dangote Refinery share price decline aligns with global sell-off, Rewane insists",
+        "- 2026-12-09 · Arise News: Dangote Refinery Exports Record 410,000bpd Petroleum Products To African Markets",
+        "- 2026-12-09 · Head Topics: Dangote Refinery Exports 410,000 Barrels Daily to Africa",
+        "- 2026-12-09 · Serrari Group: Dangote Refinery Makes History With Nairobi GDR Listing",
+        "- 2026-12-09 · Head Topics: Dangote Refinery Hits Record 410,000 bpd Refined Fuel Exports to Africa",
+        "- 2026-12-09 · Investors King: Dangote Refinery’s Fuel Shipments to African Markets Hit Record 410,000 Barrels Daily",
+        "- 2026-12-09 · Serrari Group: Dangote Refinery Investors in Kenya to Earn Sh241m Dividend",
+        "- 2026-12-09 · Investors King: Dangote Refinery Marks Kenya Listing With $65.4m in Cross-Border Investment",
+        "- 2026-12-09 · Wisevoter: Dangote Refinery Lists Depositary Receipts on Nairobi Exchange in First for West Africa",
+        "- 2026-12-09 · Daily Post Nigeria: Dangote Refinery hits record daily fuel exports to African countries",
+        "- 2026-12-07 · Investing.com India: Nigeria’s jet fuel export earnings double on Dangote refinery output By Investing.com"
       ]
     },
     {
@@ -123,34 +85,17 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-08 · EnergyNow: Yemen’s Houthis Ready to Join Iran War if Needed, Raising New Shipping Risk"
+        "- 2026-12-09 · CNBC: Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions"
       ]
     },
     {
-      "ref": "pipeline/medgaz",
+      "ref": "lng/gem-t100000130594-export",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-08 · ChemAnalyst: Medgaz Raises Algeria-Spain Gas Pipeline Capacity to 10.9 Bcm Annually"
-      ]
-    },
-    {
-      "ref": "terminal/fujairah",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-07 · Logistics Middle East: AWR Logistics and AD Ports Group expand automotive logistics capabilities in Fujairah"
-      ]
-    },
-    {
-      "ref": "refinery/in-panipat",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-08 · urbanacres.in: Green Hydrogen Project Planned at Panipat Refinery"
+        "- 2026-12-09 · Oil & Gas Middle East: COOEC starts building two North Field compression platforms for QatarEnergy LNG",
+        "- 2026-12-07 · Zawya: Chinese group COOEC starts work on $4bln QatarEnergy LNG projects"
       ]
     },
     {
@@ -159,17 +104,49 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-08 · KRIS 6 News Corpus Christi: Port of Corpus Christi unanimously approves nearly $23M Harbor Point project",
-        "- 2026-12-07 · Yahoo: Port of Corpus Christi CEO discusses 2027 priorities, potential changes to Port Commission"
+        "- 2026-12-09 · kiiitv.com: Port of Corpus Christi approves nearly $23 million Harbor Point Park project",
+        "- 2026-12-09 · Yahoo: Who will fill three seats on the Port of Corpus Christi Commission?",
+        "- 2026-12-09 · kiiitv.com: Port of Corpus Christi approves nearly $23 million waterfront park project",
+        "- 2026-12-08 · Texas Scorecard: Port of Corpus Christi Approves Nearly $23 Million Waterfront Project"
+      ]
+    },
+    {
+      "ref": "chokepoint/malacca",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-09 · شبكة تواصل الإخبارية: Great Nicobar’s new ports and airfields give India a closer watch on the Malacca Strait",
+        "- 2026-12-09 · GIS Reports: Strait of Malacca as next global chokepoint",
+        "- 2026-12-09 · WION: Great Nicobar’s new ports and airfields give India a closer watch on the Malacca Strait"
+      ]
+    },
+    {
+      "ref": "refinery/in-panipat",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-09 · ProjectsMonitor: L&T and Torrent Power form JV for 10 KTPA green hydrogen project at IOC’s Panipat refinery"
+      ]
+    },
+    {
+      "ref": "lng/gem-t100000130598-export",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-09 · Oil & Gas Middle East: COOEC starts building two North Field compression platforms for QatarEnergy LNG",
+        "- 2026-12-07 · Zawya: Chinese group COOEC starts work on $4bln QatarEnergy LNG projects"
       ]
     },
     {
       "ref": "terminal/sidi-kerir",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-08 · Yakın Doğu Haber: The Saudi regime returns to oil loadings from Sidi Kerir Port · Near East News",
-        "- 2026-12-06 · Simply Wall St: Sidi Kerir Petrochemicals (CASE:SKPC) - Stock Analysis"
+        "- 2026-12-09 · Oil & Gas Middle East: Sidi Kerir restart due in 2-3 days"
       ]
     }
   ]
