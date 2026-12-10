@@ -123,6 +123,10 @@
     "file": null,
     "checkedAt": "2026-11-13"
   },
+  "anba.com.br": {
+    "file": "favicons/anba.com.br.png",
+    "checkedAt": "2026-12-10"
+  },
   "anews.com.tr": {
     "file": "favicons/anews.com.tr.png",
     "checkedAt": "2026-11-06"
@@ -474,6 +478,10 @@
   "chronicle.ng": {
     "file": "favicons/chronicle.ng.jpg",
     "checkedAt": "2026-11-09"
+  },
+  "citizen.digital": {
+    "file": "favicons/citizen.digital.png",
+    "checkedAt": "2026-12-10"
   },
   "citizensvoice.com": {
     "file": "favicons/citizensvoice.com.png",
@@ -1043,6 +1051,10 @@
     "file": null,
     "checkedAt": "2026-11-19"
   },
+  "fuelcellsworks.com": {
+    "file": "favicons/fuelcellsworks.com.ico",
+    "checkedAt": "2026-12-10"
+  },
   "furnituretoday.com": {
     "file": null,
     "checkedAt": "2026-11-20"
@@ -1303,6 +1315,10 @@
     "file": null,
     "checkedAt": "2026-11-13"
   },
+  "industryodisha.com": {
+    "file": "favicons/industryodisha.com.png",
+    "checkedAt": "2026-12-10"
+  },
   "industryweek.com": {
     "file": "favicons/industryweek.com.ico",
     "checkedAt": "2026-11-13"
@@ -1466,6 +1482,10 @@
   "justsecurity.org": {
     "file": null,
     "checkedAt": "2026-11-10"
+  },
+  "kalkine.ca": {
+    "file": "favicons/kalkine.ca.ico",
+    "checkedAt": "2026-12-10"
   },
   "kalkine.com": {
     "file": "favicons/kalkine.com.ico",
@@ -1937,7 +1957,7 @@
   },
   "news.laodong.vn": {
     "file": null,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-10"
   },
   "news.lavx.hu": {
     "file": "favicons/news.lavx.hu.png",

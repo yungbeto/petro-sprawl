@@ -1,59 +1,71 @@
 {
-  "recordedAt": "2026-12-09T11:49:48.883Z",
+  "recordedAt": "2026-12-10T03:24:37.133Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 15,
-      "failed": 50,
-      "articles": 0,
+      "requests": 8,
+      "failed": 51,
+      "articles": 41,
       "errors": [
         "answered 429",
-        "answered 429",
         "fetch failed",
-        "fetch failed",
-        "fetch failed"
+        "answered 429"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 880,
+      "articles": 878,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-09"
+    "lastOk": "2026-12-10"
   },
-  "stories": 24,
-  "candidates": 9,
+  "stories": 29,
+  "candidates": 11,
   "usage": {
-    "input": 28917,
-    "output": 2250,
-    "searches": 1
+    "input": 80393,
+    "output": 5215,
+    "searches": 3
   },
-  "estimatedCostUsd": 0.014,
+  "estimatedCostUsd": 0.041,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "nothing",
+      "outcome": "rejected",
+      "detail": "page has no publication date",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "http://www.iraqsun.com/news/279492391/explainer-what-behind-frequent-tanker-attacks-in-strait-of-hormuz",
+        "publisher": "Iraq Sun",
+        "quote": "The navy of Iran's Islamic Revolution Guard Corps (IRGC) said on Tuesday that an oil tanker caught fire after hitting a naval mine in a \"forbidden\" area east of the Strait of Hormuz earlier in the day.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      },
       "headlines": [
-        "- 2026-12-09 · Carbon Brief: Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-        "- 2026-12-09 · PubAffairs Bruxelles: Energy and Defence: The closure of Hormuz and its military impact on the European Union",
-        "- 2026-12-09 · Bloomberg.com: Watch Hormuz Energy Shock Hit EU Jobs, says EU Commissioner",
-        "- 2026-12-09 · WANA News Agency: Mohebi: Strait of Hormuz Will Remain Under Iran’s Control",
-        "- 2026-12-09 · MiGFlug: Hormuz F-16: Competing Accounts and Iran’s Unverified Boat Claim",
-        "- 2026-12-09 · Crude Oil Prices Today | OilPrice.com: India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
-        "- 2026-12-09 · Investing.com: European gas slides as resilient Gulf exports deflate Hormuz spike",
-        "- 2026-12-09 · Xinhua: Explainer: What's behind frequent tanker attacks in Strait of Hormuz",
-        "- 2026-12-09 · Yahoo Finance UK: Brent Trades Near $91 as US Inventory Growth and Strait of Hormuz Risks Influence Oil Markets",
-        "- 2026-12-09 · Defence24.com: A battle like in the Atlantic during World War II. Chaos over Hormuz and a lost F-16",
-        "- 2026-12-09 · Splash247: Hormuz crisis forces India to turn to Chinese tankers",
-        "- 2026-12-09 · Breakingthenews.net: US says it escorted 4,500 ships through Hormuz",
-        "- 2026-12-09 · Yahoo: Ex-British Diplomat Smokes Shisha At Strait of Hormuz",
-        "- 2026-12-09 · PrimeXBT: Brent Climbs Back Above $90 as Hormuz Mine Reports Lift Oil",
-        "- 2026-12-09 · The SOFX Report: Qatar Blames Iran for Striking LNG Tanker Umm Slal in Hormuz Days After Doha Talks"
+        "- 2026-12-10 · Iran International: US urges shipowners to increase oil shipments through Strait of Hormuz - FT",
+        "- 2026-12-09 · iraqsun.com: Explainer : What behind frequent tanker attacks in Strait of Hormuz <http://www.iraqsun.com/news/279492391/explainer-what-behind-frequent-tanker-attacks-in-strait-of-hormuz>",
+        "- 2026-12-09 · laosnews.net: Explainer : What behind frequent tanker attacks in Strait of Hormuz <http://www.laosnews.net/news/279492391/explainer-what-behind-frequent-tanker-attacks-in-strait-of-hormuz>",
+        "- 2026-12-09 · russiaherald.com: Explainer : What behind frequent tanker attacks in Strait of Hormuz <http://www.russiaherald.com/news/279492391/explainer-what-behind-frequent-tanker-attacks-in-strait-of-hormuz>",
+        "- 2026-12-09 · Al Jazeera: Iran declares Strait of Hormuz will remain under its control ‘forever’",
+        "- 2026-12-09 · Insurance Journal: Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+        "- 2026-12-09 · https://theins.press/en: The Hormuz stalemate: America's blockade of the strait is a battle between Tehran's economic resources and Washington's political will",
+        "- 2026-12-09 · Natural Gas Intelligence: Hormuz Constraints Delay Qatar’s North Field South, West LNG Expansion Projects",
+        "- 2026-12-09 · NewsCord: IRGC Spokesperson Hossein Mohebbi Says Iran Will Control Strait of Hormuz Forever: 8 outlets compared",
+        "- 2026-12-09 · gCaptain: CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
+        "- 2026-12-09 · The Jerusalem Strategic Tribune: The Strait of Hormuz Has Three Losers",
+        "- 2026-12-09 · Caspian Post: Oil Tanker Catches Fire After Striking Naval Mine in Hormuz",
+        "- 2026-12-09 · Euronews.com: Hormuz disruption could push 45 million into hunger, UNOPS chief says",
+        "- 2026-12-09 · شفق نيوز: Shafaq News..Mine ignited oil tanker near Hormuz",
+        "- 2026-12-09 · Latin Times: Iran Says Hormuz Shipping Limits Could Ease if Washington Honors Islamabad Agreement"
       ]
     },
     {
@@ -62,30 +74,14 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-09 · IntelliNews: Nigerian stocks extend losses as MTN rebounds and Dangote Refinery slips",
-        "- 2026-12-09 · 21st CENTURY CHRONICLE: Dangote Refinery beats global giants to win downstream energy award",
-        "- 2026-12-09 · Arise News: IATA Hails Dangote Refinery As ‘Lifesaver’ For European Airlines During Middle East Crisis",
-        "- 2026-12-09 · LEADERSHIP Newspapers: Dangote Refinery Ships Over 410,000bpd Of Petrol Across Africa In November",
-        "- 2026-12-09 · The Guardian Nigeria News: Dangote Refinery share price decline aligns with global sell-off, Rewane insists",
-        "- 2026-12-09 · Arise News: Dangote Refinery Exports Record 410,000bpd Petroleum Products To African Markets",
-        "- 2026-12-09 · Head Topics: Dangote Refinery Exports 410,000 Barrels Daily to Africa",
-        "- 2026-12-09 · Serrari Group: Dangote Refinery Makes History With Nairobi GDR Listing",
-        "- 2026-12-09 · Head Topics: Dangote Refinery Hits Record 410,000 bpd Refined Fuel Exports to Africa",
-        "- 2026-12-09 · Investors King: Dangote Refinery’s Fuel Shipments to African Markets Hit Record 410,000 Barrels Daily",
-        "- 2026-12-09 · Serrari Group: Dangote Refinery Investors in Kenya to Earn Sh241m Dividend",
-        "- 2026-12-09 · Investors King: Dangote Refinery Marks Kenya Listing With $65.4m in Cross-Border Investment",
-        "- 2026-12-09 · Wisevoter: Dangote Refinery Lists Depositary Receipts on Nairobi Exchange in First for West Africa",
-        "- 2026-12-09 · Daily Post Nigeria: Dangote Refinery hits record daily fuel exports to African countries",
-        "- 2026-12-07 · Investing.com India: Nigeria’s jet fuel export earnings double on Dangote refinery output By Investing.com"
-      ]
-    },
-    {
-      "ref": "chokepoint/babelm",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-09 · CNBC: Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions"
+        "- 2026-12-09 · MarketForces Africa: Nigerian Stock Market Loses N1.65tn As Dangote Refinery, MTN Fall",
+        "- 2026-12-09 · Businessday NG: Dangote refinery supplied 10% of global jet fuel during Gulf crisis, says IATA",
+        "- 2026-12-09 · The Sun Nigeria: Dangote Refinery shares, smartphones top Google searches",
+        "- 2026-12-09 · Citizen Digital: Dangote Refinery lists Ksh.8.44 billion shares on Nairobi Securities Exchange",
+        "- 2026-12-09 · Legit.ng: Private depots cut prices below Dangote Refinery’s price amid competition",
+        "- 2026-12-09 · Financial Watch: Dangote refinery receipts rise in Nairobi as Lagos shares fall 2.93%",
+        "- 2026-12-08 · chagua.co.ke: When Kenyans who invested in Dangote Refinery will get their first dividends",
+        "- 2026-12-07 · Tribune Online: Dangote Refinery secures MSCI Global Index inclusion 14 days after listing"
       ]
     },
     {
@@ -94,31 +90,55 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-09 · Oil & Gas Middle East: COOEC starts building two North Field compression platforms for QatarEnergy LNG",
-        "- 2026-12-07 · Zawya: Chinese group COOEC starts work on $4bln QatarEnergy LNG projects"
+        "- 2026-12-09 · Simply Wall St: Which Funds With Oil And Gas Exposure Fit The Qatar LNG Squeeze?",
+        "- 2026-12-09 · kalkine.ca: Qatar LNG Shipping Risk Raises Fresh Concerns for Global Gas Buyers"
       ]
     },
     {
-      "ref": "terminal/corpus-christi",
+      "ref": "pipeline/nord-stream-1",
+      "kind": "story",
+      "outcome": "rejected",
+      "detail": "page has no publication date",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "nord-stream-2022-blasts",
+        "url": "https://www.brusselstimes.com/justice-world/2443329/three-more-suspects-shortlisted-in-the-nord-stream-sabotage-case",
+        "publisher": "Brussels Times",
+        "quote": "Explosives were placed on the Nord Stream pipelines, which run from Russia to Germany, in September 2022, causing underwater blasts.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      },
+      "headlines": [
+        "- 2026-12-10 · Laodong.vn: Nord Stream explosion suspect used to be militaryly trained in Germany",
+        "- 2026-12-09 · The Brussels Times: Three more suspects shortlisted in the Nord Stream sabotage case",
+        "- 2026-12-09 · Yahoo: Investigators identify three more suspects in Nord Stream blasts",
+        "- 2026-12-09 · The Eastern Herald: German Investigators Name 3 More Suspects in Nord Stream Sabotage Case",
+        "- 2026-12-09 · Il Politico Web: Nord Stream trial: German police ID three more alleged saboteurs, and Zelensky's \"officially\" isn't cutting it",
+        "- 2026-12-09 · Operativ Məlumat Mərkəzi: Germany names seven defendants in Nord Stream bombing case",
+        "- 2026-12-08 · Operativ Məlumat Mərkəzi: Germany identifies skipper of yacht linked to Nord Stream blasts",
+        "- 2026-12-07 · Shipping Telegraph: Germany indicts Ukrainian over Nord Stream pipeline blasts"
+      ]
+    },
+    {
+      "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-09 · kiiitv.com: Port of Corpus Christi approves nearly $23 million Harbor Point Park project",
-        "- 2026-12-09 · Yahoo: Who will fill three seats on the Port of Corpus Christi Commission?",
-        "- 2026-12-09 · kiiitv.com: Port of Corpus Christi approves nearly $23 million waterfront park project",
-        "- 2026-12-08 · Texas Scorecard: Port of Corpus Christi Approves Nearly $23 Million Waterfront Project"
+        "- 2026-12-09 · EnergyNow.com: Western Powers Were Unable to Secure Shipping in the Red Sea. Hormuz Will Be Harder",
+        "- 2026-12-07 · www.sabanew.net: Taiz Siege Merits Same Global Attention as Threats to Red Sea Shipping, Foreign Minister Says"
       ]
     },
     {
-      "ref": "chokepoint/malacca",
+      "ref": "refinery/us-california-el-segundo",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-09 · شبكة تواصل الإخبارية: Great Nicobar’s new ports and airfields give India a closer watch on the Malacca Strait",
-        "- 2026-12-09 · GIS Reports: Strait of Malacca as next global chokepoint",
-        "- 2026-12-09 · WION: Great Nicobar’s new ports and airfields give India a closer watch on the Malacca Strait"
+        "- 2026-12-09 · TradingView: Chevron El Segundo refinery reports unplanned flare event"
       ]
     },
     {
@@ -127,26 +147,45 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-09 · ProjectsMonitor: L&T and Torrent Power form JV for 10 KTPA green hydrogen project at IOC’s Panipat refinery"
+        "- 2026-12-10 · Industry Odisha: L&T, Torrent Power team up on green hydrogen, starting with IOC's Panipat refinery"
       ]
     },
     {
-      "ref": "lng/gem-t100000130598-export",
+      "ref": "terminal/corpus-christi",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-09 · Oil & Gas Middle East: COOEC starts building two North Field compression platforms for QatarEnergy LNG",
-        "- 2026-12-07 · Zawya: Chinese group COOEC starts work on $4bln QatarEnergy LNG projects"
+        "- 2026-12-09 · kiiitv.com: Who will fill three seats on the Port of Corpus Christi Commission?",
+        "- 2026-12-08 · Yahoo: Port of Corpus Christi unanimously approves nearly $23M Harbor Point project"
       ]
     },
     {
-      "ref": "terminal/sidi-kerir",
+      "ref": "field/gem-l100000312464",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-09 · Oil & Gas Middle East: Sidi Kerir restart due in 2-3 days"
+        "- 2026-12-09 · Natural Gas Intelligence: Hormuz Constraints Delay Qatar’s North Field South, West LNG Expansion Projects"
+      ]
+    },
+    {
+      "ref": "pipeline/cpc",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-09 · Pipeline and Gas Journal: 1.5 MMbbl/d: CPC Blend exports via Caspian Pipeline Consortium to rise in December, traders say",
+        "- 2026-12-09 · Baird Maritime: Caspian Pipeline crude exports projected to rise in December, but still below normal levels"
+      ]
+    },
+    {
+      "ref": "terminal/fujairah",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-09 · Bloomberg.com: Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount"
       ]
     }
   ]
