@@ -143,6 +143,10 @@
     "file": "favicons/apnews.com.png",
     "checkedAt": "2026-11-21"
   },
+  "arabamericannews.com": {
+    "file": "favicons/arabamericannews.com.ico",
+    "checkedAt": "2026-12-11"
+  },
   "arabcanadanews.ca": {
     "file": null,
     "checkedAt": "2026-11-27"
@@ -363,6 +367,10 @@
     "file": "favicons/briefs.co.png",
     "checkedAt": "2026-11-08"
   },
+  "brusselstimes.com": {
+    "file": "favicons/brusselstimes.com.jpg",
+    "checkedAt": "2026-12-11"
+  },
   "bsinews.id": {
     "file": "favicons/bsinews.id.png",
     "checkedAt": "2026-11-26"
@@ -574,6 +582,10 @@
   "dailyecho.co.uk": {
     "file": "favicons/dailyecho.co.uk.ico",
     "checkedAt": "2026-11-22"
+  },
+  "dailyexcelsior.com": {
+    "file": "favicons/dailyexcelsior.com.jpg",
+    "checkedAt": "2026-12-11"
   },
   "dailynigerian.com": {
     "file": null,
@@ -1233,7 +1245,7 @@
   },
   "hstoday.us": {
     "file": null,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-12-11"
   },
   "humenglish.com": {
     "file": null,
@@ -1693,7 +1705,7 @@
   },
   "malaymail.com": {
     "file": null,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-11"
   },
   "manilatimes.net": {
     "file": "favicons/manilatimes.net.png",
@@ -1963,13 +1975,17 @@
     "file": "favicons/newarab.com.ico",
     "checkedAt": "2026-11-08"
   },
+  "newindianexpress.com": {
+    "file": "favicons/newindianexpress.com.ico",
+    "checkedAt": "2026-12-11"
+  },
   "news.antiwar.com": {
     "file": "favicons/news.antiwar.com.png",
     "checkedAt": "2026-11-25"
   },
   "news.az": {
     "file": null,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-11"
   },
   "news.cgtn.com": {
     "file": "favicons/news.cgtn.com.png",
@@ -2157,7 +2173,7 @@
   },
   "oilandgasmiddleeast.com": {
     "file": null,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-11"
   },
   "oilprice.com": {
     "file": "favicons/oilprice.com.png",
@@ -2441,7 +2457,7 @@
   },
   "safety4sea.com": {
     "file": null,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-11"
   },
   "saharareporters.com": {
     "file": "favicons/saharareporters.com.ico",
@@ -2893,7 +2909,7 @@
   },
   "tradewindsnews.com": {
     "file": null,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-11"
   },
   "tradingpedia.com": {
     "file": null,
@@ -2976,8 +2992,8 @@
     "checkedAt": "2026-11-28"
   },
   "ukrinform.net": {
-    "file": null,
-    "checkedAt": "2026-11-11"
+    "file": "favicons/ukrinform.net.ico",
+    "checkedAt": "2026-12-11"
   },
   "ukrmedia.news": {
     "file": "favicons/ukrmedia.news.jpg",
