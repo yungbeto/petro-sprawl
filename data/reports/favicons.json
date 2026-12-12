@@ -469,7 +469,7 @@
   },
   "chemanalyst.com": {
     "file": null,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-12"
   },
   "chemicals.economictimes.indiatimes.com": {
     "file": null,
@@ -586,6 +586,10 @@
   "dailyexcelsior.com": {
     "file": "favicons/dailyexcelsior.com.jpg",
     "checkedAt": "2026-12-11"
+  },
+  "dailygazette.com": {
+    "file": "favicons/dailygazette.com.ico",
+    "checkedAt": "2026-12-12"
   },
   "dailynigerian.com": {
     "file": null,
@@ -1677,7 +1681,7 @@
   },
   "logisticsmiddleeast.com": {
     "file": null,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-12"
   },
   "lokmattimes.com": {
     "file": "favicons/lokmattimes.com.png",
@@ -2074,6 +2078,10 @@
   "newstodaynet.com": {
     "file": null,
     "checkedAt": "2026-11-07"
+  },
+  "newswav.com": {
+    "file": "favicons/newswav.com.png",
+    "checkedAt": "2026-12-12"
   },
   "newsweek.com": {
     "file": "favicons/newsweek.com.png",
@@ -3034,6 +3042,10 @@
   "vietnam.vn": {
     "file": "favicons/vietnam.vn.ico",
     "checkedAt": "2026-11-08"
+  },
+  "voennoedelo.com": {
+    "file": "favicons/voennoedelo.com.ico",
+    "checkedAt": "2026-12-12"
   },
   "voiceofemirates.com": {
     "file": "favicons/voiceofemirates.com.png",
