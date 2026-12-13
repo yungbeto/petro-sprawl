@@ -1,38 +1,38 @@
 {
-  "recordedAt": "2026-12-12T22:36:30.119Z",
+  "recordedAt": "2026-12-13T13:43:42.226Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 13,
-      "failed": 50,
-      "articles": 2,
+      "requests": 10,
+      "failed": 49,
+      "articles": 11,
       "errors": [
         "answered 429",
         "answered 429",
-        "fetch failed",
-        "fetch failed",
         "answered 429"
       ]
     },
     "google-news": {
-      "requests": 53,
-      "failed": 0,
-      "articles": 811,
-      "errors": []
+      "requests": 55,
+      "failed": 1,
+      "articles": 799,
+      "errors": [
+        "answered 429"
+      ]
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-12"
+    "lastOk": "2026-12-13"
   },
-  "stories": 24,
-  "candidates": 10,
+  "stories": 20,
+  "candidates": 6,
   "usage": {
-    "input": 246922,
-    "output": 14484,
-    "searches": 15
+    "input": 83237,
+    "output": 5589,
+    "searches": 5
   },
-  "estimatedCostUsd": 0.182,
+  "estimatedCostUsd": 0.061,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -41,76 +41,44 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
-        "publisher": "Anadolu",
-        "quote": "was abandoned off the southern coast of the Strait of Hormuz",
+        "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298",
+        "publisher": "Arab News",
+        "quote": "Three tankers have struck naval mines and caught fire in the Strait of Hormuz since Saturday night",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-12-12",
-        "eventText": "Iran's IRGC Navy says a supertanker carrying 2 million barrels of crude caught fire after striking a naval mine south of the Strait of Hormuz."
+        "eventAt": "",
+        "eventText": ""
       },
       "headlines": [
-        "- 2026-12-12 · Anadolu Ajansı: Supertanker catches fire after striking naval mine in Hormuz: Iran's IRGC",
-        "- 2026-12-12 · Middle East Eye: IRGC navy says supertanker exploded after hitting Hormuz mine",
-        "- 2026-12-12 · Tasnim: Supertanker Hits Sea Mine South of Strait of Hormuz",
-        "- 2026-12-12 · The Jerusalem Post: Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says",
-        "- 2026-12-12 · DNE Africa: Hormuz mine crisis: Iran says 2mn-barrel tanker ablaze",
-        "- 2026-12-12 · Investing.com: Iran widens shipping attacks beyond Hormuz to Fujairah anchorage",
-        "- 2026-12-12 · A News: Supertanker catches fire after striking naval mine in Hormuz: Iran's IRGC",
-        "- 2026-12-12 · Container Management: Iran's Hormuz authority to bar ships that call at Israeli ports from 2027 for two years",
-        "- 2026-12-12 · IndraStra Global: Qatar Can Afford the Hormuz Shock but Cannot Route Around It",
-        "- 2026-12-12 · Anadolu Ajansı: Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India",
-        "- 2026-12-12 · AzerNews: Two oil tankers hit naval mines in Strait of Hormuz",
-        "- 2026-12-12 · Marine Insight: Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027",
-        "- 2026-12-12 · Yeni Safak English: Supertanker catches fire after hitting sea mine south of Hormuz: IRGC | Middle East News",
-        "- 2026-12-12 · NDTV: Tanker Carrying 19 Indian Seafarers Targeted In Hormuz, All Safe: Minister",
-        "- 2026-12-12 · WANA News Agency: IRGC Navy Reports Explosion and Fire on SuperTanker South of Strait of Hormuz"
+        "- 2026-12-13 · Arab News: Iran says three tankers hit naval mines in Strait of Hormuz",
+        "- 2026-12-13 · Bloomberg.com: Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+        "- 2026-12-13 · The Jerusalem Post: Iran says three tankers hit naval mines in Strait of Hormuz",
+        "- 2026-12-13 · Howl.Link: Hormuz Supertanker Explosion: Q&A on Iran’s Mine Claim – The Pakistan Daily",
+        "- 2026-12-13 · Tasnim: Three Tankers Hit Sea Mines in Strait of Hormuz",
+        "- 2026-12-13 · WANA News Agency: Hormuz and the Limits of Strategic Patience",
+        "- 2026-12-13 · Al Arabiya English: Iran says three tankers struck mines, caught fire in Strait of Hormuz",
+        "- 2026-12-13 · The Times of Israel: Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’",
+        "- 2026-12-13 · Jordan News: Iran: Three Tankers Strike Mines in Strait of Hormuz...",
+        "- 2026-12-13 · شفق نيوز: Shafaq News..IRGC: Three oil tankers hit naval mines in Strait of Hormuz",
+        "- 2026-12-13 · DNE Africa: Hormuz mines: Iran says 3 tankers hit and on fire",
+        "- 2026-12-13 · Anadolu Ajansı: Iran says 3 oil tankers caught fire after hitting naval mines in Strait of Hormuz",
+        "- 2026-12-13 · NewsCord: IRGC Says Three Oil Tankers Hit Mines and Caught Fire in Strait of Hormuz: 12 outlets compared",
+        "- 2026-12-13 · WANA News Agency: IRGC: Three Oil Tankers Explode in Strait of Hormuz Despite US Escort",
+        "- 2026-12-13 · Vocal: The Oil Glut After the Strait of Hormuz Crisis"
       ]
     },
     {
-      "ref": "chokepoint/hormuz",
+      "ref": "chokepoint/babelm",
       "kind": "story",
-      "outcome": "review",
-      "detail": "event 2026-12-12",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
-        "publisher": "Anadolu",
-        "quote": "was abandoned off the southern coast of the Strait of Hormuz",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-12",
-        "eventText": "Iran's IRGC Navy says a supertanker carrying 2 million barrels of crude caught fire after striking a naval mine south of the Strait of Hormuz."
-      }
-    },
-    {
-      "ref": "terminal/ust-luga",
-      "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ust-luga-2026-11-11",
-        "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/121126-russian-baltic-port-of-ust-luga-attacked-by-drones",
-        "publisher": "S&P Global",
-        "quote": "the port of Ust-Luga was hit by multiple drone strikes overnight",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-11",
-        "eventText": "Drone strikes hit the Ust-Luga port overnight, causing fires that Leningrad's governor later said were fully extinguished."
-      },
+      "outcome": "nothing",
       "headlines": [
-        "- 2026-12-12 · S&P Global: Russian Baltic port of Ust-Luga attacked by drones",
-        "- 2026-12-12 · АНТИКОР: Ukrainian military struck 2 Russian oil refineries, 2 defence plants and the port of Ust-Luga • ANTIKOR portal",
-        "- 2026-12-11 · Demócrata: Russia denounces drone attacks on the port of Ust-Luga, in the Leningrad region",
-        "- 2026-12-11 · Inkorr: Ukrainian Forces Target Novatek-Ust-Luga Refinery, Crippling Vital Fuel Supplies for Russian Military"
+        "- 2026-12-13 · ABNA English: Disruptions in Strait Hormuz and Bab el-Mandeb Affect Livelihoods and Daily Lives, Says Pakistan PM",
+        "- 2026-12-13 · Traders Union: Iran’s waning influence complicates Red Sea shipping outlook",
+        "- 2026-12-13 · BusinessToday Malaysia: Yemen’s Houthis Claim Attacks On Jeddah Port And Saudi Oil Pipeline",
+        "- 2026-12-11 · Decrypt: Ship traffic through the Bab el-Mandeb Strait week of December 14?",
+        "- 2026-12-11 · The Detroit News: Yemen's Houthis threaten Saudi capital's towers, Jeddah port"
       ]
     },
     {
@@ -119,47 +87,17 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-12 · MarketForces Africa: Dangote Refinery Drops By N8.9trn As Investors Offload Shares",
-        "- 2026-12-12 · Proshare: Dangote Refinery IPO: Is This IPO Halal? Testing the Offer Against Its Numbers",
-        "- 2026-12-11 · Trendsnafrica: Africa Faces Growing Jet Fuel Supply Risks In 2027 Despite Dangote Refinery’s Rising Output"
+        "- 2026-12-13 · GhanaWeb: Dangote Refinery Shares: How soon will returns come?",
+        "- 2026-12-13 · Independent Newspaper Nigeria: Inside the N65.87 Trillion Dangote Refinery Squeeze"
       ]
     },
     {
-      "ref": "chokepoint/babelm",
+      "ref": "pipeline/nord-stream-1",
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-12-12 · Arab News PK: Pakistan says Hormuz, Bab Al-Mandab disruptions affecting lives and livelihoods worldwide",
-        "- 2026-12-12 · Time Magazine: Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping",
-        "- 2026-12-12 · The Express Tribune: Disruptions in Hormuz, Bab el-Mandeb highlight strategic importance of maritime security: PM Shehbaz",
-        "- 2026-12-12 · MLQ.ai: Houthis claim strikes on Jeddah port and Saudi East-West oil pipeline",
-        "- 2026-12-12 · Devdiscourse: Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline",
-        "- 2026-12-12 · Roya News: Yemen's Houthis say targeted Riyadh, Jeddah port"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "rejected",
-      "detail": "quote not found on the page; page has no publication date",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://www.zawya.com/en/business",
-        "publisher": "Zawya",
-        "quote": "QatarEnergy has cancelled LNG deliveries to Edison since April",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-11 · Yahoo: Zahid’s Qatar LNG remarks risk confusion over resale to Japan",
-        "- 2026-12-11 · Zawya: Italy's Edison to receive QatarEnergy LNG cargo next week",
-        "- 2026-12-11 · www.marketscreener.com: Offshore Oil Engineering Co., Ltd. Announces Commencement Of Construction For QatarEnergy LNG Qatar NFPS COMP5 EPC Project",
-        "- 2026-12-11 · EXPRO Consulting: Edison expects first QatarEnergy LNG cargo since April"
+        "- 2026-12-12 · DW.com: Nord Stream: Could Germany return to Russian gas imports?",
+        "- 2026-12-12 · ESA: Satellites detect methane plume in Nord Stream leak"
       ]
     },
     {
@@ -168,81 +106,37 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-11 · EFE Comunica: Tokayev celebrates 30th anniversary of Caspian Pipeline",
         "- 2026-12-11 · Qazinform: CPC to increase oil transportation to 71.5 mln tons",
-        "- 2026-12-11 · Qazinform: Tokayev hails CPC’s role in establishing Kazakhstan as major oil producer",
-        "- 2026-12-11 · Trend News Agency: Tokayev says CPC gave powerful impetus to Kazakhstan's oil industry",
-        "- 2026-12-11 · Trend News Agency: CPC transports over 80% of Kazakhstan's oil exports - Tokayev"
+        "- 2026-12-11 · Qazinform: CPC expects to ship around 69 million tonnes of oil in 2026"
       ]
     },
     {
-      "ref": "pipeline/nord-stream-1",
+      "ref": "chokepoint/malacca",
       "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-12 · Volcano Discovery: Weak mag. 2.1 earthquake - Strait of Malacca, 52 km east of Pulau Bengkalis Island, Riau, Indonesia, on Sunday, Dec 13, 2026, at 05:39 am (GMT +7)",
+        "- 2026-12-11 · Decrypt: Ship traffic through the Malacca Strait week of December 14?"
+      ]
+    },
+    {
+      "ref": "pipeline/druzhba-north",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "page has no publication date",
       "draft": {
         "action": "add_source",
-        "disruptionId": "nord-stream-2022-blasts",
-        "url": "https://www.botasot.info/evrope-bota/2518601/kroacia-arreston-te-dyshuarin-e-dyte-ne-rastin-nord-stream/",
-        "publisher": "Bota Sot",
-        "quote": "Një i dyshuar i dytë i akuzuar për pjesëmarrje në shpërthimet e tubacionit të gazit Nord Stream",
+        "disruptionId": "druzhba-north-2026-kazakh-halt",
+        "url": "https://interfax.com/newsroom/top-stories/119849/",
+        "publisher": "Interfax",
+        "quote": "Oil shipments from Kazakhstan to Germany via the Druzhba pipeline ceased from May 2026",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "",
         "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-12 · Diplomacy and Law: The Nord Stream Conspiracy Review: Is It Credible?",
-        "- 2026-12-11 · Bota Sot: Croatia arrests second suspect in Nord Stream case",
-        "- 2026-12-11 · Bota Sot: Sabotage of Nord Stream pipelines, Moscow demands answers from the US"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130598-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-11 · Zawya: Italy's Edison to receive QatarEnergy LNG cargo next week",
-        "- 2026-12-11 · www.marketscreener.com: Offshore Oil Engineering Co., Ltd. Announces Commencement Of Construction For QatarEnergy LNG Qatar NFPS COMP5 EPC Project",
-        "- 2026-12-11 · EXPRO Consulting: Edison expects first QatarEnergy LNG cargo since April"
-      ]
-    },
-    {
-      "ref": "terminal/fujairah",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-12 · Investing.com: Iran widens shipping attacks beyond Hormuz to Fujairah anchorage"
-      ]
-    },
-    {
-      "ref": "chokepoint/turkish",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-12 · Britannica: Why has control of the Turkish Straits affected Turkey’s relationships with other countries?"
-      ]
-    },
-    {
-      "ref": "terminal/sheskharis",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "page is older than 14 days",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "sheskharis-2026-drone-attacks",
-        "url": "https://glavnoe.in.ua/en/news-en/naval-base-kalibr-carrying-ships-and-oil-terminal-hit-in-novorossiysk-security-service-of-ukraine-says",
-        "publisher": "Glavnoe",
-        "quote": "infrastructure at the Sheskharis terminal used for oil loading.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-09-09",
-        "eventText": "Ukraine's Security Service says it hit infrastructure at the Sheskharis terminal used for oil loading in Novorossiysk."
       }
     }
   ]

@@ -655,6 +655,10 @@
     "file": "favicons/deccanherald.com.png",
     "checkedAt": "2026-11-13"
   },
+  "decrypt.co": {
+    "file": "favicons/decrypt.co.png",
+    "checkedAt": "2026-12-13"
+  },
   "defence.in": {
     "file": "favicons/defence.in.png",
     "checkedAt": "2026-11-15"
@@ -851,6 +855,10 @@
     "file": "favicons/en.sedaily.com.png",
     "checkedAt": "2026-11-14"
   },
+  "en.vijesti.me": {
+    "file": "favicons/en.vijesti.me.ico",
+    "checkedAt": "2026-12-13"
+  },
   "en.yenisafak.com": {
     "file": "favicons/en.yenisafak.com.ico",
     "checkedAt": "2026-11-06"
@@ -921,7 +929,7 @@
   },
   "english.alarabiya.net": {
     "file": null,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-13"
   },
   "english.anf-news.com": {
     "file": "favicons/english.anf-news.com.png",
@@ -1184,8 +1192,8 @@
     "checkedAt": "2026-11-24"
   },
   "guardian.ng": {
-    "file": null,
-    "checkedAt": "2026-11-28"
+    "file": "favicons/guardian.ng.ico",
+    "checkedAt": "2026-12-13"
   },
   "gulf-times.com": {
     "file": "favicons/gulf-times.com.png",
@@ -2099,6 +2107,10 @@
     "file": null,
     "checkedAt": "2026-11-07"
   },
+  "newsukraine.rbc.ua": {
+    "file": "favicons/newsukraine.rbc.ua.png",
+    "checkedAt": "2026-12-13"
+  },
   "newswav.com": {
     "file": "favicons/newswav.com.png",
     "checkedAt": "2026-12-12"
@@ -2154,6 +2166,10 @@
   "noticiasambientales.com": {
     "file": null,
     "checkedAt": "2026-11-27"
+  },
+  "nournews.ir": {
+    "file": "favicons/nournews.ir.ico",
+    "checkedAt": "2026-12-13"
   },
   "nwitimes.com": {
     "file": "favicons/nwitimes.com.ico",
@@ -2277,7 +2293,7 @@
   },
   "palestinechronicle.com": {
     "file": null,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-13"
   },
   "parstoday.ir": {
     "file": null,
@@ -2437,7 +2453,7 @@
   },
   "report.az": {
     "file": null,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-13"
   },
   "reuters.com": {
     "file": "favicons/reuters.com.ico",
@@ -3067,6 +3083,10 @@
     "file": "favicons/vietnam.vn.ico",
     "checkedAt": "2026-11-08"
   },
+  "vocal.media": {
+    "file": "favicons/vocal.media.ico",
+    "checkedAt": "2026-12-13"
+  },
   "voennoedelo.com": {
     "file": "favicons/voennoedelo.com.ico",
     "checkedAt": "2026-12-12"
@@ -3074,6 +3094,10 @@
   "voiceofemirates.com": {
     "file": "favicons/voiceofemirates.com.png",
     "checkedAt": "2026-11-06"
+  },
+  "volcanodiscovery.com": {
+    "file": "favicons/volcanodiscovery.com.png",
+    "checkedAt": "2026-12-13"
   },
   "vovworld.vn": {
     "file": "favicons/vovworld.vn.ico",
