@@ -1,72 +1,71 @@
 {
-  "recordedAt": "2026-12-13T13:43:42.226Z",
+  "recordedAt": "2026-12-14T05:51:11.525Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 10,
-      "failed": 49,
-      "articles": 11,
+      "requests": 7,
+      "failed": 52,
+      "articles": 7,
       "errors": [
+        "fetch failed",
         "answered 429",
-        "answered 429",
-        "answered 429"
+        "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 55,
-      "failed": 1,
+      "requests": 54,
+      "failed": 0,
       "articles": 799,
-      "errors": [
-        "answered 429"
-      ]
+      "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-13"
+    "lastOk": "2026-12-14"
   },
-  "stories": 20,
+  "stories": 18,
   "candidates": 6,
   "usage": {
-    "input": 83237,
-    "output": 5589,
-    "searches": 5
+    "input": 95016,
+    "output": 5201,
+    "searches": 6
   },
-  "estimatedCostUsd": 0.061,
+  "estimatedCostUsd": 0.072,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "committed",
+      "outcome": "unreadable",
+      "detail": "page answered 403",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298",
+        "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381",
         "publisher": "Arab News",
-        "quote": "Three tankers have struck naval mines and caught fire in the Strait of Hormuz since Saturday night",
+        "quote": "A tanker was struck by an unidentified projectile in the Strait of Hormuz, sparking a fire aboard the vessel",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-14",
+        "eventText": "UKMTO says a tanker is struck by an unidentified projectile in the Strait of Hormuz, causing a fire onboard."
       },
       "headlines": [
-        "- 2026-12-13 · Arab News: Iran says three tankers hit naval mines in Strait of Hormuz",
-        "- 2026-12-13 · Bloomberg.com: Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
-        "- 2026-12-13 · The Jerusalem Post: Iran says three tankers hit naval mines in Strait of Hormuz",
-        "- 2026-12-13 · Howl.Link: Hormuz Supertanker Explosion: Q&A on Iran’s Mine Claim – The Pakistan Daily",
-        "- 2026-12-13 · Tasnim: Three Tankers Hit Sea Mines in Strait of Hormuz",
-        "- 2026-12-13 · WANA News Agency: Hormuz and the Limits of Strategic Patience",
-        "- 2026-12-13 · Al Arabiya English: Iran says three tankers struck mines, caught fire in Strait of Hormuz",
-        "- 2026-12-13 · The Times of Israel: Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’",
-        "- 2026-12-13 · Jordan News: Iran: Three Tankers Strike Mines in Strait of Hormuz...",
-        "- 2026-12-13 · شفق نيوز: Shafaq News..IRGC: Three oil tankers hit naval mines in Strait of Hormuz",
-        "- 2026-12-13 · DNE Africa: Hormuz mines: Iran says 3 tankers hit and on fire",
-        "- 2026-12-13 · Anadolu Ajansı: Iran says 3 oil tankers caught fire after hitting naval mines in Strait of Hormuz",
-        "- 2026-12-13 · NewsCord: IRGC Says Three Oil Tankers Hit Mines and Caught Fire in Strait of Hormuz: 12 outlets compared",
-        "- 2026-12-13 · WANA News Agency: IRGC: Three Oil Tankers Explode in Strait of Hormuz Despite US Escort",
-        "- 2026-12-13 · Vocal: The Oil Glut After the Strait of Hormuz Crisis"
+        "- 2026-12-14 · Reuters: Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+        "- 2026-12-14 · The Free Press: I Took a Vacation to the Strait of Hormuz",
+        "- 2026-12-14 · Seatrade Maritime News: Two confirmed attacks in Hormuz as US and Iran trade counter claims",
+        "- 2026-12-14 · アラブニュース: Iran says 5 tankers hit naval mines in Strait of Hormuz",
+        "- 2026-12-14 · Energy Connects: Oil Trades Near August Low as Glut Concerns Outweigh Hormuz",
+        "- 2026-12-14 · chinadailyhk: US denies Iranian claims of 5 oil tankers hitting mines in Hormuz Strait",
+        "- 2026-12-14 · Arab News: Tanker struck in Hormuz as Kuwait responds to hostile drone attacks",
+        "- 2026-12-14 · WANA News Agency: IRGC Spokesman Responds to CENTCOM’s Denial of Sea Mine Incidents in Hormuz",
+        "- 2026-12-14 · The National: From the Black Sea to Hormuz, Romanian official warns of interconnected security threats",
+        "- 2026-12-14 · NewsCord: Iran’s Army Says It Destroyed U.S. MQ-9 Drone East of Strait of Hormuz: 7 outlets compared",
+        "- 2026-12-14 · Asia News Network: Food price risks persist for Bangladesh amid Hormuz disruption",
+        "- 2026-12-14 · Energy News Beat: Iran Says Mines Hit Five Tankers in Hormuz, and Israel's New Prime Minister Faces His First Test",
+        "- 2026-12-14 · Rudaw: Trump threatens renewed military action against Iran as tensions mount in Hormuz",
+        "- 2026-12-14 · Mehr News Agency: Iran army destroys US MQ-9 drone near Strait of Hormuz",
+        "- 2026-12-14 · Shipping Telegraph: Iran bars Hormuz for ships calling at Israel as US calls G20 to sanction Iran"
       ]
     },
     {
@@ -74,11 +73,11 @@
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-12-13 · ABNA English: Disruptions in Strait Hormuz and Bab el-Mandeb Affect Livelihoods and Daily Lives, Says Pakistan PM",
-        "- 2026-12-13 · Traders Union: Iran’s waning influence complicates Red Sea shipping outlook",
-        "- 2026-12-13 · BusinessToday Malaysia: Yemen’s Houthis Claim Attacks On Jeddah Port And Saudi Oil Pipeline",
-        "- 2026-12-11 · Decrypt: Ship traffic through the Bab el-Mandeb Strait week of December 14?",
-        "- 2026-12-11 · The Detroit News: Yemen's Houthis threaten Saudi capital's towers, Jeddah port"
+        "- 2026-12-13 · FTL Somalia: The Bab el-Mandeb Partnership: Washington Praises Djibouti's Somalia Role as Funding Shrinks",
+        "- 2026-12-12 · EnergyNow: Oil Prices Unlikely to Fall as Houthi Attacks Threaten Saudi Export Routes, Middle East Expert Warns",
+        "- 2026-12-12 · The Times of Israel: Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison",
+        "- 2026-12-11 · Britannica: Red Sea - Trade, Shipping, Fisheries",
+        "- 2026-12-11 · The Hindu: Yemen’s Houthis threaten Saudi capital's towers, Jeddah port"
       ]
     },
     {
@@ -87,17 +86,9 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-13 · GhanaWeb: Dangote Refinery Shares: How soon will returns come?",
-        "- 2026-12-13 · Independent Newspaper Nigeria: Inside the N65.87 Trillion Dangote Refinery Squeeze"
-      ]
-    },
-    {
-      "ref": "pipeline/nord-stream-1",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-12 · DW.com: Nord Stream: Could Germany return to Russian gas imports?",
-        "- 2026-12-12 · ESA: Satellites detect methane plume in Nord Stream leak"
+        "- 2026-12-14 · Tribune Online: Dangote Refinery loses N8.9trn in market value as shares slide 11.8%",
+        "- 2026-12-13 · Energy Focus Report: Dangote Refinery Rewards Academic Excellence with Scholarships for Host Community Students",
+        "- 2026-12-13 · Daily Post Nigeria: Petrol remains expensive in Abuja despite Dangote Refinery price reductions"
       ]
     },
     {
@@ -106,38 +97,25 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-11 · Qazinform: CPC to increase oil transportation to 71.5 mln tons",
-        "- 2026-12-11 · Qazinform: CPC expects to ship around 69 million tonnes of oil in 2026"
+        "- 2026-12-11 · infohub.kz: Tokayev: Caspian Pipeline Consortium is a project of geopolitical significance"
       ]
     },
     {
-      "ref": "chokepoint/malacca",
+      "ref": "pipeline/nord-stream-1",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-12 · Volcano Discovery: Weak mag. 2.1 earthquake - Strait of Malacca, 52 km east of Pulau Bengkalis Island, Riau, Indonesia, on Sunday, Dec 13, 2026, at 05:39 am (GMT +7)",
-        "- 2026-12-11 · Decrypt: Ship traffic through the Malacca Strait week of December 14?"
+        "- 2026-12-13 · X: 🇺🇦🇺🇸🇷🇺 The CIA reportedly warned Ukraine not to blow up Nord Stream... and got it in writing. They did it anyway. Bojan Pancevski is Chief European Political Correspondent for the WSJ and author of \"The Nord Stream Conspiracy.\" He says a Ukrainian spe",
+        "- 2026-12-11 · EnergyNow.com: “I’M NOT JOKING” – Putin Urges Germany to Make Decision on Buying Russian Gas Again via Nord Stream"
       ]
     },
     {
-      "ref": "pipeline/druzhba-north",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "page has no publication date",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "druzhba-north-2026-kazakh-halt",
-        "url": "https://interfax.com/newsroom/top-stories/119849/",
-        "publisher": "Interfax",
-        "quote": "Oil shipments from Kazakhstan to Germany via the Druzhba pipeline ceased from May 2026",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
+      "ref": "terminal/sidi-kerir",
+      "kind": "story",
+      "outcome": "nothing",
+      "headlines": [
+        "- 2026-12-12 · EnterpriseAM: Saudi crude is loading again at Sidi Kerir terminal after ten days without a cargo"
+      ]
     }
   ]
 }
