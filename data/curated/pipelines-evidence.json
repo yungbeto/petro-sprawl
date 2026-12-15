@@ -16,6 +16,14 @@
       {
         "status": "offline",
         "sourceType": "press",
+        "statement": "The article reports that the Nord Stream pipelines have been out of service since the 2022 damage, and that Moscow's foreign ministry says they could be relaunched within about a month if Germany agrees (Wisevoter).",
+        "url": "https://wisevoter.com/world/2026/11/27/russia-nord-stream-relaunch-one-month",
+        "observedAt": "2026-11-27",
+        "recordedAt": "2026-12-15"
+      },
+      {
+        "status": "offline",
+        "sourceType": "press",
         "statement": "The article reports that Nord Stream 1 has been inoperable since an explosion in mid-2022 (The European Post).",
         "url": "https://theeuropeanpost.eu/brussels-today/russian-gas-phase-out-leaves-no-road-back-for-nord-stream/",
         "observedAt": "2026-10-31",
@@ -60,6 +68,14 @@
       "gem-p0752"
     ],
     "evidence": [
+      {
+        "status": "idle",
+        "sourceType": "press",
+        "statement": "Reports that the Nord Stream pipelines, which run from Russia to Germany under the Baltic Sea, are no longer operational (RFE/RL).",
+        "url": "https://oilprice.com/Energy/Energy-General/Germany-Is-Dismantling-a-Nord-Stream-Power-Plant-for-Ukraine.html",
+        "observedAt": "2026-11-13",
+        "recordedAt": "2026-11-16"
+      },
       {
         "status": "idle",
         "sourceType": "press",
@@ -164,6 +180,22 @@
       }
     },
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "TASS, citing ENTSOG data, reports that TurkStream's European string ran at about 95% of capacity in November 2026, with average flows of 54 million cubic meters per day (TASS).",
+        "url": "https://tass.com/economy/2227305",
+        "observedAt": "2026-11-30",
+        "recordedAt": "2026-12-07"
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Reuters calculations show Gazprom's average daily supplies to Europe via TurkStream fell 4% year on year to 52.1 million cubic metres in October, totalling 1.62 bcm (Reuters).",
+        "url": "https://www.bairdmaritime.com/offshore/transport/russian-gas-flows-to-europe-via-undersea-pipeline-drop-in-october",
+        "observedAt": "2026-10-31",
+        "recordedAt": "2026-11-16"
+      },
       {
         "status": "operating",
         "sourceType": "press",
@@ -302,6 +334,30 @@
       "gem-p0551"
     ],
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Reports that OPEC's secretary general cited Aramco's quick repair and restart of the East-West Pipeline as an alternative export route amid Houthi attacks (Al Jazeera).",
+        "url": "https://aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais",
+        "observedAt": "2026-12-14",
+        "recordedAt": "2026-12-15"
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Aramco's third-quarter 2026 results, published November 3, 2026, say the company quickly restored loadings in the western region through the East-West Pipeline after disruptions in the quarter (Arab News).",
+        "url": "https://www.arabnews.com/business/aramcos-q3-profit-jumps-345-to-363bn-3009542",
+        "observedAt": "2026-11-03",
+        "recordedAt": "2026-12-07"
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Saudi state media reported that a limited fire from an attack on the East-West pipeline in the Medina region did not affect pipeline operations, citing an Energy Ministry source (Business Recorder).",
+        "url": "https://www.brecorder.com/news/40448133/saudi-east-west-oil-pipeline-hit-in-medina-region-state-media-reports",
+        "observedAt": "2026-11-09",
+        "recordedAt": "2026-11-30"
+      },
       {
         "status": "operating",
         "sourceType": "government",
@@ -464,6 +520,30 @@
     },
     "evidence": [
       {
+        "status": "reduced",
+        "sourceType": "press",
+        "statement": "Citing the IEA, the report says bypass-route shipments fell in November on lower loadings at the Fujairah terminal, the export point for the Habshan–Fujairah pipeline, after attacks on tankers, though it does not give ADCOP pipeline flows directly (The National).",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+        "observedAt": "2026-11-30",
+        "recordedAt": "2026-12-15"
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Reports that the existing Habshan to Fujairah line has operated since 2012 and can carry 1.5 million barrels of crude a day, with capacity expandable to 1.8 million, in a story on ADNOC disputing a third pipeline report (TokenPost).",
+        "url": "https://www.tokenpost.com/news/business/49477",
+        "observedAt": "2026-11-05",
+        "recordedAt": "2026-12-07"
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "The report says ADNOC currently operates a pipeline carrying Murban crude from onshore oilfields to Fujairah, and that a proposed third pipeline is under consideration (Times Kuwait).",
+        "url": "https://timeskuwait.com/abu-dhabi-plans-to-expand-crude-transport-capacity-to-fujairah/",
+        "observedAt": "2026-11-05",
+        "recordedAt": "2026-11-16"
+      },
+      {
         "status": "operating",
         "sourceType": "press",
         "statement": "Adnoc exports Murban through Fujairah without passing Hormuz: it reaches Fujairah by pipeline and loads outside the strait, where Vortexa reports record volumes (The National).",
@@ -515,6 +595,14 @@
       }
     },
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Crude loadings resumed at the Sidi Kerir terminal, the Mediterranean end of the SUMED pipeline, after none had taken place since November 30 (Bloomberg).",
+        "url": "https://rigzone.com/news/wire/loading_resumes_at_key_med_port_for_saudi_crude-11-dec-2026-185296-article",
+        "observedAt": "2026-12-11",
+        "recordedAt": "2026-12-15"
+      },
       {
         "status": "operating",
         "sourceType": "press",
@@ -823,6 +911,14 @@
       {
         "status": "operating",
         "sourceType": "press",
+        "statement": "CREA reports that crude oil loadings at Ust-Luga, the port BPS-2 ends at, recovered in October 2026, rising 17% month on month after the September drop (CREA).",
+        "url": "https://energyandcleanair.org/october-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
+        "observedAt": "2026-10-31",
+        "recordedAt": "2026-12-07"
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
         "statement": "After Ukrainian drone strikes on Ust-Luga, the port BPS-2 ends at, at the beginning of September, crude loadings there dropped 26% month on month (CREA).",
         "url": "https://energyandcleanair.org/september-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
         "observedAt": "2026-09-30",
@@ -933,6 +1029,14 @@
     "evidence": [
       {
         "status": "operating",
+        "sourceType": "press",
+        "statement": "Citing the State Statistical Committee, the report says the Baku–Tbilisi–Erzurum South Caucasus Pipeline carried 18,869.9 million cubic meters of gas in January–October 2026, down 1.4% year-on-year (Report).",
+        "url": "https://report.az/en/energy/azerbaijan-s-main-gas-pipeline-shipments-fall-0-3-in-january-october",
+        "observedAt": "2026-10-31",
+        "recordedAt": "2026-11-23"
+      },
+      {
+        "status": "operating",
         "sourceType": "government",
         "statement": "Azerbaijan's State Statistics Committee: 16.86 bcm moved through the Baku–Tbilisi–Erzurum pipeline in January to September 2026, 1.6% less than a year earlier (Trend).",
         "url": "https://www.trend.az/business/energy/4235605.html",
@@ -957,6 +1061,22 @@
     ],
     "autoMatch": false,
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Trend reports, citing Azerbaijan's Energy Ministry, that more than 106 bcm of gas has been transported through TANAP to date, with about 64 bcm delivered to European markets (Trend).",
+        "url": "https://www.trend.az/azerbaijan/4252176.html",
+        "observedAt": "2026-11-30",
+        "recordedAt": "2026-12-15"
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Energy Minister Bayraktar said TANAP transports Azerbaijani gas through Türkiye and has sufficient spare capacity for substantially larger export volumes (Azernews).",
+        "url": "https://www.azernews.az/region/266943.html",
+        "observedAt": "2026-11-06",
+        "recordedAt": "2026-11-16"
+      },
       {
         "status": "operating",
         "sourceType": "press",
@@ -995,6 +1115,14 @@
     ],
     "autoMatch": false,
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Reports that Morocco took 785 GWh of natural gas routed from Spain in August 2026, with deliveries transiting the Maghreb-Europe pipeline (Bytes Europe).",
+        "url": "https://www.byteseu.com/2461338/",
+        "observedAt": "2026-08-31",
+        "recordedAt": "2026-11-23"
+      },
       {
         "status": "reduced",
         "sourceType": "press",
@@ -1087,6 +1215,14 @@
     ],
     "autoMatch": false,
     "evidence": [
+      {
+        "status": "reduced",
+        "sourceType": "press",
+        "statement": "After a gas pipeline explosion near the Tishreen plant cut gas supplies, technical teams had begun gradually repressurizing the Arab Gas Pipeline between Adra and Deir Ali to bring the Deir Ali plant back into service (Misbar).",
+        "url": "https://www.misbar.com/en/editorial/2026/10/02/gas-pipeline-explosion-near-tishreen-plant-halts-three-power-stations-syria",
+        "observedAt": "2026-10-01",
+        "recordedAt": "2026-12-15"
+      },
       {
         "status": "operating",
         "sourceType": "government",
