@@ -372,8 +372,8 @@
     "checkedAt": "2026-11-13"
   },
   "brandiconimage.com": {
-    "file": null,
-    "checkedAt": "2026-11-30"
+    "file": "favicons/brandiconimage.com.ico",
+    "checkedAt": "2026-12-15"
   },
   "brandspurng.com": {
     "file": null,
@@ -1094,6 +1094,10 @@
   "foxnews.com": {
     "file": "favicons/foxnews.com.png",
     "checkedAt": "2026-11-09"
+  },
+  "foxsanantonio.com": {
+    "file": "favicons/foxsanantonio.com.png",
+    "checkedAt": "2026-12-15"
   },
   "france24.com": {
     "file": "favicons/france24.com.ico",
@@ -1866,6 +1870,10 @@
   "miragenews.com": {
     "file": "favicons/miragenews.com.png",
     "checkedAt": "2026-11-13"
+  },
+  "misbar.com": {
+    "file": "favicons/misbar.com.ico",
+    "checkedAt": "2026-12-15"
   },
   "mississippivalleypublishing.com": {
     "file": "favicons/mississippivalleypublishing.com.png",
@@ -2761,7 +2769,7 @@
   },
   "thecable.ng": {
     "file": null,
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-15"
   },
   "theconversation.com": {
     "file": "favicons/theconversation.com.ico",
@@ -2797,7 +2805,7 @@
   },
   "thefact.ng": {
     "file": null,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-15"
   },
   "thefp.com": {
     "file": "favicons/thefp.com.jpg",
@@ -3015,9 +3023,13 @@
     "file": "favicons/tribune.com.pk.png",
     "checkedAt": "2026-11-20"
   },
+  "tribuneindia.com": {
+    "file": "favicons/tribuneindia.com.png",
+    "checkedAt": "2026-12-15"
+  },
   "tribuneonlineng.com": {
     "file": null,
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-15"
   },
   "tripurastarnews.com": {
     "file": "favicons/tripurastarnews.com.png",
@@ -3150,6 +3162,10 @@
   "washingtonexaminer.com": {
     "file": "favicons/washingtonexaminer.com.webp",
     "checkedAt": "2026-11-07"
+  },
+  "washingtoninstitute.org": {
+    "file": null,
+    "checkedAt": "2026-12-15"
   },
   "wavy.com": {
     "file": "favicons/wavy.com.ico",
