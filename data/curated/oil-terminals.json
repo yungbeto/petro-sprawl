@@ -378,6 +378,15 @@
       {
         "status": "operating",
         "sourceType": "press",
+        "statement": "Bloomberg reported that crude loadings resumed at Sidi Kerir on Thursday, Dec. 10, after none since Nov. 30, with a single tanker completing loading that evening (Bloomberg).",
+        "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
+        "observedAt": "2026-12-10",
+        "recordedAt": "2026-12-15",
+        "unreviewed": true
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
         "statement": "Reports that crude shipments from Sidi Kerir port to Ulsan reached 361,000 tons in October 2026, after none through September (Seoul Economic Daily).",
         "url": "https://en.sedaily.com/finance/2026/11/09/ulsan-crude-imports-shift-to-india-egypt-as-mideast-crisis",
         "observedAt": "2026-10-31",
