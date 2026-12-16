@@ -263,6 +263,10 @@
     "file": "favicons/azernews.az.png",
     "checkedAt": "2026-11-14"
   },
+  "azertag.az": {
+    "file": null,
+    "checkedAt": "2026-12-16"
+  },
   "babel.ua": {
     "file": "favicons/babel.ua.png",
     "checkedAt": "2026-11-27"
@@ -2395,6 +2399,10 @@
     "file": "favicons/plat.az.png",
     "checkedAt": "2026-11-24"
   },
+  "pluang.com": {
+    "file": "favicons/pluang.com.png",
+    "checkedAt": "2026-12-16"
+  },
   "pmexpressng.com": {
     "file": "favicons/pmexpressng.com.png",
     "checkedAt": "2026-12-07"
@@ -3101,7 +3109,7 @@
   },
   "twaslnews1.twaslnews.com": {
     "file": null,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-16"
   },
   "twz.com": {
     "file": "favicons/twz.com.png",
@@ -3250,6 +3258,10 @@
   "wisevoter.com": {
     "file": "favicons/wisevoter.com.png",
     "checkedAt": "2026-11-21"
+  },
+  "wishtv.com": {
+    "file": "favicons/wishtv.com.png",
+    "checkedAt": "2026-12-16"
   },
   "withinnigeria.com": {
     "file": null,
