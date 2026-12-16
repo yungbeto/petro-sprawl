@@ -455,6 +455,10 @@
     "file": "favicons/ca.finance.yahoo.com.png",
     "checkedAt": "2026-11-06"
   },
+  "ca.investing.com": {
+    "file": null,
+    "checkedAt": "2026-12-16"
+  },
   "caspianpost.com": {
     "file": null,
     "checkedAt": "2026-12-08"
@@ -1379,6 +1383,10 @@
     "file": "favicons/indexbox.io.png",
     "checkedAt": "2026-11-14"
   },
+  "indianacitizen.org": {
+    "file": "favicons/indianacitizen.org.png",
+    "checkedAt": "2026-12-16"
+  },
   "indianchemicalnews.com": {
     "file": "favicons/indianchemicalnews.com.png",
     "checkedAt": "2026-11-20"
@@ -1462,6 +1470,10 @@
   "intellinews.com": {
     "file": null,
     "checkedAt": "2026-12-09"
+  },
+  "intelregion.com": {
+    "file": "favicons/intelregion.com.png",
+    "checkedAt": "2026-12-16"
   },
   "interestingengineering.com": {
     "file": "favicons/interestingengineering.com.png",
@@ -1950,6 +1962,10 @@
   "muslimnetwork.tv": {
     "file": "favicons/muslimnetwork.tv.png",
     "checkedAt": "2026-11-14"
+  },
+  "myind.net": {
+    "file": "favicons/myind.net.ico",
+    "checkedAt": "2026-12-16"
   },
   "mykn.kuehne-nagel.com": {
     "file": "favicons/mykn.kuehne-nagel.com.ico",
@@ -2503,6 +2519,10 @@
     "file": "favicons/rediff.com.ico",
     "checkedAt": "2026-11-21"
   },
+  "reform.news": {
+    "file": "favicons/reform.news.png",
+    "checkedAt": "2026-12-16"
+  },
   "renaissancecapital.com": {
     "file": "favicons/renaissancecapital.com.ico",
     "checkedAt": "2026-12-04"
@@ -2533,7 +2553,7 @@
   },
   "rivieramm.com": {
     "file": null,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-16"
   },
   "rte.ie": {
     "file": "favicons/rte.ie.png",

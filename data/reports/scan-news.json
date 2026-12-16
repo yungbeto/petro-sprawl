@@ -1,50 +1,54 @@
 {
-  "recordedAt": "2026-12-15T23:35:24.441Z",
+  "recordedAt": "2026-12-16T12:03:54.304Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 16,
-      "failed": 49,
+      "requests": 20,
+      "failed": 50,
       "articles": 0,
       "errors": [
         "answered 429",
+        "fetch failed",
+        "fetch failed",
         "answered 429",
-        "fetch failed",
-        "fetch failed",
-        "fetch failed"
+        "answered 429"
       ]
     },
     "google-news": {
-      "requests": 53,
-      "failed": 0,
-      "articles": 838,
-      "errors": []
+      "requests": 63,
+      "failed": 4,
+      "articles": 856,
+      "errors": [
+        "answered 429",
+        "answered 429",
+        "answered 429",
+        "answered 429"
+      ]
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-15"
+    "lastOk": "2026-12-16"
   },
-  "stories": 22,
-  "candidates": 11,
+  "stories": 23,
+  "candidates": 7,
   "usage": {
-    "input": 143907,
-    "output": 9745,
-    "searches": 8
+    "input": 113480,
+    "output": 8131,
+    "searches": 5
   },
-  "estimatedCostUsd": 0.099,
+  "estimatedCostUsd": 0.065,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
+      "outcome": "committed",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz",
-        "publisher": "Bloomberg",
-        "quote": "has been damaged by an unidentified object while transiting the Strait of Hormuz",
+        "url": "https://newscord.org/article/iranian-army-says-tanker-hit-mine-caught-fire-east-of-strait-of-hormuz--Story_20261216_Yetanotheroiltankerhdd56269e",
+        "publisher": "NewsCord",
+        "quote": "Iran's Army said a tanker struck a naval mine and caught fire east of the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
@@ -53,21 +57,21 @@
         "eventText": ""
       },
       "headlines": [
-        "- 2026-12-15 · Al Jazeera: Who’s in control of the Strait of Hormuz?",
-        "- 2026-12-15 · Anadolu Ajansı: Iran's IRGC Navy claims seizure of 3rd unmanned US vessel in Strait of Hormuz",
-        "- 2026-12-15 · WSJ: Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks",
-        "- 2026-12-15 · East Asia Forum: Hormuz shows why Southeast Asia must defend UNCLOS",
-        "- 2026-12-15 · NewsCord: Iran Sets Seven Written Conditions for Reopening Strait of Hormuz: how 8 outlets framed it",
-        "- 2026-12-15 · Africanews: Iran says Strait of Hormuz could reopen if US abides by Pakistan-brokered deal",
-        "- 2026-12-15 · Transport Topics: Oil prices extend decline as Hormuz flows remain resilient",
-        "- 2026-12-15 · Middle East Eye: Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says",
-        "- 2026-12-15 · Bloomberg: Qatari LNG Tanker Damaged After Attack in Strait of Hormuz",
-        "- 2026-12-15 · Marine Link: LNG Tanker Hit in Hormuz as Iran Reports Two Tanker Mine Strikes",
-        "- 2026-12-15 · The New Arab: Iran-US tensions simmer as Qatari tanker hit in Hormuz",
-        "- 2026-12-15 · Al Jazeera: Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
-        "- 2026-12-15 · Anadolu Ajansı: Qatar-linked LNG carrier hit by unidentified object in Strait of Hormuz",
-        "- 2026-12-15 · Africanews English: Ghana urges end to Strait of Hormuz stand off as Iran puts blame on US",
-        "- 2026-12-15 · safety4sea: Iran adds 22 ships to Strait of Hormuz blacklist"
+        "- 2026-12-16 · The New York Times: Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+        "- 2026-12-16 · Reuters: Goldman Sachs expects Hormuz disruption to spur global energy investment",
+        "- 2026-12-16 · Inkstick Media: On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole",
+        "- 2026-12-16 · Palestine Chronicle: Tanker Hits Mine near Hormuz as Iran Threatens Preemptive Strikes on US Ships",
+        "- 2026-12-16 · The Jerusalem Post: Iran launch operations to break US naval blockade in Strait of Hormuz",
+        "- 2026-12-16 · Crude Oil Prices Today | OilPrice.com: 1. Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
+        "- 2026-12-16 · NewsCord: Recorded Strait of Hormuz Traffic Falls to Five Ships, Then None: 8 outlets compared",
+        "- 2026-12-16 · Tasnim: Tanker Catches Fire in Strait of Hormuz",
+        "- 2026-12-16 · Riviera Maritime Media: Major LNG carrier owners brace for prolonged Hormuz uncertainty and softer 2027 market",
+        "- 2026-12-16 · Egypt Oil & Gas: Goldman Sachs Forecasts Surge in Hormuz Bypass Capacity",
+        "- 2026-12-16 · Anadolu Ajansı: Tanker catches fire after striking naval mine in Strait of Hormuz",
+        "- 2026-12-16 · شفق نيوز: Shafaq News..Iranian Navy: Tanker struck mine in eastern Hormuz",
+        "- 2026-12-16 · Mehr News Agency: America's deadlock in the Strait of Hormuz",
+        "- 2026-12-16 · WANA News Agency: Iran Rejects US Claims Over Strait of Hormuz at IMO Maritime Safety Meeting",
+        "- 2026-12-16 · Euronews: Satellite data suggest Qatar LNG restart as tanker is hit in Hormuz"
       ]
     },
     {
@@ -76,21 +80,45 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-15 · allAfrica.com: Botswana: Dangote Refinery Lists in Botswana, Attracts Over 3,200 Investors",
-        "- 2026-12-15 · IntelliNews: Ethiopian investors secure $18.5mn in Dangote refinery shares but await local trading",
-        "- 2026-12-15 · Peoples Gazette Nigeria: Dangote Refinery completes Botswana listing, expands access to African investors",
-        "- 2026-12-15 · Business News Nigeria: Dangote refinery off-taker MEA energy opens N100bn commercial paper at 24% yield",
-        "- 2026-12-15 · TheCable: Muda Yusuf raises concern over rising petroleum imports despite Dangote refinery’s high capacity utilisation",
-        "- 2026-12-15 · LEADERSHIP Newspapers: Dangote Refinery Extends Share Access To Southern Africa Through Botswana Depository Receipts",
-        "- 2026-12-15 · Punch Newspapers: Dangote refinery offtaker floats N100bn debt offer to boost fuel trading",
-        "- 2026-12-15 · LEADERSHIP Newspapers: Dangote Refinery Awards Scholarships To 203 Students From Host Communities",
-        "- 2026-12-15 · Legit.ng: After Kenya, Dangote Refinery lists on another African country's exchange",
-        "- 2026-12-15 · GhanaWeb: Shares in Dangote refinery begin trading on Nigerian Exchange",
-        "- 2026-12-15 · Arbiterz: Dangote Refinery ₦2.80tn IPO: What Dangote Cannot Do With Your Money",
-        "- 2026-12-15 · Legit.ng: Dangote Refinery leads petrol price cuts as depots release new rates",
-        "- 2026-12-15 · Tuko News: From Siaya to Nigeria: How Kenyan man became top engineer at Dangote Refinery",
-        "- 2026-12-15 · Investors King: Dangote Refinery Lists 25.94 Million Depositary Receipts on Botswana Stock Exchange",
-        "- 2026-12-15 · Legit.ng: Dangote Refinery, marketer release cheaper petrol prices in Lagos, other states"
+        "- 2026-12-16 · Businessfront: I wish I had invested in Dangote refinery, says BlackRock’s Bayo Ogunlesi",
+        "- 2026-12-16 · TheCable: ‘Even I had doubts’ — Ogunlesi says he wishes he invested in Dangote refinery",
+        "- 2026-12-16 · Punch Newspapers: I doubted Dangote refinery’s success, wish I had invested – Billionaire Ogunlesi",
+        "- 2026-12-16 · LEADERSHIP Newspapers: N5.85trn Dangote Refinery IPO Paves Way For More Listings On NGX",
+        "- 2026-12-16 · LEADERSHIP Newspapers: Dangote Refinery Listing Pushes NGX Capitalisation To N238trn",
+        "- 2026-12-16 · Vanguard News: I doubted Dangote refinery would succeed, wish I had invested – Billionaire Ogunlesi",
+        "- 2026-12-16 · Investors King: Ethiopian Investors Receive 39.96 Million Dangote Refinery Shares Worth 2.99 Billion Birr",
+        "- 2026-12-16 · QED.NG: I doubted Dangote refinery, wish I had invested – Billionaire Adebayo Ogunlesi",
+        "- 2026-12-16 · Head Topics: Nigerian Billionaire Ogunlesi Doubted Dangote Refinery Prospects",
+        "- 2026-12-16 · Arbiterz: I Failed to Invest in Dangote Refinery Because I Did Not Think it Would Succeed - Billionaire Investor Bayo Ogunlesi",
+        "- 2026-12-16 · theradar.ng: Ogunlesi says \"even I had my doubts\" about the Dangote refinery, the project he regrets not backing",
+        "- 2026-12-16 · Intel Region: 'I had my doubts': Billionaire investor Bayo Ogunlesi expresses regret about not investing in Dangote refinery"
+      ]
+    },
+    {
+      "ref": "lng/gem-t100000130594-export",
+      "kind": "story",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-north-2026-war",
+        "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+        "publisher": "Euronews",
+        "quote": "about two LNG cargoes a day have left Ras Laffan so far in December",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      },
+      "headlines": [
+        "- 2026-12-16 · Euronews: Satellite data suggest Qatar LNG restart as tanker is hit in Hormuz",
+        "- 2026-12-16 · Howl.Link: Qatar LNG Deal Revised: What Changes for Pakistan – The Pakistan Daily",
+        "- 2026-12-16 · TradingView: Italy's Edison expects second QatarEnergy LNG cargo in January",
+        "- 2026-12-16 · montelnews: Edison expects second QatarEnergy LNG cargo in early January",
+        "- 2026-12-16 · Zawya: Italy's Edison expects second QatarEnergy LNG cargo in January",
+        "- 2026-12-14 · The Express Tribune: PM gives nod to revised Qatar LNG deal"
       ]
     },
     {
@@ -98,122 +126,22 @@
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-12-15 · Garowe Online: G20 Ends With Doral Declaration on Hormuz, Bab al-Mandab Shipping",
-        "- 2026-12-15 · The McGill International Review: Yemen’s Civil War and the Houthis’ Growing Threat to the Bab el-Mandeb Strait",
-        "- 2026-12-15 · Il Sole 24 ORE: From Miami to Bab el-Mandeb: America’s bid to reshape the Middle East",
-        "- 2026-12-15 · EnergyNow.com: Cutting Off Red Sea Oil Route May Be One Crisis Too Many: Bousso",
-        "- 2026-12-15 · Mereja: Djibouti defense minister Aden Ali Mahamade meets US envoy on Bab el Mandeb security",
-        "- 2026-12-13 · open.kg: The Houthis struck a facility belonging to gas company Gasco in Saudi Arabia.",
-        "- 2026-12-13 · Hiru News: Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-15 · Al Jazeera: Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
-        "- 2026-12-15 · Oil & Gas Journal: Qatar LNG recovery, strong European imports improve gas supply outlook",
-        "- 2026-12-15 · Rigzone: Qatar LNG Tanker Damaged after Hormuz Strike",
-        "- 2026-12-15 · NewsCord: Unknown Projectile Strikes Qatar LNG Tanker, Sets Engine Room Ablaze in Strait of Hormuz: how 7 outlets framed it",
-        "- 2026-12-15 · Howl.Link: Qatar: LNG Carrier \"Al-Kharsaah\" Struck by Unknown Object in the Persian Gulf | Raaz News",
-        "- 2026-12-15 · NewsCord: Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
-        "- 2026-12-15 · Energy Update: PM Approves Revised Qatar LNG Deal at 11.96% of Brent Until 2031",
-        "- 2026-12-15 · Arab Times Kuwait News: Qatar LNG Carrier Al Kharsaah Hit in Strait of Hormuz",
-        "- 2026-12-15 · Investify: Pakistan-Qatar LNG price proposal of 11.96% of Brent awaits cabinet approval",
-        "- 2026-12-15 · Minute Mirror: PM approves revised Qatar LNG deal at lower price",
-        "- 2026-12-15 · ProPakistani: Pakistan to Receive Second Qatar LNG Cargo",
-        "- 2026-12-15 · Profit by Pakistan Today: PM clears revised Qatar LNG deal at 11.96% of Brent",
-        "- 2026-12-15 · Bloom Pakistan: Pakistan to Receive Second Qatar LNG Cargo as Winter Gas Supply Falls Short",
-        "- 2026-12-15 · Univest: QatarEnergy LNG Supply Cut: Petronet LNG Falls 4%",
-        "- 2026-12-14 · Investify: PM gives nod to revised Qatar LNG deal"
-      ]
-    },
-    {
-      "ref": "pipeline/kirkuk-ceyhan",
-      "kind": "story",
-      "outcome": "rejected",
-      "detail": "start \"\" isn't a date",
-      "draft": {
-        "action": "new_disruption",
-        "disruptionId": "",
-        "url": "https://www.iraqinews.com/iraq/oil-flows-via-iraqs-kirkuk-ceyhan-pipeline-temporarily-halt/",
-        "publisher": "IraqiNews",
-        "quote": "Crude oil flows through Iraq’s federal Kirkuk–Ceyhan pipeline were temporarily halted on Monday after technical teams detected a leak near Al-Fatha in Iraq’s Salah al-Din province.",
-        "cause": "accident",
-        "startedAt": "",
-        "summary": "Crude oil flows through Iraq's federal Kirkuk–Ceyhan pipeline were temporarily halted after technical teams detected a leak near Al-Fatha in Salah al-Din province. Workers are attempting to repair a mainline crack, and Iraqi oil officials said pumping should restart within hours or a day. A Reuters report included a denial from the Iraqi Oil Ministry, while several oil officials verified the brief suspension.",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-15 · IraqiNews: Oil flows via Iraq’s Kirkuk–Ceyhan pipeline temporarily halt"
-      ]
-    },
-    {
-      "ref": "field/gem-l100000312923",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-15 · Report.az: Shah Deniz marks 20 years of production with 291 billion cubic metres of gas",
-        "- 2026-12-15 · Trend News Agency: Shah Deniz yields 291 bcm of gas, 56 mt of condensate in 20 years",
-        "- 2026-12-15 · Xalqqazeti.az: Shah Deniz gas and condensate production figures unveiled"
-      ]
-    },
-    {
-      "ref": "pipeline/nord-stream-1",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-15 · The Eastern Herald: Nord Stream: Sabotage Trial, Suspects and the Fight Over Europe’s Gas",
-        "- 2026-12-13 · X: 🇺🇦🇺🇸🇷🇺 The CIA reportedly warned Ukraine not to blow up Nord Stream... and got it in writing. They did it anyway. Bojan Pancevski is Chief European Political Correspondent for the WSJ and author of \"The Nord Stream Conspiracy.\" He says a Ukrainian spe"
-      ]
-    },
-    {
-      "ref": "terminal/stabroek-fpsos",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-15 · Investing.com: SLB OneSubsea wins sixth umbilical contract for Guyana Stabroek Block",
-        "- 2026-12-15 · Investing.com UK: SLB OneSubsea wins sixth umbilical contract for Guyana Stabroek Block By Investing.com",
-        "- 2026-12-15 · Investing.com India: SLB OneSubsea wins sixth umbilical contract for Guyana Stabroek Block By Investing.com"
-      ]
-    },
-    {
-      "ref": "field/gem-l100000300072",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-15 · TradingView: Petrobras Says Buzios Field Achieved Record Production Of Over 1.3 Million Bpd",
-        "- 2026-12-14 · Yahoo Finance: SLB & Petrobras Bring Electric Well Control to Brazil's Buzios Field"
+        "- 2026-12-16 · DNE Africa: G20’s Doral Declaration backs free passage in Hormuz, Bab al-Mandab",
+        "- 2026-12-16 · Oil & Gas Middle East: G20 Doral Declaration backs free passage through Hormuz and Bab al-Mandab",
+        "- 2026-12-16 · Yemen Online: Yemen : Houthis Seize Strategic Red Sea Port City of Mocha",
+        "- 2026-12-16 · MyIndMakers: Pirates, Rebels, Mercenaries and the Choking of the Bab-al-Mandab Strait",
+        "- 2026-12-15 · MiGFlug: Houthis Threaten to Close Bab el-Mandeb Strait"
       ]
     },
     {
       "ref": "lng/gem-t100000130598-export",
       "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-south-2026-war",
-        "url": "https://constructionreviewonline.com/ras-laffan-lng-repairs-26bn-qatar-infrastructure-recovery-advances-as-11-production-trains-restart/",
-        "publisher": "Construction Review",
-        "quote": "Ras Laffan LNG repairs advance as Qatar resumes 11 operable production trains, with two damaged units requiring rehabilitation by 2029.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-14",
-        "eventText": "Bloomberg satellite analysis identifies thermal activity across 11 operable Ras Laffan production trains while Trains 4 and 6 remain offline."
-      },
+      "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-15 · Construction Review: Ras Laffan LNG Repairs: $26bn Qatar Infrastructure Recovery Advances as 11 Production Trains Restart",
-        "- 2026-12-15 · Univest: QatarEnergy LNG Supply Cut: Petronet LNG Falls 4%"
+        "- 2026-12-16 · TradingView: Italy's Edison expects second QatarEnergy LNG cargo in January",
+        "- 2026-12-16 · montelnews: Edison expects second QatarEnergy LNG cargo in early January",
+        "- 2026-12-16 · Zawya: Italy's Edison expects second QatarEnergy LNG cargo in January"
       ]
     },
     {
@@ -222,8 +150,16 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-15 · CBS News: Off Square brewing's beer sold to help locked out BP Whiting refinery workers is a hit",
-        "- 2026-12-15 · CBS News: Off Square Brewing supports locked-out BP Whiting refinery workers with new beer"
+        "- 2026-12-16 · the indiana citizen: FPI NEWS: Workers struggle as BP Whiting Refinery lockout nears 9 months"
+      ]
+    },
+    {
+      "ref": "terminal/stabroek-fpsos",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-15 · Investing.com Canada: SLB OneSubsea wins sixth umbilical contract for Guyana Stabroek Block By Investing.com"
       ]
     }
   ]
