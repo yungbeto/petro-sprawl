@@ -436,7 +436,8 @@ export const MEASURED_FLOW = { windowDays: 7, idleShare: 0.005 } as const;
 
 /**
  * How often each dataset is expected to refresh. Scheduled datasets past `staleAfterHours`
- * are marked stale in the panel. Manual imports are never marked stale by age. `publisher` names
+ * are marked stale in the panel; leave room for the half day or so data waits to be published
+ * (scripts/data-branch.sh). Manual imports are never marked stale by age. `publisher` names
  * the source in the panel's source list.
  */
 /**
@@ -519,8 +520,8 @@ export const DATASET_FRESHNESS: Record<
   /** `cadence`: how often the source publishes new data (SPEC section 7), shown on the Data tab beside "Data through". */
   { label: string; scheduled: boolean; staleAfterHours?: number; publisher?: string; cadence?: string }
 > = {
-  'chokepoint-transits': { label: 'Chokepoint transits', scheduled: true, staleAfterHours: 18, publisher: 'IMF PortWatch', cadence: 'Daily' },
-  'port-calls': { label: 'Port calls', scheduled: true, staleAfterHours: 18, publisher: 'IMF PortWatch', cadence: 'Daily' },
+  'chokepoint-transits': { label: 'Chokepoint transits', scheduled: true, staleAfterHours: 30, publisher: 'IMF PortWatch', cadence: 'Daily' },
+  'port-calls': { label: 'Port calls', scheduled: true, staleAfterHours: 30, publisher: 'IMF PortWatch', cadence: 'Daily' },
   'gas-flows': { label: 'Gas flows', scheduled: true, staleAfterHours: 36, publisher: 'ENTSOG Transparency Platform', cadence: 'Daily' },
   'gas-storage': { label: 'Gas storage', scheduled: true, staleAfterHours: 36, publisher: 'GIE AGSI+', cadence: 'Daily' },
   'gas-storage-us': { label: 'US gas storage', scheduled: true, staleAfterHours: 36, publisher: 'EIA', cadence: 'Weekly' },
@@ -535,7 +536,7 @@ export const DATASET_FRESHNESS: Record<
   chokepoints: { label: 'Chokepoints', scheduled: false, publisher: 'IMF PortWatch and EIA' },
   basins: { label: 'Basins', scheduled: false, publisher: 'USGS' },
   disruptions: { label: 'Disruptions', scheduled: false },
-  'news-headlines': { label: 'News headlines', scheduled: true, staleAfterHours: 12, publisher: 'GDELT and Google News', cadence: 'Continuously' },
+  'news-headlines': { label: 'News headlines', scheduled: true, staleAfterHours: 24, publisher: 'GDELT and Google News', cadence: 'Continuously' },
   'oil-origins': { label: 'US crude origins', scheduled: true, staleAfterHours: 72, publisher: 'EIA', cadence: 'Monthly' },
   'fuel-origins': { label: 'US fuel origins', scheduled: true, staleAfterHours: 72, publisher: 'EIA', cadence: 'Monthly' },
   'oil-routes': { label: 'Oil export routes', scheduled: false },

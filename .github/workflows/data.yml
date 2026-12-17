@@ -1,6 +1,7 @@
 name: Data
 
-# Fetches scheduled datasets into public/data and commits them if they changed.
+# Fetches scheduled datasets into public/data and commits them to data-updates if they changed
+# (scripts/data-branch.sh moves that branch to main about twice a day).
 # A failed fetch keeps the previous file and records the failure in its meta file (still committed),
 # then fails the run so the failure shows in the Actions tab.
 
@@ -25,11 +26,12 @@ jobs:
       AGSI_API_KEY: ${{ secrets.AGSI_API_KEY }}
       EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
     steps:
-      # Latest main, not the commit the run was queued at: a run that waited on the data group starts from
-      # what the run before it pushed.
+      # Latest main with its history; scripts/data-branch.sh then switches to the data-updates branch, where
+      # the jobs commit.
       - uses: actions/checkout@v7
         with:
           ref: main
+          fetch-depth: 0
 
       - uses: actions/setup-node@v7
         with:
@@ -37,6 +39,9 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      - name: Switch to the data branch
+        run: scripts/data-branch.sh start
 
       - name: ENTSOG gas flows
         id: entsog
@@ -89,18 +94,10 @@ jobs:
         run: npm run fetch:crude-imports
 
       - name: Commit changed data
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data
-          if git diff --cached --quiet; then
-            echo "No data changes"
-          else
-            git commit -m "Update data $(date -u +%Y-%m-%dT%H:%MZ)"
-            # A push to main during the run (a code change, or the claims job) would reject ours, so
-            # rebase onto it first; this job only touches public/data. Retry once if it moves again.
-            git pull --rebase origin main && git push || (sleep 10 && git pull --rebase origin main && git push)
-          fi
+        run: scripts/data-branch.sh save "Update data $(date -u +%Y-%m-%dT%H:%MZ)" public/data
+
+      - name: Publish to main when due
+        run: scripts/data-branch.sh publish
 
       - name: Fail if any fetch failed
         if: steps.entsog.outcome == 'failure' || steps.agsi.outcome == 'failure' || steps.alsi.outcome == 'failure' || steps.eia.outcome == 'failure' || steps.shale.outcome == 'failure' || steps.storage.outcome == 'failure' || steps.crude.outcome == 'failure'

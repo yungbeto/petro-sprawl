@@ -2,7 +2,7 @@ name: Claims
 
 # Weekly claims refresh (jobs/refresh-claims.ts). Claude looks for newer dated sources for cited claims
 # older than 30 days; every draft is checked against the page itself. Confirmations whose quote names
-# the asset are committed to main (marked unreviewed when the domain is off the trusted list). Status
+# the asset are committed to data-updates (marked unreviewed when the domain is off the trusted list). Status
 # changes, first claims and quotes that don't name the asset go to one rolling pull request.
 
 on:
@@ -30,11 +30,12 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GH_TOKEN: ${{ github.token }}
     steps:
-      # Latest main, not the commit the run was queued at: a run that waited on the data group starts from
-      # what the run before it pushed.
+      # Latest main with its history; scripts/data-branch.sh then switches to the data-updates branch, where
+      # the jobs commit.
       - uses: actions/checkout@v7
         with:
           ref: main
+          fetch-depth: 0
 
       # GitHub can run a schedule late and more than once (2026-11-02: twice, ten hours late). One refresh a
       # week is enough; a run by hand always goes ahead.
@@ -58,27 +59,30 @@ jobs:
       - run: npm ci
         if: steps.recent.outputs.skip != 'true'
 
+      - name: Switch to the data branch
+        if: steps.recent.outputs.skip != 'true'
+        run: scripts/data-branch.sh start
+
       - name: Refresh stale claims
         if: steps.recent.outputs.skip != 'true'
         run: npm run refresh:claims
 
+      # The drafts (claim-drafts.json) stay unstaged for the review step below.
       - name: Commit confirmations
         if: steps.recent.outputs.skip != 'true'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git diff --quiet data/curated; then
             echo "No confirmations"
             exit 0
           fi
           npm run build:curated
-          git add data/curated public/data data/reports/dedup.json data/reports/refresh-claims.json
-          git commit -m "Refresh claims $(date -u +%Y-%m-%d)"
-          # The drafts (claim-drafts.json) stay unstaged for the review step below; set them aside while rebasing.
-          git pull --rebase --autostash
-          git push
+          scripts/data-branch.sh save "Refresh claims $(date -u +%Y-%m-%d)" data/curated public/data data/reports/dedup.json data/reports/refresh-claims.json
 
-      # One rolling pull request (claims/review), rebuilt from main each run with the drafts still waiting on
+      - name: Publish to main when due
+        if: steps.recent.outputs.skip != 'true'
+        run: scripts/data-branch.sh publish
+
+      # One rolling pull request (claims/review), rebuilt from data-updates each run with the drafts still waiting on
       # it plus this run's (jobs/lib/review.ts); it closes itself when none are left.
       - name: Update the review pull request
         if: steps.recent.outputs.skip != 'true'
@@ -112,7 +116,7 @@ jobs:
             echo
             jq -r '.[] | "- **\(.ref)**: \(.evidence.status), \(.evidence.observedAt). \(.evidence.statement) [Source](\(.evidence.url))\n  - Needs review because \(.reason)"' data/reports/claim-drafts.json
             echo
-            echo "This pull request is rebuilt from main on every refresh, keeping these drafts and adding new ones. Merge it to publish them all, or close it to drop them all. To drop one, delete it from data/reports/claim-drafts.json on this branch; the next refresh rebuilds the rest (other edits on the branch are replaced)."
+            echo "This pull request is rebuilt on every refresh, keeping these drafts and adding new ones. It also carries data commits that haven't reached main yet. Merge it to publish them all, or close it to drop them all. To drop one, delete it from data/reports/claim-drafts.json on this branch; the next refresh rebuilds the rest (other edits on the branch are replaced)."
             echo
             echo "Every outcome, including rejected drafts, is in the log of the workflow run that last updated this pull request."
           } > pr-body.md
