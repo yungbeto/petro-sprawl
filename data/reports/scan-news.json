@@ -1,21 +1,23 @@
 {
-  "recordedAt": "2026-12-16T21:19:15.888Z",
+  "recordedAt": "2026-12-17T02:03:30.015Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 7,
-      "failed": 52,
-      "articles": 18,
+      "requests": 20,
+      "failed": 49,
+      "articles": 20,
       "errors": [
-        "fetch failed",
         "answered 429",
-        "fetch failed"
+        "answered 429",
+        "answered 429",
+        "answered 429",
+        "answered 429"
       ]
     },
     "google-news": {
       "requests": 54,
       "failed": 1,
-      "articles": 809,
+      "articles": 900,
       "errors": [
         "answered 429"
       ]
@@ -23,16 +25,16 @@
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-16"
+    "lastOk": "2026-12-17"
   },
-  "stories": 28,
-  "candidates": 9,
+  "stories": 25,
+  "candidates": 5,
   "usage": {
-    "input": 74224,
-    "output": 5400,
-    "searches": 4
+    "input": 10632,
+    "output": 1547,
+    "searches": 0
   },
-  "estimatedCostUsd": 0.05,
+  "estimatedCostUsd": 0.002,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -41,33 +43,52 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.jpost.com/middle-east/article-918429",
-        "publisher": "The Jerusalem Post",
-        "quote": "Four oil tankers are on fire in the Strait of Hormuz after \"experiencing explosions,\" Iran's Revolutionary Guards said",
+        "url": "https://en.apa.az/asia/irgc-reports-explosions-on-four-oil-tankers-near-strait-of-hormuz-542746",
+        "publisher": "APA",
+        "quote": "Explosions have occurred on four oil tankers near the Strait of Hormuz, APA reports, citing Iran's Islamic Revolutionary Guard Corps (IRGC).",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-16",
+        "eventText": "Iran's Revolutionary Guard says explosions and fires hit four oil tankers near the Strait of Hormuz."
       },
       "headlines": [
-        "- 2026-12-16 · IndustryWeek: Strait of Hormuz Watch: Iran Proposes Reopening Plan, Shipping Attacks Continue",
-        "- 2026-12-16 · Oil & Gas Journal: Goldman Sachs sees accelerated energy infrastructure investment following Hormuz disruptions",
-        "- 2026-12-16 · Bloomberg: Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
-        "- 2026-12-16 · Al-Monitor: Iran's blockade dilemma: Escalate in Hormuz or risk economic collapse",
-        "- 2026-12-16 · Transport Topics: Oil shipments defy Iran attacks near Strait of Hormuz",
-        "- 2026-12-16 · The Maritime Executive: Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
-        "- 2026-12-16 · The Jerusalem Post: Four oil tankers on fire in Strait of Hormuz, Iran's IRGC says",
-        "- 2026-12-16 · Middle East Eye: IRGC says four oil tankers exploded near Strait of Hormuz",
+        "- 2026-12-17 · Finimize: Oil Prices Rose As Strait Of Hormuz Risks Came Back",
+        "- 2026-12-16 · en.apa.az: IRGC reports explosions on four oil tankers near Strait of Hormuz <https://en.apa.az/asia/irgc-reports-explosions-on-four-oil-tankers-near-strait-of-hormuz-542746>",
         "- 2026-12-16 · Anadolu Ajansı: Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz",
-        "- 2026-12-16 · شفق نيوز: Shafaq News..IRGC reports four tanker explosions near Hormuz",
-        "- 2026-12-16 · The Times of Israel: Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says",
-        "- 2026-12-16 · The Maritime Executive: IRGC Pushes Myths About Mines in the Strait of Hormuz",
-        "- 2026-12-16 · The Korea Times: Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
-        "- 2026-12-16 · energynews.pro: Goldman Sachs Sees Hormuz Accelerating Investment in Pipelines and LNG",
-        "- 2026-12-16 · Inspenet: Hormuz crisis drives new investment in oil pipelines and LNG infrastructure"
+        "- 2026-12-16 · Newsquawk: IRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV",
+        "- 2026-12-16 · investingLive: Goldman sees a $25 billion race to bypass Hormuz by 2028, but can it be protected?",
+        "- 2026-12-16 · Nessma TV: Revolutionary Guards: Fires on four tankers in Hormuz",
+        "- 2026-12-16 · Marine Link: Iran Announces \"New Phase of Management\" As Four Tankers Burn in Hormuz",
+        "- 2026-12-16 · Mehr News Agency: Four tankers explode in east and west of Strait of Hormuz",
+        "- 2026-12-16 · Türkiye Today: Iran says four oil tankers were hit by explosions and fires near the Strait of Hormuz",
+        "- 2026-12-16 · Modern Ghana: Endurance athlete swims Strait of Hormuz",
+        "- 2026-12-16 · KATU: Iranian foreign minister details 7-day Strait of Hormuz offer at UN General Assembly",
+        "- 2026-12-16 · https://aapnews.aap.com.au/: Iran says oil tankers on fire in Strait of Hormuz",
+        "- 2026-12-16 · Hellenic Shipping News: Veson Nautical Releases 2026 End-of-Year Shipping Market Report as Hormuz Crisis Reshapes Tanker Sector",
+        "- 2026-12-16 · news.sbs.co.kr: Iran Announces Start of 'Intelligent Monitoring and Control' in Strait of Hormuz, Threatens Legal Action Beyond the Area",
+        "- 2026-12-16 · EnergyNow.com: Adnoc Gas Exploring New LNG Export Plant to Avoid Hormuz"
       ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-16",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://en.apa.az/asia/irgc-reports-explosions-on-four-oil-tankers-near-strait-of-hormuz-542746",
+        "publisher": "APA",
+        "quote": "Explosions have occurred on four oil tankers near the Strait of Hormuz, APA reports, citing Iran's Islamic Revolutionary Guard Corps (IRGC).",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-16",
+        "eventText": "Iran's Revolutionary Guard says explosions and fires hit four oil tankers near the Strait of Hormuz."
+      }
     },
     {
       "ref": "refinery/ng-dangote",
@@ -75,68 +96,17 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-16 · IndexBox: Dangote Refinery: Record Crude Receipts and Rising Exports - News and Statistics",
-        "- 2026-12-16 · IntelliNews: Nigeria’s Dangote refinery begins deliveries under deal to supply 40% of Cameroon’s fuel needs",
-        "- 2026-12-16 · EnviroNews Nigeria: Afreximbank, Dangote Refinery launch fuel financing facility to cut Africa's FX burden by 75%",
-        "- 2026-12-16 · Business News Nigeria: Dangote Refinery ships first 30,000MT of petrol to Cameroon under 30-month deal",
-        "- 2026-12-16 · Legit.ng: Nigeria’s Petrol Supply Rises 14% As Dangote Refinery Operates Above Capacity",
-        "- 2026-12-16 · Arise News: Adebayo Ogunlesi: I Had Doubts Dangote Refinery Would Succeed, Wish I Had Invested",
-        "- 2026-12-16 · Galaxy Television: I doubted Dangote refinery would succeed – Ogunlesi",
-        "- 2026-12-16 · Peoples Gazette Nigeria: Dangote Refinery to supply fuel to African countries in local currencies under Afreximbank’s $10 billion programme",
-        "- 2026-12-16 · Real Broadcasting Network: Ogunlesi Admits Doubting Dangote Refinery, Regrets not Investing",
-        "- 2026-12-16 · The Source: I Doubted The Success Of Dangote Refinery– Billionaire Ogunlesi",
-        "- 2026-12-16 · Opinion Nigeria: Ogunlesi Admits He Underestimated Dangote Refinery, Says He Regrets Missing Investment Opportunity",
-        "- 2026-12-16 · Premium Times Nigeria: Dangote Refinery runs at 107% capacity as petrol receipts rise 14% – NMDPRA",
-        "- 2026-12-16 · Business News Nigeria: Ogunlesi says Dangote refinery defied doubts, wishes he had invested",
-        "- 2026-12-16 · Legit.ng: Relief for Nigerians as Dangote Refinery crashes petrol prices again",
-        "- 2026-12-16 · شبكة تواصل الإخبارية: Dangote Refinery: Billionaire Ogunlesi regrets missing investment, admits early doubts"
+        "- 2026-12-17 · Pan African Visions: Cameroon: SONARA Receives First 30,000-tonne Fuel Shipment from Dangote Refinery",
+        "- 2026-12-16 · TheStar: I doubted Dangote refinery would succeed — Ogunlesi"
       ]
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
-      "outcome": "committed",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "babelm-2026-houthi-attacks",
-        "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747",
-        "publisher": "Arab News",
-        "quote": "consolidating their position overlooking the strategic Bab al-Mandab strait near Djibouti.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-16 · Garowe Online: Satellite Images Show Houthis Digging Trenches Around Bab al-Mandab",
-        "- 2026-12-16 · سانا: Maritime security in Red Sea, Bab al-Mandab begins with Yemen’s stability",
-        "- 2026-12-16 · Yemen Online: Yemen: Houthi Media Reports Two Airstrikes on Oil Company Facility in Hodeidah",
-        "- 2026-12-16 · Arab News: Tanker Sinks Off Djibouti Allegedly in Houthi Attack",
-        "- 2026-12-16 · Latin Times: Houthi attacks on Riyadh expand as Saudi oil infrastructure and Gulf shipping routes come under pressure",
-        "- 2026-12-15 · Yemen Online: Yemen: Why are the Houthis so insistent on capturing Taiz? A battle that extends beyond the city itself, aiming to secure control over the Bab al-Mandab Strait and the western coast",
-        "- 2026-12-15 · Modern Ghana: Houthis celebrate gains near Bab el-Mandeb after Saudi-backed forces withdraw",
-        "- 2026-12-14 · Quartz: Oil climbs from four-month lows after Houthi attacks target Saudi Arabia"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-16 · IndexBox: OPEC Chief on Qatar LNG, Oil Demand and Energy Security - News and Statistics",
-        "- 2026-12-16 · Kalkine: What Does the QatarEnergy LNG Deal Mean for Woodside Energy Group Ltd (ASX:WDS)?"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130598-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-16 · Kalkine: What Does the QatarEnergy LNG Deal Mean for Woodside Energy Group Ltd (ASX:WDS)?"
+        "- 2026-12-16 · Free Malaysia Today: Tanker sinks off Djibouti in ‘likely’ Houthi attack"
       ]
     },
     {
@@ -145,35 +115,16 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-16 · TradingView: 2027 Plans Land Across the Oil Patch, From Guyana's Stabroek Block to a Western Pipeline"
+        "- 2026-12-16 · PR Newswire: 2027 Plans Land Across the Oil Patch, From Guyana's Stabroek Block to a Western Pipeline"
       ]
     },
     {
-      "ref": "pipeline/btc",
+      "ref": "terminal/corpus-christi",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-16 · Azərtac: Oil transported via Baku-Tbilisi-Ceyhan pipeline falls 6.4 percent",
-        "- 2026-12-16 · Latest news from Azerbaijan: Oil shipments through the Baku-Tbilisi-Ceyhan pipeline decline by 6.4%"
-      ]
-    },
-    {
-      "ref": "pipeline/east-west-crude",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-16 · Pluang: Saudi Arabia’s East-West pipeline is routing oi...",
-        "- 2026-12-15 · EnergyNow.com: Attacks Cut Saudi Oil Output and East-West Pipeline Flow, State News Agency Says"
-      ]
-    },
-    {
-      "ref": "refinery/us-indiana-whiting",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-16 · WISH-TV: Workers struggle without pay as BP Whiting Refinery lockout nears 9 months"
+        "- 2026-12-09 · Yahoo: Port of Corpus Christi approves nearly $23 million waterfront park project"
       ]
     }
   ]
