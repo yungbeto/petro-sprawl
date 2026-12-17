@@ -103,6 +103,10 @@
     "file": null,
     "checkedAt": "2026-12-07"
   },
+  "agrolatam.com": {
+    "file": "favicons/agrolatam.com.png",
+    "checkedAt": "2026-12-17"
+  },
   "akipress.com": {
     "file": "favicons/akipress.com.png",
     "checkedAt": "2026-11-06"
@@ -358,6 +362,10 @@
   "bm.ge": {
     "file": null,
     "checkedAt": "2026-11-24"
+  },
+  "bnamericas.com": {
+    "file": "favicons/bnamericas.com.png",
+    "checkedAt": "2026-12-17"
   },
   "bnrnews.bg": {
     "file": "favicons/bnrnews.bg.ico",
@@ -2023,6 +2031,10 @@
     "file": null,
     "checkedAt": "2026-12-10"
   },
+  "nasdaq.com": {
+    "file": "favicons/nasdaq.com.ico",
+    "checkedAt": "2026-12-17"
+  },
   "nashaniva.com": {
     "file": "favicons/nashaniva.com.png",
     "checkedAt": "2026-11-28"
@@ -2162,6 +2174,10 @@
   "news24.com.au": {
     "file": "favicons/news24.com.au.ico",
     "checkedAt": "2026-12-01"
+  },
+  "news24online.com": {
+    "file": "favicons/news24online.com.ico",
+    "checkedAt": "2026-12-17"
   },
   "newsbytesapp.com": {
     "file": "favicons/newsbytesapp.com.png",
@@ -3043,6 +3059,10 @@
     "file": "favicons/timesofindia.indiatimes.com.ico",
     "checkedAt": "2026-11-07"
   },
+  "timesofislamabad.com": {
+    "file": "favicons/timesofislamabad.com.ico",
+    "checkedAt": "2026-12-17"
+  },
   "timesofisrael.com": {
     "file": "favicons/timesofisrael.com.ico",
     "checkedAt": "2026-11-06"
@@ -3089,7 +3109,7 @@
   },
   "tradingpedia.com": {
     "file": null,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-17"
   },
   "tradingview.com": {
     "file": "favicons/tradingview.com.ico",
