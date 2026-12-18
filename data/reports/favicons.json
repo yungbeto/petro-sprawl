@@ -487,6 +487,10 @@
     "file": null,
     "checkedAt": "2026-12-08"
   },
+  "cbn.com": {
+    "file": "favicons/cbn.com.png",
+    "checkedAt": "2026-12-18"
+  },
   "cbs19.tv": {
     "file": "favicons/cbs19.tv.png",
     "checkedAt": "2026-11-18"
@@ -569,7 +573,7 @@
   },
   "cnbc.com": {
     "file": null,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-18"
   },
   "cnbcafrica.com": {
     "file": "favicons/cnbcafrica.com.ico",
@@ -1185,7 +1189,7 @@
   },
   "galaxytvonline.com": {
     "file": null,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-18"
   },
   "galvnews.com": {
     "file": "favicons/galvnews.com.ico",
@@ -2010,6 +2014,10 @@
   "muslimnetwork.tv": {
     "file": "favicons/muslimnetwork.tv.png",
     "checkedAt": "2026-11-14"
+  },
+  "mx.ibtimes.com": {
+    "file": "favicons/mx.ibtimes.com.png",
+    "checkedAt": "2026-12-18"
   },
   "myind.net": {
     "file": "favicons/myind.net.ico",
@@ -2886,6 +2894,10 @@
   "theconversation.com": {
     "file": "favicons/theconversation.com.ico",
     "checkedAt": "2026-11-16"
+  },
+  "thedailyscrumnews.com": {
+    "file": "favicons/thedailyscrumnews.com.jpg",
+    "checkedAt": "2026-12-18"
   },
   "thedarksideoftheboom.substack.com": {
     "file": null,

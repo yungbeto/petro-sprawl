@@ -1,13 +1,12 @@
 {
-  "recordedAt": "2026-12-18T05:47:24.987Z",
+  "recordedAt": "2026-12-18T13:04:19.994Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 20,
-      "failed": 48,
-      "articles": 15,
+      "requests": 9,
+      "failed": 52,
+      "articles": 0,
       "errors": [
-        "answered 429",
         "answered 429",
         "fetch failed",
         "fetch failed",
@@ -17,7 +16,7 @@
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 885,
+      "articles": 861,
       "errors": []
     }
   },
@@ -25,49 +24,48 @@
     "consecutiveFailures": 0,
     "lastOk": "2026-12-18"
   },
-  "stories": 23,
-  "candidates": 5,
+  "stories": 21,
+  "candidates": 6,
   "usage": {
-    "input": 93950,
-    "output": 8669,
-    "searches": 6
+    "input": 26357,
+    "output": 4755,
+    "searches": 1
   },
-  "estimatedCostUsd": 0.074,
+  "estimatedCostUsd": 0.015,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 404",
+      "outcome": "committed",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.news24.com.au/world/middle-east/iran-hits-record-eight-oil-tankers-in-the-strait-of-hormuz-as-part-of-new-phase-of-management/news-story/4bf81e6aa3fd51fdf85c69e682f35179?nk=285900a23c0639cd944756e68f9d8f31-1797559098",
-        "publisher": "News24",
-        "quote": "as the regime touts its new management plan for the Strait of Hormuz",
+        "url": "https://www.turkiyetoday.com/region/iran-hits-record-8-tankers-in-a-day-as-hormuz-attacks-escalate-3234756",
+        "publisher": "Türkiye Today",
+        "quote": "The Strait of Hormuz is under the management and control of the armed forces of the Islamic Republic of Iran.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-12-18",
-        "eventText": "Iran hits at least eight oil tankers across the Middle East in the last 24 hours, maritime security officials say."
+        "eventAt": "",
+        "eventText": ""
       },
       "headlines": [
-        "- 2026-12-18 · CGTN: Iran says 4 oil tankers catch fire near Strait of Hormuz, US drone destroyed",
-        "- 2026-12-18 · Amwaj.media: Hormuz crisis gives renewed impetus to Gulf Railway",
-        "- 2026-12-18 · Madhyamam: Three \"violating\" oil tankers ablaze in Hormuz Strait, Iran's armed forces say",
-        "- 2026-12-18 · Gulf News: Iran releases first footage of naval mines in Strait of Hormuz, warns shipping",
-        "- 2026-12-18 · Briefs Finance: Oil Rises After Tanker Attacks Near Strait of Hormuz",
-        "- 2026-12-18 · Newsquawk: [MARKET ANALYSIS] Oil futures take a breather after surging nearly 4% on Thursday amid risk-on trade and further attacks on tankers in the Strait of Hormuz",
-        "- 2026-12-18 · News24: Iran hits record eight oil tankers in the Strait of Hormuz",
-        "- 2026-12-18 · Asian Power: India's coal consumption climbs 7% in 2026 amidst Hormuz crisis",
-        "- 2026-12-18 · The Times of India: Record Eight Tankers Struck By Mines In Hormuz In One Day As Iran Announces Oil Smuggling Crackdown",
-        "- 2026-12-17 · شفق نيوز: Shafaq News..Iran reports blasts on four tankers near Hormuz",
-        "- 2026-12-17 · Brookings: There is a useful precedent for opening Hormuz",
-        "- 2026-12-17 · Brookings: Beyond reopening Hormuz: The economics of resolution",
-        "- 2026-12-17 · Brookings: America’s difficult choices in the Strait of Hormuz",
-        "- 2026-12-17 · Iran International: US-sanctioned Iran-linked oil tanker exits Strait of Hormuz",
-        "- 2026-12-17 · Anadolu Ajansı: Tanker catches fire after striking naval mine in Strait of Hormuz, Iranian army says"
+        "- 2026-12-18 · Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?",
+        "- 2026-12-18 · CNBC: Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "- 2026-12-18 · Euronews.com: At least six tankers hit near Hormuz as IRGC announces tighter control",
+        "- 2026-12-18 · Middle East Monitor: Iran says daily shipping through Strait of Hormuz falls from 140 vessels to 3",
+        "- 2026-12-18 · Palestine Chronicle: Four Tankers Hit in Hormuz as Iran Challenges US Security Guarantees",
+        "- 2026-12-18 · Türkiye Today: Iran hits record 8 tankers in a day as Hormuz attacks escalate",
+        "- 2026-12-18 · energynews.pro: Iran reports four oil tankers hit by explosions in Hormuz",
+        "- 2026-12-18 · AzerNews: Iran tightens control over Strait of Hormuz after tanker explosions",
+        "- 2026-12-18 · cbn.com: CENTCOM Says Hormuz Lanes Clear Despite Iran Claims; Israelis Protest Eisenkot Government",
+        "- 2026-12-18 · The New Region: Iran vows heightened surveillance of ship-to-ship oil transfers in Hormuz",
+        "- 2026-12-18 · Crude Oil Prices Today | OilPrice.com: The Red Sea Could Become the Next Strait of Hormuz",
+        "- 2026-12-18 · Tasnim: Three More Vessels Hit by Sea Mines in Strait of Hormuz",
+        "- 2026-12-18 · Kurdistan24: Iran Says Four Oil Tankers Exploded After Hitting Mines in Strait of Hormuz",
+        "- 2026-12-18 · TradeWinds News: Greek shipowners bank $7.3bn from tanker sales as Hormuz turmoil fuels market",
+        "- 2026-12-18 · اسلام تايمز: US MQM-170 Drone Downed by Iran's Military Near Strait of Hormuz"
       ]
     },
     {
@@ -76,89 +74,48 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-17 · Businessamlive: Dangote Refinery sends first 30,000 tonnes products to Cameroon after $212m 30-month supply deal",
-        "- 2026-12-16 · Yahoo Finance: Nigeria’s Dangote refinery begins deliveries under deal to supply 40% of Cameroon’s fuel needs",
-        "- 2026-12-16 · Daily Post Nigeria: Dangote Refinery: Billionaire Ogunlesi regrets missing investment, admits early doubts",
-        "- 2026-12-16 · Daily Post Nigeria: Dangote Refinery reduces petrol price as crude oil remains below $90 per barrel"
+        "- 2026-12-18 · Legit.ng: From petrol to stocks: How Dangote Refinery made Nigerians millionaires in 2026",
+        "- 2026-12-18 · GhanaWeb: 'I wish I had invested in Dangote refinery' – Ogunlesi admits initial doubts",
+        "- 2026-12-18 · Independent Newspaper Nigeria: Nigeria, Others Face Jet Fuel Shortage Risk In 2027 Despite Dangote Refinery",
+        "- 2026-12-18 · The Daily Scrum News: African Countries to Buy Dangote Refinery Fuel in Local Currencies Under Afreximbank Backed Arrangement",
+        "- 2026-12-17 · THISAGE: Dangote Refinery Cuts Petrol Price by ₦28, Sells at ₦1,054 Per Litre"
       ]
     },
     {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://energynow.com/2026/03/india-sees-qatar-lng-supply-cut-after-iran-strike/",
-        "publisher": "EnergyNow",
-        "quote": "Iranian attacks have knocked out 17% of Qatar's LNG export capacity, causing an estimated $20 billion in lost annual revenue.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-15 · EnergyNow.com: India Sees Qatar LNG Supply Cut After Iran Strike - Energy News, Top Headlines, Commentaries, Features & Events"
-      ]
-    },
-    {
-      "ref": "terminal/fujairah",
+      "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-18 · Data Portuaria: Fujairah Posts Best Bunker Sales in November Since Iran Crisis"
+        "- 2026-12-18 · Britannica: Bab el-Mandeb Strait | Map, Chokepoint, Red Sea, Iran War, Yemen, Blockade, & Hormuz"
       ]
     },
     {
-      "ref": "pipeline/nord-stream-1",
+      "ref": "terminal/stabroek-fpsos",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-17 · Военное дело: Nord Stream Sabotage: New Details of Ukrainian Links"
+        "- 2026-12-16 · Yahoo Finance: 2027 Plans Land Across the Oil Patch, From Guyana's Stabroek Block to a Western Pipeline"
       ]
     },
     {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://finance.yahoo.com/energy/articles/satellite-data-suggest-11-qatars-165213405.html",
-        "publisher": "Bloomberg",
-        "quote": "Qatar appears to have restarted almost all the undamaged production units at Ras Laffan",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-14",
-        "eventText": "Satellite data shows 11 of Ras Laffan's 12 operable LNG trains running again, while two damaged trains remain offline."
-      }
+      "ref": "pipeline/cpc",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-18 · Latest news from Azerbaijan: Kazakhstan seeks alternatives to the CPC: What role could Azerbaijan play in its oil exports?"
+      ]
     },
     {
-      "ref": "lng/gem-t100000130598-export",
-      "kind": "end check",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-south-2026-war",
-        "url": "https://www.oilandgas360.com/qatar-restarts-all-undamaged-lng-production-units-as-supply-recovery-advances/",
-        "publisher": "Oil & Gas 360",
-        "quote": "Two production trains damaged during attacks on Qatar's energy infrastructure in March remain offline, representing approximately 12.8 million metric tons of annual LNG capacity, or nearly 17% of the country's prewar capacity of 77 million metric tons.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
+      "ref": "pipeline/nord-stream-2",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-18 · EADaily: Environmentalists of Germany demanded to dismantle Nord Stream — 2"
+      ]
     }
   ]
 }
