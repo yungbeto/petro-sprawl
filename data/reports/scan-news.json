@@ -1,72 +1,73 @@
 {
-  "recordedAt": "2026-12-17T22:20:30.549Z",
+  "recordedAt": "2026-12-18T05:47:24.987Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 9,
-      "failed": 52,
-      "articles": 0,
+      "requests": 20,
+      "failed": 48,
+      "articles": 15,
       "errors": [
         "answered 429",
-        "fetch failed",
         "answered 429",
+        "fetch failed",
+        "fetch failed",
         "fetch failed"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 890,
+      "articles": 885,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-17"
+    "lastOk": "2026-12-18"
   },
   "stories": 23,
   "candidates": 5,
   "usage": {
-    "input": 93403,
-    "output": 5577,
+    "input": 93950,
+    "output": 8669,
     "searches": 6
   },
-  "estimatedCostUsd": 0.072,
+  "estimatedCostUsd": 0.074,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset",
+      "outcome": "unreadable",
+      "detail": "page answered 404",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-4-oil-tankers-hit-by-explosions-catch-fire-near-strait-of-hormuz/4161811",
-        "publisher": "Anadolu",
-        "quote": "Two other tankers struck naval mines west of the strategic waterway, triggering explosions and major fires, it added.",
+        "url": "https://www.news24.com.au/world/middle-east/iran-hits-record-eight-oil-tankers-in-the-strait-of-hormuz-as-part-of-new-phase-of-management/news-story/4bf81e6aa3fd51fdf85c69e682f35179?nk=285900a23c0639cd944756e68f9d8f31-1797559098",
+        "publisher": "News24",
+        "quote": "as the regime touts its new management plan for the Strait of Hormuz",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-18",
+        "eventText": "Iran hits at least eight oil tankers across the Middle East in the last 24 hours, maritime security officials say."
       },
       "headlines": [
-        "- 2026-12-17 · Brookings: Opening the Strait of Hormuz is not enough",
-        "- 2026-12-17 · Rigzone: Sanctioned Tanker Exits Hormuz With Transponders Switched On",
-        "- 2026-12-17 · Anadolu Ajansı: Iran says 4 oil tankers struck mines near Strait of Hormuz in a single day",
-        "- 2026-12-17 · The Maritime Executive: Hormuz and Wider Escalations Indicate the IRGC is Still in Charge",
-        "- 2026-12-17 · New York Post: Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management'",
-        "- 2026-12-17 · Oil & Gas 360: Global oil industry adapts to persistent Strait of Hormuz disruptions",
-        "- 2026-12-17 · Brookings: Hormuz is testing US sea power",
-        "- 2026-12-17 · Anadolu Ajansı: Iran says ship catches fire after hitting mine near Strait of Hormuz",
-        "- 2026-12-17 · Brookings: Replacing freedom of navigation in the Strait of Hormuz",
-        "- 2026-12-17 · Brookings: Key legal considerations for addressing the Strait of Hormuz crisis",
-        "- 2026-12-17 · Brookings: What would it take to restore and sustain access to the Strait of Hormuz?",
-        "- 2026-12-17 · WANA News Agency: Hormuz Strait to Reopen Only by Commander-in-Chief’s Order: IRGC Commander",
-        "- 2026-12-17 · The Northern Miner: Hormuz crisis to push global coal demand to record high",
-        "- 2026-12-17 · WANA News Agency: IRGC Navy Reports Explosion of Fourth Tanker in Strait of Hormuz -",
-        "- 2026-12-17 · TradeWinds News: Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks"
+        "- 2026-12-18 · CGTN: Iran says 4 oil tankers catch fire near Strait of Hormuz, US drone destroyed",
+        "- 2026-12-18 · Amwaj.media: Hormuz crisis gives renewed impetus to Gulf Railway",
+        "- 2026-12-18 · Madhyamam: Three \"violating\" oil tankers ablaze in Hormuz Strait, Iran's armed forces say",
+        "- 2026-12-18 · Gulf News: Iran releases first footage of naval mines in Strait of Hormuz, warns shipping",
+        "- 2026-12-18 · Briefs Finance: Oil Rises After Tanker Attacks Near Strait of Hormuz",
+        "- 2026-12-18 · Newsquawk: [MARKET ANALYSIS] Oil futures take a breather after surging nearly 4% on Thursday amid risk-on trade and further attacks on tankers in the Strait of Hormuz",
+        "- 2026-12-18 · News24: Iran hits record eight oil tankers in the Strait of Hormuz",
+        "- 2026-12-18 · Asian Power: India's coal consumption climbs 7% in 2026 amidst Hormuz crisis",
+        "- 2026-12-18 · The Times of India: Record Eight Tankers Struck By Mines In Hormuz In One Day As Iran Announces Oil Smuggling Crackdown",
+        "- 2026-12-17 · شفق نيوز: Shafaq News..Iran reports blasts on four tankers near Hormuz",
+        "- 2026-12-17 · Brookings: There is a useful precedent for opening Hormuz",
+        "- 2026-12-17 · Brookings: Beyond reopening Hormuz: The economics of resolution",
+        "- 2026-12-17 · Brookings: America’s difficult choices in the Strait of Hormuz",
+        "- 2026-12-17 · Iran International: US-sanctioned Iran-linked oil tanker exits Strait of Hormuz",
+        "- 2026-12-17 · Anadolu Ajansı: Tanker catches fire after striking naval mine in Strait of Hormuz, Iranian army says"
       ]
     },
     {
@@ -75,35 +76,89 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-17 · Daily Post Nigeria: Dangote Refinery drives Nigeria’s petrol supply as consumption rises to 50.9m litres daily – NMDPRA",
-        "- 2026-12-16 · Realnews Magazine: Diesel imports surge 917% despite Dangote Refinery’s 103% capacity utilisation – Yusuf"
+        "- 2026-12-17 · Businessamlive: Dangote Refinery sends first 30,000 tonnes products to Cameroon after $212m 30-month supply deal",
+        "- 2026-12-16 · Yahoo Finance: Nigeria’s Dangote refinery begins deliveries under deal to supply 40% of Cameroon’s fuel needs",
+        "- 2026-12-16 · Daily Post Nigeria: Dangote Refinery: Billionaire Ogunlesi regrets missing investment, admits early doubts",
+        "- 2026-12-16 · Daily Post Nigeria: Dangote Refinery reduces petrol price as crude oil remains below $90 per barrel"
+      ]
+    },
+    {
+      "ref": "lng/gem-t100000130594-export",
+      "kind": "story",
+      "outcome": "unreadable",
+      "detail": "page answered 403",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-north-2026-war",
+        "url": "https://energynow.com/2026/03/india-sees-qatar-lng-supply-cut-after-iran-strike/",
+        "publisher": "EnergyNow",
+        "quote": "Iranian attacks have knocked out 17% of Qatar's LNG export capacity, causing an estimated $20 billion in lost annual revenue.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      },
+      "headlines": [
+        "- 2026-12-15 · EnergyNow.com: India Sees Qatar LNG Supply Cut After Iran Strike - Energy News, Top Headlines, Commentaries, Features & Events"
       ]
     },
     {
       "ref": "terminal/fujairah",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-17 · TradeWinds News: Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks",
-        "- 2026-12-16 · Mehr News Agency: Vessels at UAE's Fujairah anchorage hit by falling debris"
+        "- 2026-12-18 · Data Portuaria: Fujairah Posts Best Bunker Sales in November Since Iran Crisis"
       ]
     },
     {
-      "ref": "pipeline/btc",
+      "ref": "pipeline/nord-stream-1",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-03 · PLAT.AZ: Over the course of 11 months, Kazakhstan transported more than 1.4 million metric tons of oil through the Baku-Tbilisi-Ceyhan (BTC) pipeline"
+        "- 2026-12-17 · Военное дело: Nord Stream Sabotage: New Details of Ukrainian Links"
       ]
     },
     {
-      "ref": "terminal/basrah",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-17 · TradeWinds News: Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks"
-      ]
+      "ref": "lng/gem-t100000130594-export",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-north-2026-war",
+        "url": "https://finance.yahoo.com/energy/articles/satellite-data-suggest-11-qatars-165213405.html",
+        "publisher": "Bloomberg",
+        "quote": "Qatar appears to have restarted almost all the undamaged production units at Ras Laffan",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-14",
+        "eventText": "Satellite data shows 11 of Ras Laffan's 12 operable LNG trains running again, while two damaged trains remain offline."
+      }
+    },
+    {
+      "ref": "lng/gem-t100000130598-export",
+      "kind": "end check",
+      "outcome": "unreadable",
+      "detail": "page answered 403",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-south-2026-war",
+        "url": "https://www.oilandgas360.com/qatar-restarts-all-undamaged-lng-production-units-as-supply-recovery-advances/",
+        "publisher": "Oil & Gas 360",
+        "quote": "Two production trains damaged during attacks on Qatar's energy infrastructure in March remain offline, representing approximately 12.8 million metric tons of annual LNG capacity, or nearly 17% of the country's prewar capacity of 77 million metric tons.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     }
   ]
 }
