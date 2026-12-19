@@ -1,23 +1,23 @@
 {
-  "recordedAt": "2026-12-19T09:42:41.108Z",
+  "recordedAt": "2026-12-19T17:28:25.487Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 30,
+      "requests": 26,
       "failed": 45,
-      "articles": 2,
+      "articles": 1,
       "errors": [
         "answered 429",
         "answered 429",
-        "answered 429",
         "fetch failed",
+        "answered 429",
         "answered 429"
       ]
     },
     "google-news": {
-      "requests": 55,
+      "requests": 54,
       "failed": 0,
-      "articles": 812,
+      "articles": 785,
       "errors": []
     }
   },
@@ -25,65 +25,107 @@
     "consecutiveFailures": 0,
     "lastOk": "2026-12-19"
   },
-  "stories": 21,
-  "candidates": 2,
+  "stories": 20,
+  "candidates": 5,
   "usage": {
-    "input": 86231,
-    "output": 4137,
-    "searches": 5
+    "input": 48830,
+    "output": 3088,
+    "searches": 3
   },
-  "estimatedCostUsd": 0.061,
+  "estimatedCostUsd": 0.036,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset",
+      "outcome": "committed",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://en.mehrnews.com/news/250208/2nd-non-compliant-otanker-explodes-in-east-of-Hormuz-Strait",
-        "publisher": "Mehr News",
-        "quote": "A massive fire broke out on a second violating oil tanker in eastern part of the strategic Strait",
+        "url": "https://www.aa.com.tr/en/middle-east/2-more-oil-tankers-rocked-by-explosions-in-eastern-strait-of-hormuz-iran/4164737",
+        "publisher": "Anadolu",
+        "quote": "Two more oil tankers were rocked by explosions and caught fire in the eastern Strait of Hormuz on Saturday",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-19",
-        "eventText": "A second violating oil tanker catches fire in eastern Hormuz after hitting a naval mine, according to Iran's Army Navy."
+        "eventText": "Iran's IRGC Navy says two more oil tankers were hit by explosions and caught fire during ship-to-ship crude transfers in the eastern Strait of Hormuz."
       },
       "headlines": [
-        "- 2026-12-19 · CNN: Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-        "- 2026-12-19 · AFP.com: Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
-        "- 2026-12-19 · Al Majalla: Kuwait’s refining strategy faces the Strait of Hormuz test",
-        "- 2026-12-19 · Al-Monitor: Iran touts AI drone upgrade as it renews threats over Strait of Hormuz",
-        "- 2026-12-19 · Tasnim: Two Tankers Catch Fire in Strait of Hormuz",
-        "- 2026-12-19 · Middle East Eye: At least 200 ships hit in Hormuz, 27 seafarers killed since Iran war started",
-        "- 2026-12-19 · Türkiye Today: 2 tankers ablaze after hitting mines in Strait of Hormuz, Iran claims",
-        "- 2026-12-19 · orfonline.org: The Long Shadow of Hormuz: Repricing the Energy Transition",
-        "- 2026-12-19 · アラブニュース: Eight nations, including Saudi Arabia, call for freedom of navigation in Hormuz and Bab Al-Mandeb",
-        "- 2026-12-19 · NewsCord: Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran’s Navy Says: how 11 outlets framed it",
-        "- 2026-12-19 · AzerNews: Oil tanker hits naval mine east of Hormuz Strait, Iranian military says",
-        "- 2026-12-19 · Mehr News Agency: VIDEO: Moment when 2 oil tankers catch fire in Hormuz Strait",
-        "- 2026-12-19 · Tasnim: IRGC Navy Warns against Use of Unauthorized Routes in Hormuz Strait",
-        "- 2026-12-19 · The New Region: Two oil tankers catch fire in Strait of Hormuz: Iranian navy",
-        "- 2026-12-19 · Mehr News Agency: 2nd non-compliant tanker explodes in east of Hormuz Strait"
+        "- 2026-12-19 · Ynetnews: The US got oil flowing through Hormuz again. Then Iran changed tactics",
+        "- 2026-12-19 · Anadolu Ajansı: Iran temporarily closes Strait of Hormuz to maritime traffic over severe weather",
+        "- 2026-12-19 · Al Jazeera: Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+        "- 2026-12-19 · Al-Monitor: Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
+        "- 2026-12-19 · New York Post: Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+        "- 2026-12-19 · The Telegraph: Unarmed seafarers run the gauntlet in Hormuz while warships wait in the wings",
+        "- 2026-12-19 · شفق نيوز: Shafaq News..IRGC: Two tankers hit mines in Hormuz",
+        "- 2026-12-19 · Middle East Online: Iran suspends shipping through Strait of Hormuz until Sunday",
+        "- 2026-12-19 · Iran International: Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz",
+        "- 2026-12-19 · The Defense Post: Eight Nations Urge End to Attacks on Ships in Hormuz, Bab al-Mandab",
+        "- 2026-12-19 · Anadolu Ajansı: 2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran",
+        "- 2026-12-19 · شفق نيوز: Shafaq News..Iran restricts maritime traffic in Hormuz over storm warnings",
+        "- 2026-12-19 · The Times of Israel: Iran Guards says four oil tankers caught fire in Hormuz",
+        "- 2026-12-19 · NewsCord: Two Tankers Catch Fire in Hormuz as IRGC Claims Mine Strikes: 10 outlets compared",
+        "- 2026-12-19 · Mehr News Agency: Two other tankers explode in Hormuz Strait: IRGC Navy"
       ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-19",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://www.aa.com.tr/en/middle-east/2-more-oil-tankers-rocked-by-explosions-in-eastern-strait-of-hormuz-iran/4164737",
+        "publisher": "Anadolu",
+        "quote": "Two more oil tankers were rocked by explosions and caught fire in the eastern Strait of Hormuz on Saturday",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-19",
+        "eventText": "Iran's IRGC Navy says two more oil tankers were hit by explosions and caught fire during ship-to-ship crude transfers in the eastern Strait of Hormuz."
+      }
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-19 · Decode Civils: Bab-el-Mandeb strait and the Gulf of Aden: India's route to Europe",
-        "- 2026-12-18 · The New Arab: Eight tankers hit in Hormuz; Houthis target Saudi energy sites"
+        "- 2026-12-19 · The Defense Post: Eight Nations Urge End to Attacks on Ships in Hormuz, Bab al-Mandab",
+        "- 2026-12-19 · Limapagi: Houthis Claim Strikes on Two Saudi Oil Refineries",
+        "- 2026-12-19 · Demokratis.co.id: Houthis Claim Strikes on Two Saudi Oil Refineries",
+        "- 2026-12-19 · Peradaban.id: Houthis Claim Strikes on Two Saudi Oil Refineries",
+        "- 2026-12-19 · BeritaJejaring.co.id: Houthis Claim Strikes on Two Saudi Oil Refineries"
       ]
     },
     {
-      "ref": "terminal/sheskharis",
-      "kind": "end check",
-      "outcome": "nothing"
+      "ref": "pipeline/nord-stream-1",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-19 · ESA: Nord Stream gas leak emissions modelled"
+      ]
+    },
+    {
+      "ref": "pipeline/nord-stream-2",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-19 · oEnergetice.cz: Poland fines Gazprom over Nord Stream 2 pipeline"
+      ]
+    },
+    {
+      "ref": "lng/gem-t100000130594-export",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-18 · CGEP: Poland-Qatar LNG contract axing unlikely to “trigger a wave”"
+      ]
     }
   ]
 }
