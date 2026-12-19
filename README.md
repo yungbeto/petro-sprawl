@@ -47,7 +47,7 @@ Energy flows explain a lot about why governments decide what they decide, why al
 
 ## How it stays current
 
-There is no database and no backend. Scheduled jobs fetch each source, validate it, and commit static JSON; every commit redeploys the site.
+There is no database and no backend. Scheduled jobs fetch each source, validate it, and commit static JSON to the `data-updates` branch. About twice a day the waiting commits move to main, which redeploys the site.
 
 ```
 Public sources ──▶ GitHub Actions jobs ──▶ public/data/*.json ──▶ static site on Vercel
@@ -55,7 +55,7 @@ Public sources ──▶ GitHub Actions jobs ──▶ public/data/*.json ──
   PortWatch, …)     zod, transform            one file per dataset    stored files only
 ```
 
-- **Data jobs** run every 6 hours. A job whose new data fails its schema keeps the last good file and records the failure, so a bad upstream day never blanks the map.
+- **Data jobs** run every 6 hours; what they fetch goes live with the next publish, so the map can be about half a day behind them, sometimes longer when GitHub runs a schedule late. A job whose new data fails its schema keeps the last good file and records the failure, so a bad upstream day never blanks the map.
 - **A news scan** runs every 3 hours. It matches headlines from GDELT and Google News to mapped assets, and Claude drafts a new source, disruption or end date. Code then fetches the article and checks the draft against it (the quote must appear word for word, the date must come from the page). Low-risk drafts are committed and marked as not yet reviewed; status changes, new causes and end dates go to a pull request for a person.
 - **A weekly claims refresh** looks for newer sources for claims older than 30 days, with the same checks in code.
 

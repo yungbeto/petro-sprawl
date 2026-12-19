@@ -2,8 +2,8 @@ name: News
 
 # News scan every 3 hours (every 12 until 2026-11-03) (jobs/scan-news.ts, SPEC M9). Headlines from GDELT and Google News are matched
 # to mapped assets; Claude drafts from the articles and code checks every draft against the page. New
-# sources on disruptions in effect, and new disruptions that pass disruptionReview, are committed to main,
-# marked unreviewed. End dates, changes of cause and other new disruptions go to one rolling pull request. The run is red when neither feed answers
+# sources on disruptions in effect, and new disruptions that pass disruptionReview, are committed to
+# data-updates (scripts/data-branch.sh moves it to main about twice a day), marked unreviewed. End dates, changes of cause and other new disruptions go to one rolling pull request. The run is red when neither feed answers
 # or Google News has failed three runs in a row, but what it found is still committed.
 
 on:
@@ -29,11 +29,12 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GH_TOKEN: ${{ github.token }}
     steps:
-      # Latest main, not the commit the run was queued at: a run that waited on the data group starts from
-      # what the run before it pushed.
+      # Latest main with its history; scripts/data-branch.sh then switches to the data-updates branch, where
+      # the jobs commit.
       - uses: actions/checkout@v7
         with:
           ref: main
+          fetch-depth: 0
 
       - uses: actions/setup-node@v7
         with:
@@ -42,31 +43,29 @@ jobs:
 
       - run: npm ci
 
+      - name: Switch to the data branch
+        run: scripts/data-branch.sh start
+
       - name: Scan the news
         id: scan
         continue-on-error: true
         run: npm run scan:news
 
+      # The drafts (disruption-drafts.json) stay unstaged for the review step below.
       - name: Commit sources and scan state
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if ! git diff --quiet data/curated; then
             npm run build:curated
           fi
-          git add data/curated public/data public/favicons data/reports/dedup.json data/reports/scan-news.json data/reports/news-state.json data/reports/favicons.json
-          if git diff --cached --quiet; then
-            echo "Nothing to commit"
-            exit 0
-          fi
-          git commit -m "Scan news $(date -u +%Y-%m-%dT%H:%MZ)"
-          # The drafts (disruption-drafts.json) stay unstaged for the review step below; set them aside while rebasing.
-          git pull --rebase --autostash
-          git push
+          scripts/data-branch.sh save "Scan news $(date -u +%Y-%m-%dT%H:%MZ)" data/curated public/data public/favicons data/reports/dedup.json data/reports/scan-news.json data/reports/news-state.json data/reports/favicons.json
 
-      # One rolling pull request (news/review): rebuilt from main each run with the drafts still waiting on
+      - name: Publish to main when due
+        run: scripts/data-branch.sh publish
+
+      # One rolling pull request (news/review): rebuilt from data-updates each run with the drafts still waiting on
       # it plus this run's, so it never conflicts with main or goes stale. jobs/lib/review.ts drops drafts
-      # main has made moot; the pull request closes itself when none are left.
+      # main has made moot; the pull request closes itself when none are left. Merging it also publishes the
+      # data commits waiting on data-updates.
       - name: Update the review pull request
         run: |
           branch="news/review"
@@ -96,7 +95,7 @@ jobs:
             echo
             jq -r '.[] | "- **\(.ref)** (\(.action | gsub("_"; " "))): \(if .disruption then .disruption.summary else "\(.disruptionId)\(if .endedAt then ", ended \(.endedAt)" else "" end)\(if .cause then ", cause \(.cause)" else "" end)\(if .event then ", \(.event.at): \(.event.text)" else "" end)" end) [\(.source.publisher), \(.source.publishedAt)](\(.source.url))\n  - Needs review because \(.reason)"' data/reports/disruption-drafts.json
             echo
-            echo "This pull request is rebuilt from main on every scan, keeping these drafts and adding new ones. Merge it to publish them all, or close it to drop them all. To drop one, delete it from data/reports/disruption-drafts.json on this branch; the next scan rebuilds the rest (other edits on the branch are replaced)."
+            echo "This pull request is rebuilt on every scan, keeping these drafts and adding new ones. It also carries data commits that haven't reached main yet. Merge it to publish them all, or close it to drop them all. To drop one, delete it from data/reports/disruption-drafts.json on this branch; the next scan rebuilds the rest (other edits on the branch are replaced)."
             echo
             echo "Every outcome, including rejected drafts, is in data/reports/scan-news.json and the log of the run that last updated this pull request."
           } > pr-body.md

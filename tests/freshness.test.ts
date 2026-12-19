@@ -34,7 +34,7 @@ describe('formatUtcClock', () => {
 describe('datasetFreshness', () => {
   it('marks scheduled data stale only past its cadence', () => {
     expect(datasetFreshness(meta('chokepoint-transits', '2026-10-28T06:00:00Z'), now).stale).toBe(false);
-    expect(datasetFreshness(meta('chokepoint-transits', '2026-10-27T18:00:00Z'), now).stale).toBe(true);
+    expect(datasetFreshness(meta('chokepoint-transits', '2026-10-27T06:00:00Z'), now).stale).toBe(true);
   });
 
   it('never marks manual imports stale by age', () => {

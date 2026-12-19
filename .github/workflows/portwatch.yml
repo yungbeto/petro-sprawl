@@ -23,10 +23,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      # Latest main, not the commit the run was queued at.
+      # Latest main with its history; scripts/data-branch.sh then switches to the data-updates branch, where
+      # the jobs commit.
       - uses: actions/checkout@v7
         with:
           ref: main
+          fetch-depth: 0
 
       - uses: actions/setup-node@v7
         with:
@@ -34,6 +36,9 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      - name: Switch to the data branch
+        run: scripts/data-branch.sh start
 
       - name: PortWatch chokepoint transits and port calls
         id: portwatch
@@ -43,17 +48,10 @@ jobs:
         run: npm run fetch:portwatch
 
       - name: Commit changed data
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data data/reports/portwatch-state.json
-          if git diff --cached --quiet; then
-            echo "No data changes"
-          else
-            git commit -m "Update PortWatch data $(date -u +%Y-%m-%dT%H:%MZ)"
-            # Another job may push to main during the run; this one only touches its own files.
-            git pull --rebase origin main && git push || (sleep 10 && git pull --rebase origin main && git push)
-          fi
+        run: scripts/data-branch.sh save "Update PortWatch data $(date -u +%Y-%m-%dT%H:%MZ)" public/data data/reports/portwatch-state.json
+
+      - name: Publish to main when due
+        run: scripts/data-branch.sh publish
 
       - name: Fail if the fetch failed
         if: steps.portwatch.outcome == 'failure'

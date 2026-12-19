@@ -303,7 +303,7 @@ Identify the right point IDs in ENTSOG and link each to its pipeline. Starting c
 ### Job architecture: fetch, store, read
 
 - Jobs are Node 22 TypeScript scripts in `jobs/`, run by **GitHub Actions on a schedule** (every 6 hours; ENTSOG, AGSI+ and PortWatch daily is enough, but 6h keeps data fresh after delays).
-- Each job: fetch, validate (schema check with zod), transform, write JSON to `public/data/<dataset>.json`, write `public/data/meta/<dataset>.json` (`DatasetMeta`), commit if changed. The site redeploys on commit.
+- Each job: fetch, validate (schema check with zod), transform, write JSON to `public/data/<dataset>.json`, write `public/data/meta/<dataset>.json` (`DatasetMeta`), commit to `data-updates` if changed. `scripts/data-branch.sh` moves that branch to main about twice a day, and the site redeploys then.
 - A failed fetch keeps the last good file and records the failure in meta. Never publish an empty or invalid file over a good one.
 - Manual imports (GEM, USGS basins) are separate scripts that record source release date and SHA-256 in `DatasetMeta.sourceVersion`.
 - The browser only ever reads `public/data/*`. No live calls to upstream sources from the client.
