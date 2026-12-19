@@ -65,7 +65,7 @@
   },
   "afp.com": {
     "file": null,
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-19"
   },
   "africa-me.com": {
     "file": "favicons/africa-me.com.png",
@@ -222,6 +222,10 @@
   "arynews.tv": {
     "file": "favicons/arynews.tv.ico",
     "checkedAt": "2026-11-27"
+  },
+  "arzuw.news": {
+    "file": null,
+    "checkedAt": "2026-12-19"
   },
   "asabametro.com": {
     "file": null,
@@ -627,6 +631,10 @@
     "file": null,
     "checkedAt": "2026-12-08"
   },
+  "currentaffairs.decodecivils.com": {
+    "file": "favicons/currentaffairs.decodecivils.com.png",
+    "checkedAt": "2026-12-19"
+  },
   "cwibc.co.id": {
     "file": "favicons/cwibc.co.id.png",
     "checkedAt": "2026-11-26"
@@ -642,6 +650,10 @@
   "daily-sun.com": {
     "file": "favicons/daily-sun.com.ico",
     "checkedAt": "2026-11-08"
+  },
+  "dailyasianage.com": {
+    "file": "favicons/dailyasianage.com.png",
+    "checkedAt": "2026-12-19"
   },
   "dailybeirut.com": {
     "file": "favicons/dailybeirut.com.png",
@@ -902,6 +914,10 @@
   "en.koreadaily.com": {
     "file": null,
     "checkedAt": "2026-11-20"
+  },
+  "en.majalla.com": {
+    "file": "favicons/en.majalla.com.ico",
+    "checkedAt": "2026-12-19"
   },
   "en.mehrnews.com": {
     "file": "favicons/en.mehrnews.com.ico",
@@ -1374,6 +1390,10 @@
   "ibtimes.com": {
     "file": "favicons/ibtimes.com.png",
     "checkedAt": "2026-12-10"
+  },
+  "ibtimes.com.au": {
+    "file": "favicons/ibtimes.com.au.png",
+    "checkedAt": "2026-12-19"
   },
   "idahostatejournal.com": {
     "file": "favicons/idahostatejournal.com.ico",
@@ -1995,6 +2015,10 @@
     "file": "favicons/moomoo.com.ico",
     "checkedAt": "2026-11-21"
   },
+  "morungexpress.com": {
+    "file": "favicons/morungexpress.com.jpg",
+    "checkedAt": "2026-12-19"
+  },
   "ms.now": {
     "file": "favicons/ms.now.webp",
     "checkedAt": "2026-12-04"
@@ -2402,6 +2426,10 @@
   "orfme.org": {
     "file": "favicons/orfme.org.png",
     "checkedAt": "2026-11-06"
+  },
+  "orfonline.org": {
+    "file": "favicons/orfonline.org.png",
+    "checkedAt": "2026-12-19"
   },
   "organiser.org": {
     "file": "favicons/organiser.org.ico",
