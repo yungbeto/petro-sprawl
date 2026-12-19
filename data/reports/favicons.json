@@ -763,6 +763,10 @@
     "file": "favicons/dmarketforces.com.png",
     "checkedAt": "2026-11-15"
   },
+  "dockaysworld.com.ng": {
+    "file": "favicons/dockaysworld.com.ng.png",
+    "checkedAt": "2026-12-19"
+  },
   "dohanews.co": {
     "file": null,
     "checkedAt": "2026-11-27"
@@ -2665,7 +2669,7 @@
   },
   "sana.sy": {
     "file": null,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-19"
   },
   "sarajevotimes.com": {
     "file": "favicons/sarajevotimes.com.jpg",
@@ -2994,6 +2998,10 @@
   "thenewregion.com": {
     "file": "favicons/thenewregion.com.ico",
     "checkedAt": "2026-11-07"
+  },
+  "thenews.pk": {
+    "file": "favicons/thenews.pk.png",
+    "checkedAt": "2026-12-19"
   },
   "thenigerianvoice.com": {
     "file": null,

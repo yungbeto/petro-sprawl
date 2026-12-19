@@ -1,37 +1,36 @@
 {
-  "recordedAt": "2026-12-18T13:04:19.994Z",
+  "recordedAt": "2026-12-19T00:46:00.150Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 9,
-      "failed": 52,
+      "requests": 6,
+      "failed": 53,
       "articles": 0,
       "errors": [
         "answered 429",
-        "fetch failed",
-        "fetch failed",
-        "fetch failed"
+        "answered 429",
+        "answered 429"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 861,
+      "articles": 827,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-18"
+    "lastOk": "2026-12-19"
   },
-  "stories": 21,
-  "candidates": 6,
+  "stories": 19,
+  "candidates": 5,
   "usage": {
-    "input": 26357,
-    "output": 4755,
-    "searches": 1
+    "input": 124573,
+    "output": 9205,
+    "searches": 10
   },
-  "estimatedCostUsd": 0.015,
+  "estimatedCostUsd": 0.117,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -40,9 +39,98 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.turkiyetoday.com/region/iran-hits-record-8-tankers-in-a-day-as-hormuz-attacks-escalate-3234756",
-        "publisher": "Türkiye Today",
-        "quote": "The Strait of Hormuz is under the management and control of the armed forces of the Islamic Republic of Iran.",
+        "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-striking-naval-mine-east-of-strait-of-hormuz-iranian-navy/4164230",
+        "publisher": "Anadolu",
+        "quote": "An oil tanker caught fire after striking a naval mine east of the Strait of Hormuz, the Iranian navy said Friday.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-18",
+        "eventText": "An oil tanker catches fire after striking a naval mine east of the Strait of Hormuz, Iran's navy says."
+      },
+      "headlines": [
+        "- 2026-12-18 · Bloomberg: Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+        "- 2026-12-18 · Stars and Stripes: Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
+        "- 2026-12-18 · شفق نيوز: Shafaq News..Iran says two tankers hit mines near Hormuz",
+        "- 2026-12-18 · Democracy Now!: Iran Strikes Eight Vessels in Strait of Hormuz",
+        "- 2026-12-18 · La Voce di New York: Iran Declares “New Phase” in Hormuz as 8 Tankers Hit in a Single Day",
+        "- 2026-12-18 · The Japan Times: Chiikawa and ‘Hormuz shock’ top 2026’s sumo-style consumer rankings",
+        "- 2026-12-18 · WANA News Agency: Hormuz Transit Violations Eligible for Waiver",
+        "- 2026-12-18 · The Times of Israel: At least 200 ship attacks in Hormuz since start of war",
+        "- 2026-12-18 · WANA News Agency: Tanker Catches Fire After Mine Strike in Strait of Hormuz",
+        "- 2026-12-18 · Energy Intelligence: From the Bay of Pigs to Hormuz",
+        "- 2026-12-18 · IranWire: Eight Countries Meet in Berlin to Discuss Ending the Iran War and Reopening the Strait of Hormuz",
+        "- 2026-12-18 · Quantum Commodity Intelligence: West of Suez: Brent tests $90/b on Hormuz attacks",
+        "- 2026-12-18 · Anadolu Ajansı: Oil tanker catches fire after striking naval mine east of Strait of Hormuz: Iranian navy",
+        "- 2026-12-18 · Tehran Times: IRGC Navy signals tougher response to vessels violating Strait of Hormuz regulations",
+        "- 2026-12-18 · The Business Times: With a new wave of attacks in Hormuz, insuring tankers in the Gulf just got more expensive"
+      ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-18",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-striking-naval-mine-east-of-strait-of-hormuz-iranian-navy/4164230",
+        "publisher": "Anadolu",
+        "quote": "An oil tanker caught fire after striking a naval mine east of the Strait of Hormuz, the Iranian navy said Friday.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-18",
+        "eventText": "An oil tanker catches fire after striking a naval mine east of the Strait of Hormuz, Iran's navy says."
+      }
+    },
+    {
+      "ref": "refinery/ng-dangote",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-18 · Daily Post Nigeria: Nigerian filling stations reduce petrol prices again after Dangote Refinery's rate cut",
+        "- 2026-12-18 · Investors King: Dangote Refinery Attracts N8.35bn in Share Transactions as Trading Volume Doubles",
+        "- 2026-12-18 · within nigeria: How Dangote Refinery’s ₦629 Debut Share Price Fell To ₦529 In Just 11 Trading Sessions",
+        "- 2026-12-18 · Dockaysworld: Dangote refinery reduces petrol price again",
+        "- 2026-12-18 · Nigerian Bulletin: Dangote Refinery Cuts Petrol Gantry Price to ₦1,054 a Litre"
+      ]
+    },
+    {
+      "ref": "chokepoint/babelm",
+      "kind": "story",
+      "outcome": "nothing",
+      "headlines": [
+        "- 2026-12-18 · Türkiye Today: Turkish FM hosts R4 talks on Hormuz, Bab el-Mandeb in Berlin",
+        "- 2026-12-18 · Report.az: Shipping through Strait of Hormuz and Bab el-Mandeb drops by 80% and 23%",
+        "- 2026-12-18 · The News Pakistan: Pakistan joins seven nations in call for safe Hormuz, Bab al-Mandab navigation",
+        "- 2026-12-17 · EnergyNow: Houthis Say They Targeted Saudi East-West Oil Transport",
+        "- 2026-12-16 · Hiiraan Online: Ciidanka Ilaalada Xeebaha Somaliland oo Sheegay In Ay Ka Go'an Tahay Sugidda Ammaanka Bab al-Mandab"
+      ]
+    },
+    {
+      "ref": "terminal/fujairah",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-18 · Logistics Middle East: Fujairah bunker sales rise for third consecutive month amid improving fuel supplies"
+      ]
+    },
+    {
+      "ref": "lng/gem-t100000130594-export",
+      "kind": "story",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset; page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-north-2026-war",
+        "url": "https://radar.am/en/news/world-2747829140/",
+        "publisher": "Radar.am",
+        "quote": "The Iranian missile strikes targeted the Pearl GTL plant, located in the Ras Laffan liquefied natural gas complex.",
         "cause": "",
         "startedAt": "",
         "summary": "",
@@ -51,71 +139,65 @@
         "eventText": ""
       },
       "headlines": [
-        "- 2026-12-18 · Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?",
-        "- 2026-12-18 · CNBC: Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-        "- 2026-12-18 · Euronews.com: At least six tankers hit near Hormuz as IRGC announces tighter control",
-        "- 2026-12-18 · Middle East Monitor: Iran says daily shipping through Strait of Hormuz falls from 140 vessels to 3",
-        "- 2026-12-18 · Palestine Chronicle: Four Tankers Hit in Hormuz as Iran Challenges US Security Guarantees",
-        "- 2026-12-18 · Türkiye Today: Iran hits record 8 tankers in a day as Hormuz attacks escalate",
-        "- 2026-12-18 · energynews.pro: Iran reports four oil tankers hit by explosions in Hormuz",
-        "- 2026-12-18 · AzerNews: Iran tightens control over Strait of Hormuz after tanker explosions",
-        "- 2026-12-18 · cbn.com: CENTCOM Says Hormuz Lanes Clear Despite Iran Claims; Israelis Protest Eisenkot Government",
-        "- 2026-12-18 · The New Region: Iran vows heightened surveillance of ship-to-ship oil transfers in Hormuz",
-        "- 2026-12-18 · Crude Oil Prices Today | OilPrice.com: The Red Sea Could Become the Next Strait of Hormuz",
-        "- 2026-12-18 · Tasnim: Three More Vessels Hit by Sea Mines in Strait of Hormuz",
-        "- 2026-12-18 · Kurdistan24: Iran Says Four Oil Tankers Exploded After Hitting Mines in Strait of Hormuz",
-        "- 2026-12-18 · TradeWinds News: Greek shipowners bank $7.3bn from tanker sales as Hormuz turmoil fuels market",
-        "- 2026-12-18 · اسلام تايمز: US MQM-170 Drone Downed by Iran's Military Near Strait of Hormuz"
+        "- 2026-12-16 · Radar.am: Shell assesses attack on Qatar LNG facility"
       ]
     },
     {
-      "ref": "refinery/ng-dangote",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-18 · Legit.ng: From petrol to stocks: How Dangote Refinery made Nigerians millionaires in 2026",
-        "- 2026-12-18 · GhanaWeb: 'I wish I had invested in Dangote refinery' – Ogunlesi admits initial doubts",
-        "- 2026-12-18 · Independent Newspaper Nigeria: Nigeria, Others Face Jet Fuel Shortage Risk In 2027 Despite Dangote Refinery",
-        "- 2026-12-18 · The Daily Scrum News: African Countries to Buy Dangote Refinery Fuel in Local Currencies Under Afreximbank Backed Arrangement",
-        "- 2026-12-17 · THISAGE: Dangote Refinery Cuts Petrol Price by ₦28, Sells at ₦1,054 Per Litre"
-      ]
+      "ref": "terminal/primorsk",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "bps-1-2026-primorsk-strikes",
+        "url": "https://www.aljazeera.com/news/2026/5/3/ukraine-drone-attack-hits-russian-baltic-port-governor-says",
+        "publisher": "Al Jazeera",
+        "quote": "The attack on Primorsk, a major oil-exporting outlet, did not result in an oil spill",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     },
     {
-      "ref": "chokepoint/babelm",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-18 · Britannica: Bab el-Mandeb Strait | Map, Chokepoint, Red Sea, Iran War, Yemen, Blockade, & Hormuz"
-      ]
-    },
-    {
-      "ref": "terminal/stabroek-fpsos",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-16 · Yahoo Finance: 2027 Plans Land Across the Oil Patch, From Guyana's Stabroek Block to a Western Pipeline"
-      ]
-    },
-    {
-      "ref": "pipeline/cpc",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-18 · Latest news from Azerbaijan: Kazakhstan seeks alternatives to the CPC: What role could Azerbaijan play in its oil exports?"
-      ]
+      "ref": "lng/gem-t100000130601-export",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset; page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "das-island-2026-hormuz",
+        "url": "https://www.seala.ai/analytics/lng-report-2026-q3",
+        "publisher": "Seala AI",
+        "quote": "The only LNG plant, Das Island (7.6 MTPA), has been mostly shut down since early March. Q3 LNG production amounted to 0.5 million tons.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     },
     {
       "ref": "pipeline/nord-stream-2",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-18 · EADaily: Environmentalists of Germany demanded to dismantle Nord Stream — 2"
-      ]
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "nord-stream-2-2022-blasts",
+        "url": "https://handelsblatt.com/politik/deutschland/gas-pipeline-duh-beantragt-aufhebung-von-genehmigungen-fuer-nord-stream-2/100278653.html",
+        "publisher": "Handelsblatt",
+        "quote": "Später zerstörten Explosionen einen Strang von Nord Steam 2 sowie beide Stränge der weitgehend parallel verlaufenden älteren Pipeline Nord Stream.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     }
   ]
 }
