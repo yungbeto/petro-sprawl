@@ -1,23 +1,21 @@
 {
-  "recordedAt": "2026-12-20T12:49:45.598Z",
+  "recordedAt": "2026-12-20T19:31:04.202Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 23,
-      "failed": 46,
-      "articles": 2,
+      "requests": 7,
+      "failed": 52,
+      "articles": 7,
       "errors": [
         "answered 429",
         "answered 429",
-        "answered 429",
-        "fetch failed",
         "answered 429"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 779,
+      "articles": 769,
       "errors": []
     }
   },
@@ -25,14 +23,14 @@
     "consecutiveFailures": 0,
     "lastOk": "2026-12-20"
   },
-  "stories": 18,
-  "candidates": 3,
+  "stories": 22,
+  "candidates": 4,
   "usage": {
-    "input": 89918,
-    "output": 6578,
+    "input": 71829,
+    "output": 6638,
     "searches": 4
   },
-  "estimatedCostUsd": 0.052,
+  "estimatedCostUsd": 0.051,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -41,54 +39,91 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.tasnimnews.ir/en/news/2026/12/19/3776298/two-tankers-catch-fire-in-strait-of-hormuz",
-        "publisher": "Tasnim",
-        "quote": "Referring to repeated fires involving tankers violating maritime regulations in the Strait of Hormuz in recent days, the Navy stressed that such incidents reflect the realities on the ground in the strategic waterway.",
+        "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
+        "publisher": "Anadolu",
+        "quote": "Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said Sunday that two oil tankers struck sea mines while transiting “unauthorized routes” in the Strait of Hormuz, triggering explosions and severe fires.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-20",
+        "eventText": "Iran's IRGC Navy says two oil tankers struck sea mines in the Strait of Hormuz while transiting unauthorized routes."
       },
       "headlines": [
-        "- 2026-12-20 · CNBC: Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-        "- 2026-12-20 · Daily Sabah: Houthi drone hits Jeddah gas firm while tanker blasts rock Hormuz | Daily Sabah",
-        "- 2026-12-20 · شفق نيوز: Shafaq News..Rubio: Hormuz traffic at 80% of normal",
-        "- 2026-12-20 · Tasnim: Two More Tankers Catch Fire in Strait of Hormuz",
-        "- 2026-12-20 · Kurdistan24: Rubio: Iranian oil is the only oil not getting out through Hormuz",
-        "- 2026-12-20 · Nation Thailand: Gulf’s 2027 recovery at risk as Hormuz traffic remains 80% below pre-war levels",
-        "- 2026-12-20 · The Times of India: ‘Only Iranian oil is blocked’: Rubio claims Hormuz flows restored to 80%",
-        "- 2026-12-20 · The Express Tribune: US no closer to ending Iran war despite Hormuz oil recovery, Rubio says",
-        "- 2026-12-20 · The Economic Times: Strait of Hormuz energy flows recover to 80%, Iranian oil remains blocked: Rubio",
-        "- 2026-12-20 · سانا: Rubio says energy flows through Strait of Hormuz restored to 80 percent",
-        "- 2026-12-20 · Iran International: Rubio says Hormuz energy flows restored to 80% despite Iranian attacks",
-        "- 2026-12-20 · Tempo.co English: US Blockade of Hormuz Strait Reportedly Straining Navy",
-        "- 2026-12-20 · The National: Iran issues threat over ship-to-ship oil transfers in Strait of Hormuz escalation",
-        "- 2026-12-20 · شبكة يافا الإخبارية: Rubio: Progress Toward Israel-Lebanon Peace Deal as Strait of Hormuz Regains 80% of Activity",
-        "- 2026-12-20 · Firstpost: Crude oil prices likely to remain volatile amid West Asia tensions, Hormuz risks"
+        "- 2026-12-20 · aa.com.tr: Iran says 2 oil tankers hit sea mines in Strait of Hormuz <https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340>",
+        "- 2026-12-20 · Forbes: What Oil Markets Got Wrong Twice About Hormuz In 2026",
+        "- 2026-12-20 · Crude Oil Prices Today | OilPrice.com: Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis",
+        "- 2026-12-20 · شفق نيوز: Shafaq News..IRGC: Two oil tankers struck naval mines near Hormuz",
+        "- 2026-12-20 · WANA News Agency: Two Tankers Explode in Western Strait of Hormuz and North of Ghannam Island",
+        "- 2026-12-20 · Tehran Times: Two more tankers catch fire in Strait of Hormuz",
+        "- 2026-12-20 · Mehr News Agency: Two more tankers explode in Strait of Hormuz",
+        "- 2026-12-20 · Gulf News: IRGC harassment 'persists' in Hormuz, shipping remains subdued: maritime monitor says",
+        "- 2026-12-20 · Modern Diplomacy: The Attack Costs More Than the Toll: How Iran Put a Price on Hormuz",
+        "- 2026-12-20 · Fox News: Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours",
+        "- 2026-12-20 · Trend News Agency: Two oil tankers strike naval mines in Strait of Hormuz",
+        "- 2026-12-20 · Yahoo: Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours",
+        "- 2026-12-20 · Breakingthenews.net: Iran claims two more tankers hit mines in Hormuz",
+        "- 2026-12-20 · WION: Iran’s Deputy FM Kazem Gharibabadi says Indian ships facilitated through Hormuz, lauds India's BRICS presidency",
+        "- 2026-12-20 · Iran International: Iran bans vessel traffic in Strait of Hormuz due to severe weather – state media"
       ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-20",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
+        "publisher": "Anadolu",
+        "quote": "Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said Sunday that two oil tankers struck sea mines while transiting “unauthorized routes” in the Strait of Hormuz, triggering explosions and severe fires.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-20",
+        "eventText": "Iran's IRGC Navy says two oil tankers struck sea mines in the Strait of Hormuz while transiting unauthorized routes."
+      }
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-12-20 · Daily Sabah: Houthi drone hits Jeddah gas firm while tanker blasts rock Hormuz | Daily Sabah",
-        "- 2026-12-20 · The Jerusalem Post: Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
-        "- 2026-12-19 · Facebook: News: Eight countries call for secure navigation through #Bab_al_Mandeb amid #Red_Sea tensions\n\nThe ministers warned that disruptions to maritime routes threaten global supply chains and the movement of energy, fertilizer and food, with consequences for vulnerable populations both within the region and beyond.\n\nThey also welcomed the role of the Council of #Arab and #African States bordering the Red Sea and Gulf of Aden, alongside existing maritime security arrangements, including the European Union’s #EUNAVFOR #ASPIDES operation, the Saudi-led Multinational Maritime Defense Coalition and the proposed Multinational Military Mission in the #Strait_of_Hormuz.\n\nClick the link in the comments section",
-        "- 2026-12-18 · The New Arab: Eight tankers hit in Hormuz; Houthis target Saudi energy sites"
+        "- 2026-12-20 · Naharnet: Houthis claim attack on Saudi oil refinery, defense ministry",
+        "- 2026-12-20 · Business Upturn: Houthi drone strikes Khazeen gas facility in Jeddah as Saudi Arabia vows firm response",
+        "- 2026-12-20 · Demócrata: The Houthis attack a station of the Saudi East-West Pipeline and two ports"
       ]
     },
     {
-      "ref": "refinery/ng-dangote",
+      "ref": "terminal/fujairah",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-20 · Birr Metrics: Dangote Refinery Set to Supply 40 Percent of Cameroon’s Fuel Requirements",
-        "- 2026-12-19 · Majorwaves Energy Report: Dangote Refinery Rewards Academic Excellence with Scholarships for Host Community Students",
-        "- 2026-12-18 · New National Star: Dangote Refinery To Supply $10 bn Afreximbank Fuel Financing Programme For Africa"
+        "- 2026-12-18 · EnergyNow.com: Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally"
+      ]
+    },
+    {
+      "ref": "pipeline/east-west-crude",
+      "kind": "story",
+      "outcome": "unreadable",
+      "detail": "page answered 403",
+      "draft": {
+        "action": "new_disruption",
+        "disruptionId": "",
+        "url": "https://www.democrata.es/en/international/the-houthis-attack-a-station-of-the-saudi-east-west-pipeline-and-two-ports/",
+        "publisher": "Demócrata",
+        "quote": "The projectiles were directed, in particular, at Pumping Station Number 5, near the capital, Riyadh.",
+        "cause": "conflict",
+        "startedAt": "2026-12-20",
+        "summary": "The Houthi militias said they struck Pumping Station Number 5 of the East-West Pipeline near Riyadh, and that the attack achieved its objective, according to spokesperson Yahya Sari. The article reports this as the rebels' claim and does not include independent confirmation of damage or any halt in flows.",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      },
+      "headlines": [
+        "- 2026-12-20 · Demócrata: The Houthis attack a station of the Saudi East-West Pipeline and two ports"
       ]
     }
   ]
