@@ -347,6 +347,10 @@
     "file": "favicons/bioengineer.org.png",
     "checkedAt": "2026-11-26"
   },
+  "birrmetrics.com": {
+    "file": "favicons/birrmetrics.com.jpg",
+    "checkedAt": "2026-12-20"
+  },
   "biz.chosun.com": {
     "file": "favicons/biz.chosun.com.png",
     "checkedAt": "2026-11-15"
@@ -930,6 +934,10 @@
   "en.sedaily.com": {
     "file": "favicons/en.sedaily.com.png",
     "checkedAt": "2026-11-14"
+  },
+  "en.tempo.co": {
+    "file": null,
+    "checkedAt": "2026-12-20"
   },
   "en.vijesti.me": {
     "file": "favicons/en.vijesti.me.ico",
@@ -1761,7 +1769,7 @@
   },
   "kurdistantv.net": {
     "file": null,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-20"
   },
   "kuwaittimes.com": {
     "file": "favicons/kuwaittimes.com.ico",
@@ -2459,6 +2467,10 @@
     "file": "favicons/ottumwacourier.com.ico",
     "checkedAt": "2026-11-21"
   },
+  "outlookindia.com": {
+    "file": "favicons/outlookindia.com.ico",
+    "checkedAt": "2026-12-20"
+  },
   "oxfordenergy.org": {
     "file": null,
     "checkedAt": "2026-11-24"
@@ -2927,6 +2939,10 @@
     "file": "favicons/the-star.co.ke.ico",
     "checkedAt": "2026-11-09"
   },
+  "theannapurnaexpress.com": {
+    "file": "favicons/theannapurnaexpress.com.png",
+    "checkedAt": "2026-12-20"
+  },
   "thearabweekly.com": {
     "file": null,
     "checkedAt": "2026-12-10"
@@ -3118,6 +3134,10 @@
   "theweek.in": {
     "file": "favicons/theweek.in.png",
     "checkedAt": "2026-11-17"
+  },
+  "thisage.com.ng": {
+    "file": "favicons/thisage.com.ng.ico",
+    "checkedAt": "2026-12-20"
   },
   "thisdaylive.com": {
     "file": "favicons/thisdaylive.com.png",

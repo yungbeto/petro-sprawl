@@ -1,13 +1,15 @@
 {
-  "recordedAt": "2026-12-20T05:20:17.245Z",
+  "recordedAt": "2026-12-20T12:49:45.598Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 23,
+      "failed": 46,
+      "articles": 2,
       "errors": [
-        "fetch failed",
+        "answered 429",
+        "answered 429",
+        "answered 429",
         "fetch failed",
         "answered 429"
       ]
@@ -15,7 +17,7 @@
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 773,
+      "articles": 779,
       "errors": []
     }
   },
@@ -23,49 +25,59 @@
     "consecutiveFailures": 0,
     "lastOk": "2026-12-20"
   },
-  "stories": 19,
-  "candidates": 6,
+  "stories": 18,
+  "candidates": 3,
   "usage": {
-    "input": 75735,
-    "output": 4934,
-    "searches": 5
+    "input": 89918,
+    "output": 6578,
+    "searches": 4
   },
-  "estimatedCostUsd": 0.06,
+  "estimatedCostUsd": 0.052,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset; page has no publication date",
+      "outcome": "committed",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
-        "publisher": "Middle East Eye",
-        "quote": "four tankers had caught fire after explosions while carrying out oil transfers with other ships",
+        "url": "https://www.tasnimnews.ir/en/news/2026/12/19/3776298/two-tankers-catch-fire-in-strait-of-hormuz",
+        "publisher": "Tasnim",
+        "quote": "Referring to repeated fires involving tankers violating maritime regulations in the Strait of Hormuz in recent days, the Navy stressed that such incidents reflect the realities on the ground in the strategic waterway.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-12-19",
-        "eventText": "Iran's IRGC navy says four tankers caught fire after explosions during oil transfers with other ships near the Strait of Hormuz."
+        "eventAt": "",
+        "eventText": ""
       },
       "headlines": [
-        "- 2026-12-20 · Middle East Eye: IRGC says four tankers on fire in Hormuz after explosions",
-        "- 2026-12-20 · The Defense Post: Iran’s Guards Say Four More Tankers Exploded in Hormuz in One Day",
-        "- 2026-12-20 · ABNA English: IRGC Navy says four oil tankers caught fire near Strait of Hormuz",
-        "- 2026-12-20 · ANI News: Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio",
-        "- 2026-12-20 · NewsCord: Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-        "- 2026-12-20 · NewsCord: The US got oil flowing through Hormuz again. Then Iran changed tactics | Ynet News (English) coverage analysed",
-        "- 2026-12-20 · The Times of India: Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims",
-        "- 2026-12-20 · New Age BD: US, Iran reach deal to end war, reopen Hormuz",
-        "- 2026-12-19 · The American Conservative: Iran War Day 295: Iran Announces Hormuz Closure Because of Severe Weather",
-        "- 2026-12-19 · Anadolu Ajansı: Iran temporarily closes Strait of Hormuz to maritime traffic over severe weather",
-        "- 2026-12-19 · Iran International: IRGC reports explosions on four oil tankers east of Strait of Hormuz",
-        "- 2026-12-19 · Barron's: Ships In Hormuz Hit By Strikes, Not Mines: Sources, AFP Analysis",
-        "- 2026-12-19 · Chosunbiz: Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown",
-        "- 2026-12-19 · Rudaw: Canada imposes fresh sanctions on IRGC over Hormuz restrictions",
-        "- 2026-12-19 · PressTV: Iran offers year-end amnesty to vessels that violated Strait of Hormuz rules"
+        "- 2026-12-20 · CNBC: Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+        "- 2026-12-20 · Daily Sabah: Houthi drone hits Jeddah gas firm while tanker blasts rock Hormuz | Daily Sabah",
+        "- 2026-12-20 · شفق نيوز: Shafaq News..Rubio: Hormuz traffic at 80% of normal",
+        "- 2026-12-20 · Tasnim: Two More Tankers Catch Fire in Strait of Hormuz",
+        "- 2026-12-20 · Kurdistan24: Rubio: Iranian oil is the only oil not getting out through Hormuz",
+        "- 2026-12-20 · Nation Thailand: Gulf’s 2027 recovery at risk as Hormuz traffic remains 80% below pre-war levels",
+        "- 2026-12-20 · The Times of India: ‘Only Iranian oil is blocked’: Rubio claims Hormuz flows restored to 80%",
+        "- 2026-12-20 · The Express Tribune: US no closer to ending Iran war despite Hormuz oil recovery, Rubio says",
+        "- 2026-12-20 · The Economic Times: Strait of Hormuz energy flows recover to 80%, Iranian oil remains blocked: Rubio",
+        "- 2026-12-20 · سانا: Rubio says energy flows through Strait of Hormuz restored to 80 percent",
+        "- 2026-12-20 · Iran International: Rubio says Hormuz energy flows restored to 80% despite Iranian attacks",
+        "- 2026-12-20 · Tempo.co English: US Blockade of Hormuz Strait Reportedly Straining Navy",
+        "- 2026-12-20 · The National: Iran issues threat over ship-to-ship oil transfers in Strait of Hormuz escalation",
+        "- 2026-12-20 · شبكة يافا الإخبارية: Rubio: Progress Toward Israel-Lebanon Peace Deal as Strait of Hormuz Regains 80% of Activity",
+        "- 2026-12-20 · Firstpost: Crude oil prices likely to remain volatile amid West Asia tensions, Hormuz risks"
+      ]
+    },
+    {
+      "ref": "chokepoint/babelm",
+      "kind": "story",
+      "outcome": "nothing",
+      "headlines": [
+        "- 2026-12-20 · Daily Sabah: Houthi drone hits Jeddah gas firm while tanker blasts rock Hormuz | Daily Sabah",
+        "- 2026-12-20 · The Jerusalem Post: Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
+        "- 2026-12-19 · Facebook: News: Eight countries call for secure navigation through #Bab_al_Mandeb amid #Red_Sea tensions\n\nThe ministers warned that disruptions to maritime routes threaten global supply chains and the movement of energy, fertilizer and food, with consequences for vulnerable populations both within the region and beyond.\n\nThey also welcomed the role of the Council of #Arab and #African States bordering the Red Sea and Gulf of Aden, alongside existing maritime security arrangements, including the European Union’s #EUNAVFOR #ASPIDES operation, the Saudi-led Multinational Maritime Defense Coalition and the proposed Multinational Military Mission in the #Strait_of_Hormuz.\n\nClick the link in the comments section",
+        "- 2026-12-18 · The New Arab: Eight tankers hit in Hormuz; Houthis target Saudi energy sites"
       ]
     },
     {
@@ -74,67 +86,10 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-19 · Proshare: Stanbic IBTC Opens Subscription Channel for Dangote Refinery IPO",
-        "- 2026-12-19 · Proshare: Dangote Refinery IPO Marks a Homecoming to NGX and a Test of Market Capacity - Umaru Kwairanga"
+        "- 2026-12-20 · Birr Metrics: Dangote Refinery Set to Supply 40 Percent of Cameroon’s Fuel Requirements",
+        "- 2026-12-19 · Majorwaves Energy Report: Dangote Refinery Rewards Academic Excellence with Scholarships for Host Community Students",
+        "- 2026-12-18 · New National Star: Dangote Refinery To Supply $10 bn Afreximbank Fuel Financing Programme For Africa"
       ]
-    },
-    {
-      "ref": "chokepoint/babelm",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-20 · The Defense Post: Bab al-Mandab Strait: The Red Sea Chokepoint Explained",
-        "- 2026-12-19 · Mereja: Saudi Arabia and seven nations urge Bab el Mandeb and Hormuz shipping security",
-        "- 2026-12-19 · VOCO News: Eight Foreign Ministers Meet in Berlin, Demand Freedom of Navigation Through Strait of Hormuz and Bab el-Mandeb",
-        "- 2026-12-18 · EnergyNow: INSIGHT: Why is the Bab el-Mandeb Strait so Important?",
-        "- 2026-12-18 · EnergyNow: Yemen’s Houthis Reach Strategic Island at Mouth of Vital Shipping Lane"
-      ]
-    },
-    {
-      "ref": "terminal/fujairah",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-17 · アラブニュース: Vessels at UAE's Fujairah anchorage hit by falling debris, UK military reports"
-      ]
-    },
-    {
-      "ref": "pipeline/btc",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-19 · Yeni Safak English: Baku-Tbilisi-Ceyhan pipeline delivers over 4B barrels of oil since 2006"
-      ]
-    },
-    {
-      "ref": "pipeline/nord-stream-1",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-19 · Военное дело: Former German Navy chief accuses United States of involvement in Nord Stream sabotage"
-      ]
-    },
-    {
-      "ref": "pipeline/druzhba-north",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "quote not found on the page",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "druzhba-north-2026-kazakh-halt",
-        "url": "https://www.newsbreak.com/news/5075956221087-kazakhstan-says-oil-transit-via-atyrau-samara-pipeline-operating-normally-as-druzhba-route-to-germany-stays-shut",
-        "publisher": "Reuters",
-        "quote": "Until May, it was also shipped to Germany via the Druzhba pipeline.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
     }
   ]
 }
