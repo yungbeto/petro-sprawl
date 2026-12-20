@@ -1,71 +1,71 @@
 {
-  "recordedAt": "2026-12-19T21:33:38.546Z",
+  "recordedAt": "2026-12-20T05:20:17.245Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 8,
-      "failed": 52,
-      "articles": 11,
+      "requests": 6,
+      "failed": 53,
+      "articles": 0,
       "errors": [
-        "answered 429",
         "fetch failed",
-        "fetch failed"
+        "fetch failed",
+        "answered 429"
       ]
     },
     "google-news": {
-      "requests": 54,
+      "requests": 53,
       "failed": 0,
-      "articles": 777,
+      "articles": 773,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-19"
+    "lastOk": "2026-12-20"
   },
   "stories": 19,
-  "candidates": 3,
+  "candidates": 6,
   "usage": {
-    "input": 22349,
-    "output": 1803,
-    "searches": 1
+    "input": 75735,
+    "output": 4934,
+    "searches": 5
   },
-  "estimatedCostUsd": 0.013,
+  "estimatedCostUsd": 0.06,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
       "outcome": "rejected",
-      "detail": "quote not found on the page",
+      "detail": "the quote doesn't name the asset; page has no publication date",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://en.yenisafak.com/world/iran-closes-strait-of-hormuz-temporarily-over-storms-3726919",
-        "publisher": "Yeni Safak",
-        "quote": "Iran has temporarily closed the Strait of Hormuz to maritime traffic from Saturday evening until Sunday morning over forecasts of severe storms.",
-        "cause": "other",
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
+        "publisher": "Middle East Eye",
+        "quote": "four tankers had caught fire after explosions while carrying out oil transfers with other ships",
+        "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-19",
-        "eventText": "Iran temporarily closes the Strait of Hormuz to maritime traffic from Saturday evening until Sunday morning over storm forecasts."
+        "eventText": "Iran's IRGC navy says four tankers caught fire after explosions during oil transfers with other ships near the Strait of Hormuz."
       },
       "headlines": [
-        "- 2026-12-19 · Israel Hayom: Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off",
-        "- 2026-12-19 · TradingView: The Hormuz Trade Nobody Was Watching for NYSE:MOS by AlgoNorth",
-        "- 2026-12-19 · Yeni Safak English: Two more oil tankers rocked by explosions in Hormuz | Middle East News",
-        "- 2026-12-19 · Investing.com: Iran says two more tankers hit mines in Hormuz, raising risk of clash with U.S.",
-        "- 2026-12-19 · PrimeXBT: Iran says two more tankers hit mines in Hormuz, raising risk of clash with U.S.",
-        "- 2026-12-19 · Yeni Safak English: Iran closes Strait of Hormuz temporarily over storms | Middle East News",
-        "- 2026-12-19 · The Economic Times: Why is Strait of Hormuz closed again? Here's what Iran authorities are saying",
-        "- 2026-12-19 · Breakingthenews.net: Iran: Two more oil tankers explode in Hormuz",
-        "- 2026-12-19 · Macau Business: Iran's IRGC warns of \"greater seriousness\" against vessels involved in STS oil transfer in Hormuz Strait",
-        "- 2026-12-19 · The Times of India: Iran Unveils Massive Naval Mine Stockpile In Hormuz; Fast Boats Seen Deploying Huge Explosives",
-        "- 2026-12-19 · Yakın Doğu Haber: Two more tankers explode in the Strait of Hormuz · Near East News",
-        "- 2026-12-19 · news.sbs.co.kr: Iran's Revolutionary Guard Claims 4 Oil Tankers Exploded in Strait of Hormuz Within a Day",
-        "- 2026-12-19 · NewsCord: Iran touts AI drone upgrade as it renews threats over Strait of Hormuz",
-        "- 2026-12-19 · PressTV: Two more violating oil tankers strike mines, catch fire in Strait of Hormuz: IRGC Navy",
-        "- 2026-12-19 · Apa.az: Iran calls for temporary suspension of shipping in Strait of Hormuz"
+        "- 2026-12-20 · Middle East Eye: IRGC says four tankers on fire in Hormuz after explosions",
+        "- 2026-12-20 · The Defense Post: Iran’s Guards Say Four More Tankers Exploded in Hormuz in One Day",
+        "- 2026-12-20 · ABNA English: IRGC Navy says four oil tankers caught fire near Strait of Hormuz",
+        "- 2026-12-20 · ANI News: Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio",
+        "- 2026-12-20 · NewsCord: Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+        "- 2026-12-20 · NewsCord: The US got oil flowing through Hormuz again. Then Iran changed tactics | Ynet News (English) coverage analysed",
+        "- 2026-12-20 · The Times of India: Two More Oil Tankers Reportedly Catch Fire In Strait Of Hormuz, IRGC Claims",
+        "- 2026-12-20 · New Age BD: US, Iran reach deal to end war, reopen Hormuz",
+        "- 2026-12-19 · The American Conservative: Iran War Day 295: Iran Announces Hormuz Closure Because of Severe Weather",
+        "- 2026-12-19 · Anadolu Ajansı: Iran temporarily closes Strait of Hormuz to maritime traffic over severe weather",
+        "- 2026-12-19 · Iran International: IRGC reports explosions on four oil tankers east of Strait of Hormuz",
+        "- 2026-12-19 · Barron's: Ships In Hormuz Hit By Strikes, Not Mines: Sources, AFP Analysis",
+        "- 2026-12-19 · Chosunbiz: Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown",
+        "- 2026-12-19 · Rudaw: Canada imposes fresh sanctions on IRGC over Hormuz restrictions",
+        "- 2026-12-19 · PressTV: Iran offers year-end amnesty to vessels that violated Strait of Hormuz rules"
       ]
     },
     {
@@ -74,9 +74,8 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-19 · Proshare: Dangote Refinery Completes US$2.5bn Private Placement at 3.7 Times Subscription; Pricing and Dilution Remain Undisclosed",
-        "- 2026-12-19 · LEADERSHIP Newspapers: Who Is Adebayo Ogunlesi? The Nigerian Billionaire Who Regrets Missing Dangote Refinery Investment",
-        "- 2026-12-19 · Head Topics: Who Is Adebayo Ogunlesi? The Nigerian Billionaire Who Regrets Missing Dangote Refinery Investment"
+        "- 2026-12-19 · Proshare: Stanbic IBTC Opens Subscription Channel for Dangote Refinery IPO",
+        "- 2026-12-19 · Proshare: Dangote Refinery IPO Marks a Homecoming to NGX and a Test of Market Capacity - Umaru Kwairanga"
       ]
     },
     {
@@ -85,8 +84,57 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-18 · صحيفة سبق الإلكترونية: R4 and E4 Ministers Stress Freedom of Navigation in Strait of Hormuz and Bab el-Mandeb at Berlin Meeting"
+        "- 2026-12-20 · The Defense Post: Bab al-Mandab Strait: The Red Sea Chokepoint Explained",
+        "- 2026-12-19 · Mereja: Saudi Arabia and seven nations urge Bab el Mandeb and Hormuz shipping security",
+        "- 2026-12-19 · VOCO News: Eight Foreign Ministers Meet in Berlin, Demand Freedom of Navigation Through Strait of Hormuz and Bab el-Mandeb",
+        "- 2026-12-18 · EnergyNow: INSIGHT: Why is the Bab el-Mandeb Strait so Important?",
+        "- 2026-12-18 · EnergyNow: Yemen’s Houthis Reach Strategic Island at Mouth of Vital Shipping Lane"
       ]
+    },
+    {
+      "ref": "terminal/fujairah",
+      "kind": "story",
+      "outcome": "nothing",
+      "headlines": [
+        "- 2026-12-17 · アラブニュース: Vessels at UAE's Fujairah anchorage hit by falling debris, UK military reports"
+      ]
+    },
+    {
+      "ref": "pipeline/btc",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-19 · Yeni Safak English: Baku-Tbilisi-Ceyhan pipeline delivers over 4B barrels of oil since 2006"
+      ]
+    },
+    {
+      "ref": "pipeline/nord-stream-1",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-19 · Военное дело: Former German Navy chief accuses United States of involvement in Nord Stream sabotage"
+      ]
+    },
+    {
+      "ref": "pipeline/druzhba-north",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "quote not found on the page",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "druzhba-north-2026-kazakh-halt",
+        "url": "https://www.newsbreak.com/news/5075956221087-kazakhstan-says-oil-transit-via-atyrau-samara-pipeline-operating-normally-as-druzhba-route-to-germany-stays-shut",
+        "publisher": "Reuters",
+        "quote": "Until May, it was also shipped to Germany via the Druzhba pipeline.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     }
   ]
 }
