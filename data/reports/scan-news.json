@@ -1,21 +1,21 @@
 {
-  "recordedAt": "2026-12-21T10:56:21.791Z",
+  "recordedAt": "2026-12-21T21:14:55.884Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 7,
+      "failed": 52,
+      "articles": 13,
       "errors": [
-        "answered 429",
-        "answered 429",
+        "fetch failed",
+        "fetch failed",
         "answered 429"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 757,
+      "articles": 761,
       "errors": []
     }
   },
@@ -26,75 +26,60 @@
   "stories": 20,
   "candidates": 4,
   "usage": {
-    "input": 64680,
-    "output": 2865,
-    "searches": 3
+    "input": 19723,
+    "output": 2812,
+    "searches": 0
   },
-  "estimatedCostUsd": 0.038,
+  "estimatedCostUsd": 0.003,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "committed",
+      "outcome": "rejected",
+      "detail": "page has no publication date",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
-        "publisher": "Al Jazeera",
-        "quote": "A tanker and a bulk carrier have caught fire after being struck with projectiles in the Strait of Hormuz",
+        "url": "http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
+        "publisher": "Azerbaijan News",
+        "quote": "The Islamic Revolutionary Guard Corps (IRGC) on Sunday said that two oil tankers struck sea mines and caught fire while attempting to navigate through unauthorised routes in the Strait of Hormuz, according to Russian news agency TASS.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-12-20",
-        "eventText": "A tanker and a bulk carrier are struck by unidentified projectiles in the Strait of Hormuz, with a fire on the tanker later extinguished."
+        "eventAt": "",
+        "eventText": ""
       },
       "headlines": [
-        "- 2026-12-21 · Al Jazeera: Mapping every ship to cross the Strait of Hormuz since the Iran war began",
-        "- 2026-12-21 · CNBC: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-        "- 2026-12-21 · Fox News: Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-        "- 2026-12-21 · The Jerusalem Post: Two ships struck by unknown projectiles in Strait of Hormuz, fires reported",
-        "- 2026-12-21 · Iran International: More ships hit in Hormuz as Iran seeks new routes to evade US blockade",
-        "- 2026-12-21 · TradeWinds News: Bulker and tanker hit within 90 minutes in Strait of Hormuz",
-        "- 2026-12-21 · Ship & Bunker: Bulk Carrier and Tanker Struck in Strait of Hormuz",
-        "- 2026-12-21 · Seatrade Maritime News: Four vessels struck off Iraq and in Strait of Hormuz",
-        "- 2026-12-21 · شفق نيوز: Shafaq News..Projectile strikes tanker in Strait of Hormuz",
-        "- 2026-12-21 · Tasnim: No Warships, Military Equipment Allowed to Pass through Hormuz Strait: Iranian Deputy FM",
-        "- 2026-12-21 · اسلام تايمز: Four Tankers Catch Fire in Strait of Hormuz as Iran Issues Warning to Ships",
-        "- 2026-12-21 · gCaptain: Two Vessels Struck By Projectiles In Strait Of Hormuz",
-        "- 2026-12-21 · Kurdistan24: Two Vessels Struck by Unknown Projectiles in Strait of Hormuz, Fires Reported",
-        "- 2026-12-21 · ClashReport: Strait of Hormuz Strikes Hit Bulk Carrier and Tanker in 90 Minutes",
-        "- 2026-12-21 · Al Jazeera: Two more ships attacked in Hormuz as Iran remains defiant"
+        "- 2026-12-21 · azerbaijannews.net: Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report <http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report>",
+        "- 2026-12-21 · caribbeanherald.com: Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report <http://www.caribbeanherald.com/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report>",
+        "- 2026-12-21 · BBC: Strait of Hormuz ship attacks reach new weekly record",
+        "- 2026-12-21 · Anadolu Ajansı: Iran says it shot down 2nd US drone near Strait of Hormuz on Monday",
+        "- 2026-12-21 · qz.com: Iran's war on shipping has spread beyond Hormuz to Djibouti",
+        "- 2026-12-21 · Ship & Bunker: Hormuz Attacks Worry Traders, But Oil Mixed As Fundamentals Remain Robust",
+        "- 2026-12-21 · NewsCord: Iranian Army Says It Downed Second US Drone Near Strait Of Hormuz: how 5 outlets framed it",
+        "- 2026-12-21 · Anadolu Ajansı: Iran says it downed US drone in western Strait of Hormuz",
+        "- 2026-12-21 · BBC: Why is Iran still attacking ships near the Strait of Hormuz?",
+        "- 2026-12-21 · Anadolu Ajansı: Iran vows to break US blockade in Strait of Hormuz",
+        "- 2026-12-21 · Anadolu Ajansı: Oil tanker catches fire after hitting mine in Strait of Hormuz: Iran",
+        "- 2026-12-21 · Military.com: Iran Says Strait of Hormuz Situation 'Will Certainly Escalate Further in the Future'",
+        "- 2026-12-21 · GoldSilver: Hormuz Oil Flows Partly Recovered. What Should Gold Investors Watch?",
+        "- 2026-12-21 · Marine Link: Gulf shares slip as Saudi attacks and Strait of Hormuz strikes rattle trade",
+        "- 2026-12-21 · Insurance Journal: Hormuz War Insurance Costs Rise After Latest Wave of Attacks"
       ]
-    },
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "review",
-      "detail": "event 2026-12-20",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
-        "publisher": "Al Jazeera",
-        "quote": "A tanker and a bulk carrier have caught fire after being struck with projectiles in the Strait of Hormuz",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-20",
-        "eventText": "A tanker and a bulk carrier are struck by unidentified projectiles in the Strait of Hormuz, with a fire on the tanker later extinguished."
-      }
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-12-21 · Finimize: Oil Prices Rose As Red Sea And Hormuz Risks Grew",
-        "- 2026-12-21 · Tempo.co English: Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports",
-        "- 2026-12-20 · globaloilshock.com: Houthi drone hits Jeddah gas firm; Brent settled at $90",
-        "- 2026-12-18 · BigGo Finance: Houthis Seize Strategic Red Sea Port, Brent Crude Surges Past $102"
+        "- 2026-12-21 · arabherald.com: 21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal <http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal>",
+        "- 2026-12-21 · Daily Sabah: Likely Houthi attack kills 1 at Saudi port, 2 vessels struck in Hormuz | Daily Sabah",
+        "- 2026-12-21 · Al-Monitor: Why Saudi Arabia’s Jazan port, key maritime hub, is in Houthis’ crosshairs",
+        "- 2026-12-21 · cwibc.co.id: Houthis Strike Gas Facility in Saudi Arabia's Jeddah",
+        "- 2026-12-21 · وكالة سوا الإخبارية: Oil prices climb on shipping risks in Hormuz and Bab el-Mandeb",
+        "- 2026-12-21 · Breitbart: Iran-Backed Houthi Terrorists Attack Saudi Gas Company",
+        "- 2026-12-20 · Aurora Israel: Iran and the Houthis seek to control global shipping through blacklists and threats"
       ]
     },
     {
@@ -103,9 +88,8 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-21 · Legit.ng: Petrol gets cheaper as Dangote Refinery slashes prices by over N100 per litre",
-        "- 2026-12-21 · Independent Newspaper Nigeria: Buni Reaffirms Commitment To Women’s Inclusion As 43,928 Set To Benefit From Dangote Refinery Initiative",
-        "- 2026-12-19 · Proshare: Dangote Refinery Completes US$2.5bn Private Placement at 3.7 Times Subscription; Pricing and Dilution Remain Undisclosed"
+        "- 2026-12-21 · Legit.ng: From ₦699 to ₦1,054: How Dangote Refinery Raised Petrol Price by 51% in 2026",
+        "- 2026-12-21 · Proshare: Dangote Refinery IPO: Is This IPO Halal? Testing the Offer Against Its Numbers"
       ]
     },
     {
@@ -114,7 +98,7 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-20 · Yeni Safak English: Germany too weak to cancel Russian Nord Stream 2: Trump"
+        "- 2026-12-21 · Yeni Safak English: US envoy warns sanctions still an option against Nord Stream 2"
       ]
     }
   ]
