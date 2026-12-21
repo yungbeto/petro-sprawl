@@ -1,36 +1,36 @@
 {
-  "recordedAt": "2026-12-20T19:31:04.202Z",
+  "recordedAt": "2026-12-21T00:33:57.556Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 7,
-      "failed": 52,
-      "articles": 7,
+      "requests": 6,
+      "failed": 53,
+      "articles": 0,
       "errors": [
-        "answered 429",
-        "answered 429",
-        "answered 429"
+        "fetch failed",
+        "fetch failed",
+        "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 53,
+      "requests": 55,
       "failed": 0,
-      "articles": 769,
+      "articles": 759,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-20"
+    "lastOk": "2026-12-21"
   },
-  "stories": 22,
-  "candidates": 4,
+  "stories": 21,
+  "candidates": 2,
   "usage": {
-    "input": 71829,
-    "output": 6638,
-    "searches": 4
+    "input": 41987,
+    "output": 2507,
+    "searches": 2
   },
-  "estimatedCostUsd": 0.051,
+  "estimatedCostUsd": 0.025,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,91 +39,41 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
-        "publisher": "Anadolu",
-        "quote": "Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said Sunday that two oil tankers struck sea mines while transiting “unauthorized routes” in the Strait of Hormuz, triggering explosions and severe fires.",
+        "url": "https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218",
+        "publisher": "Arab News",
+        "quote": "the master of a bulk carrier in the Strait of Hormuz reported being struck by an unknown projectile",
         "cause": "",
         "startedAt": "",
         "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-20",
-        "eventText": "Iran's IRGC Navy says two oil tankers struck sea mines in the Strait of Hormuz while transiting unauthorized routes."
-      },
-      "headlines": [
-        "- 2026-12-20 · aa.com.tr: Iran says 2 oil tankers hit sea mines in Strait of Hormuz <https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340>",
-        "- 2026-12-20 · Forbes: What Oil Markets Got Wrong Twice About Hormuz In 2026",
-        "- 2026-12-20 · Crude Oil Prices Today | OilPrice.com: Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis",
-        "- 2026-12-20 · شفق نيوز: Shafaq News..IRGC: Two oil tankers struck naval mines near Hormuz",
-        "- 2026-12-20 · WANA News Agency: Two Tankers Explode in Western Strait of Hormuz and North of Ghannam Island",
-        "- 2026-12-20 · Tehran Times: Two more tankers catch fire in Strait of Hormuz",
-        "- 2026-12-20 · Mehr News Agency: Two more tankers explode in Strait of Hormuz",
-        "- 2026-12-20 · Gulf News: IRGC harassment 'persists' in Hormuz, shipping remains subdued: maritime monitor says",
-        "- 2026-12-20 · Modern Diplomacy: The Attack Costs More Than the Toll: How Iran Put a Price on Hormuz",
-        "- 2026-12-20 · Fox News: Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours",
-        "- 2026-12-20 · Trend News Agency: Two oil tankers strike naval mines in Strait of Hormuz",
-        "- 2026-12-20 · Yahoo: Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours",
-        "- 2026-12-20 · Breakingthenews.net: Iran claims two more tankers hit mines in Hormuz",
-        "- 2026-12-20 · WION: Iran’s Deputy FM Kazem Gharibabadi says Indian ships facilitated through Hormuz, lauds India's BRICS presidency",
-        "- 2026-12-20 · Iran International: Iran bans vessel traffic in Strait of Hormuz due to severe weather – state media"
-      ]
-    },
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "review",
-      "detail": "event 2026-12-20",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
-        "publisher": "Anadolu",
-        "quote": "Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said Sunday that two oil tankers struck sea mines while transiting “unauthorized routes” in the Strait of Hormuz, triggering explosions and severe fires.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-20",
-        "eventText": "Iran's IRGC Navy says two oil tankers struck sea mines in the Strait of Hormuz while transiting unauthorized routes."
-      }
-    },
-    {
-      "ref": "chokepoint/babelm",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-20 · Naharnet: Houthis claim attack on Saudi oil refinery, defense ministry",
-        "- 2026-12-20 · Business Upturn: Houthi drone strikes Khazeen gas facility in Jeddah as Saudi Arabia vows firm response",
-        "- 2026-12-20 · Demócrata: The Houthis attack a station of the Saudi East-West Pipeline and two ports"
-      ]
-    },
-    {
-      "ref": "terminal/fujairah",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-18 · EnergyNow.com: Port of Fujairah Resumes Oil Loadings After Attack and Why it Matters Globally"
-      ]
-    },
-    {
-      "ref": "pipeline/east-west-crude",
-      "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
-      "draft": {
-        "action": "new_disruption",
-        "disruptionId": "",
-        "url": "https://www.democrata.es/en/international/the-houthis-attack-a-station-of-the-saudi-east-west-pipeline-and-two-ports/",
-        "publisher": "Demócrata",
-        "quote": "The projectiles were directed, in particular, at Pumping Station Number 5, near the capital, Riyadh.",
-        "cause": "conflict",
-        "startedAt": "2026-12-20",
-        "summary": "The Houthi militias said they struck Pumping Station Number 5 of the East-West Pipeline near Riyadh, and that the attack achieved its objective, according to spokesperson Yahya Sari. The article reports this as the rebels' claim and does not include independent confirmation of damage or any halt in flows.",
         "endedAt": "",
         "eventAt": "",
         "eventText": ""
       },
       "headlines": [
-        "- 2026-12-20 · Demócrata: The Houthis attack a station of the Saudi East-West Pipeline and two ports"
+        "- 2026-12-21 · Crude Oil Prices Today | OilPrice.com: Oil Exports through Hormuz Have Rebounded, At A Cost",
+        "- 2026-12-20 · Reuters: Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
+        "- 2026-12-20 · Arab News: Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
+        "- 2026-12-20 · Yahoo Finance: How the Hormuz Crisis Is Redrawing India’s Energy Map",
+        "- 2026-12-20 · Qazinform: Four oil tankers hit by explosions in Strait of Hormuz, Iran says",
+        "- 2026-12-20 · Middle East Monitor: Can Asian oil buyers win better terms amid the Hormuz disruptions?",
+        "- 2026-12-20 · Anadolu Ajansı: Bulk carrier catches fire after projectile strike in Strait of Hormuz: UK maritime agency",
+        "- 2026-12-20 · Anadolu Ajansı: Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz",
+        "- 2026-12-20 · US Muslims: Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
+        "- 2026-12-20 · DNE Africa: Iran says two more tankers hit Hormuz mines as drones hit Iraq ports",
+        "- 2026-12-20 · The Times of Israel: Bulk carrier strike by fire in Hormuz, UK maritime agency says",
+        "- 2026-12-20 · Gulf News: Rubio says Strait of Hormuz '80% restored', credits Trump and US military",
+        "- 2026-12-20 · ClashReport: Marco Rubio Says U.S. No Closer to Ending Iran War, Hormuz at 80%",
+        "- 2026-12-20 · Gulf News: UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out",
+        "- 2026-12-20 · ClashReport: Iran Releases Footage Claiming UAE F-16 Downed Near Qeshm Island"
+      ]
+    },
+    {
+      "ref": "refinery/ng-dangote",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-20 · Daily Post Nigeria: Dangote Refinery reduces petrol price by N106 per litre in one month"
       ]
     }
   ]
