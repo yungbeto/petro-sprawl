@@ -63,6 +63,15 @@
       {
         "status": "idle",
         "sourceType": "press",
+        "statement": "Reports that Nord Stream 2 has never delivered gas to Germany and that the pipelines are heavily damaged and unused, as the DUH asks authorities to revoke its permits (Handelsblatt).",
+        "url": "https://handelsblatt.com/politik/deutschland/gas-pipeline-duh-beantragt-aufhebung-von-genehmigungen-fuer-nord-stream-2/100278653.html",
+        "observedAt": "2026-12-17",
+        "recordedAt": "2026-12-21",
+        "unreviewed": true
+      },
+      {
+        "status": "idle",
+        "sourceType": "press",
         "statement": "Citing the German federal government's response to a parliamentary inquiry, the article reports that putting Nord Stream 2 into operation is not on the government's agenda and its certification procedure remains suspended (RBC-Ukraine).",
         "url": "https://newsukraine.rbc.ua/news/germany-reveals-its-plans-for-nord-stream-1793114398.html",
         "observedAt": "2026-10-27",
@@ -302,6 +311,15 @@
       "gem-p0551"
     ],
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Saudi Aramco has restored much of the volume flowing through the East-West pipeline after an attack damaged it, allowing exports from the Red Sea (Free Malaysia Today).",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+        "observedAt": "2026-12-05",
+        "recordedAt": "2026-12-21",
+        "unreviewed": true
+      },
       {
         "status": "operating",
         "sourceType": "government",
@@ -689,6 +707,15 @@
       {
         "status": "operating",
         "sourceType": "press",
+        "statement": "Citing Azerbaijan's State Statistics Committee, the report says 23.309 million tons of oil were carried through the BTC pipeline in January to November 2026, down 6.4% year on year (Report).",
+        "url": "https://report.az/en/energy/oil-transit-from-turkmenistan-kazakhstan-via-btc-pipeline-grows-14-5",
+        "observedAt": "2026-11-30",
+        "recordedAt": "2026-12-21",
+        "unreviewed": true
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
         "statement": "KazTransOil reported that 1.321 million tonnes of Kazakh oil were shipped toward the BTC pipeline in January to October 2026, which shows the pipeline carrying crude (Trend).",
         "url": "https://www.trend.az/casia/kazakhstan/4245476.html",
         "observedAt": "2026-10-31",
@@ -933,6 +960,15 @@
     "evidence": [
       {
         "status": "operating",
+        "sourceType": "press",
+        "statement": "Azerbaijan's State Statistical Committee data show 20,896.5 million cubic meters of gas moved through the South Caucasus Pipeline in January to November 2026, down 1.07% year on year (APA).",
+        "url": "https://en.apa.az/energy-and-industry/gas-transportation-via-main-pipelines-increases-in-azerbaijan-542677",
+        "observedAt": "2026-11-30",
+        "recordedAt": "2026-12-21",
+        "unreviewed": true
+      },
+      {
+        "status": "operating",
         "sourceType": "government",
         "statement": "Azerbaijan's State Statistics Committee: 16.86 bcm moved through the Baku–Tbilisi–Erzurum pipeline in January to September 2026, 1.6% less than a year earlier (Trend).",
         "url": "https://www.trend.az/business/energy/4235605.html",
@@ -957,6 +993,15 @@
     ],
     "autoMatch": false,
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Citing the Azerbaijani Ministry of Energy, the report says more than 106 bcm of natural gas has been transported through TANAP to date, with about 64 bcm delivered to European markets (Report).",
+        "url": "https://report.az/en/energy/natural-gas-transportation-via-tanap-surpasses-106-bcm",
+        "observedAt": "2026-11-30",
+        "recordedAt": "2026-12-21",
+        "unreviewed": true
+      },
       {
         "status": "operating",
         "sourceType": "press",
