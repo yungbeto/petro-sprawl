@@ -1,21 +1,21 @@
 {
-  "recordedAt": "2026-12-22T02:50:39.447Z",
+  "recordedAt": "2026-12-22T10:32:53.386Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 8,
-      "failed": 52,
-      "articles": 21,
+      "requests": 6,
+      "failed": 53,
+      "articles": 0,
       "errors": [
-        "fetch failed",
+        "answered 429",
         "answered 429",
         "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 54,
+      "requests": 60,
       "failed": 0,
-      "articles": 761,
+      "articles": 764,
       "errors": []
     }
   },
@@ -24,13 +24,13 @@
     "lastOk": "2026-12-22"
   },
   "stories": 20,
-  "candidates": 4,
+  "candidates": 3,
   "usage": {
-    "input": 20246,
-    "output": 2822,
-    "searches": 0
+    "input": 23555,
+    "output": 1771,
+    "searches": 1
   },
-  "estimatedCostUsd": 0.003,
+  "estimatedCostUsd": 0.013,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,42 +39,62 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
-        "publisher": "Military.com",
-        "quote": "Rubio's remarks came as Iran's Revolutionary Guard claimed two oil tankers struck naval mines and caught fire Sunday in the Strait of Hormuz",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+        "publisher": "OilPrice",
+        "quote": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-22",
+        "eventText": "Iran's IRGC Navy says two more oil tankers hit naval mines while transiting the Strait of Hormuz on routes not authorized by Iran."
       },
       "headlines": [
-        "- 2026-12-22 · military.com: Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue <https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue>",
-        "- 2026-12-22 · THIRTEEN - New York Public Media: A look at the Iranian island caught in the fight for Hormuz",
-        "- 2026-12-22 · CGTN: Iran vows to break US naval blockade in Strait of Hormuz",
-        "- 2026-12-22 · CEO Economy: Third tanker mine strike near Strait of Hormuz in a week keeps oil near $91, pushes 10-year yield above 5%",
-        "- 2026-12-22 · Gulf News: Iran claims shooting down another US MQM-170 drone near Hormuz",
-        "- 2026-12-22 · CNBC TV18: Brent crude remains above $90 a barrel amidst persistent Hormuz attacks, Eisenkot-Trump meet",
-        "- 2026-12-22 · Business Standard: Oil prices steady as Hormuz attacks offset by higher Saudi crude exports",
-        "- 2026-12-21 · hellenicshippingnews.com: Strait of Hormuz disruptions leave developing economies facing higher costs and slower growth in 2027 <https://www.hellenicshippingnews.com/strait-of-hormuz-disruptions-leave-developing-economies-facing-higher-costs-and-slower-growth-in-2027/>",
-        "- 2026-12-21 · surinametimes.com: Two vessels struck , set ablaze in Hormuz <https://www.surinametimes.com/artikel/two-vessels-struck-set-ablaze-in-hormuz>",
-        "- 2026-12-21 · Middle East Eye: Two tankers explode in Hormuz, Iran says",
-        "- 2026-12-21 · A News: Iran vows to break US blockade in Strait of Hormuz",
-        "- 2026-12-21 · Newsquawk: Iran reports another oil tanker fire in the Strait of Hormuz",
-        "- 2026-12-21 · Fox News: Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation",
-        "- 2026-12-21 · Anadolu Ajansı: Iran reports 2 oil tankers ablaze after striking naval mines near Strait of Hormuz",
-        "- 2026-12-21 · CEO Economy: Wall Street extends rally to a fourth session despite Hormuz oil spike and near-5% yields"
+        "- 2026-12-22 · Crude Oil Prices Today | OilPrice.com: Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+        "- 2026-12-22 · Global Trade Magazine: Strait of Hormuz Disruption: Economic Pressures and Risks for 2027",
+        "- 2026-12-22 · AzerNews: Oil tanker catches fire after hitting mine in Strait of Hormuz",
+        "- 2026-12-22 · UkrMedia News: Strait of Hormuz tensions threaten oil market as Brent holds above $90",
+        "- 2026-12-22 · Tasnim: US Drone Shot Down As Violating Tanker Catches Fire in Strait of Hormuz",
+        "- 2026-12-22 · WANA News Agency: Iranian Navy: Tanker Catches Fire in Eastern Strait of Hormuz",
+        "- 2026-12-22 · Seatrade Maritime News: Marine insurers face billions in total loss claims for ships trapped inside Hormuz",
+        "- 2026-12-22 · FXEmpire: Oil Price Forecast: Prices Steady as Hormuz Attacks Fuel Supply Fears",
+        "- 2026-12-22 · Anadolu Ajansı: Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz",
+        "- 2026-12-22 · https://www.engine.online/: Middle East war: Tanker attacks keep Strait of Hormuz on war footing",
+        "- 2026-12-22 · Houston Style Magazine: Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+        "- 2026-12-22 · اسلام تايمز: Deputy FM: Iran Ready to Facilitate Indian Ships’ Passage Through Hormuz Upon Request",
+        "- 2026-12-22 · Jordan News: Oil Prices Steady as Hormuz Attack Fears Offset Rising Saudi Exports",
+        "- 2026-12-22 · PBS: A look at the Iranian island caught in the fight for Hormuz",
+        "- 2026-12-22 · Oil & Gas Middle East: Hormuz claims may reach $15 billion"
       ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-22",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+        "publisher": "OilPrice",
+        "quote": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-22",
+        "eventText": "Iran's IRGC Navy says two more oil tankers hit naval mines while transiting the Strait of Hormuz on routes not authorized by Iran."
+      }
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-21 · maritime-executive.com: Houthi Strike Kills One Worker at Saudi Port of Jazan <https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan>",
-        "- 2026-12-21 · DD News: Houthis reportedly pushing towards the strategic Bab-el-Mandeb strait, raise concerns on Red Sea shipping route",
-        "- 2026-12-21 · JFeed: Houthis Offer China Bab el-Mandeb Foothold, Report Says"
+        "- 2026-12-22 · Geo News: Pakistan making all-out efforts for ceasefire in Hormuz, Bab el-Mandeb, says PM in Oman",
+        "- 2026-12-22 · The Diplomatic Insight: PM Shehbaz Says Pakistan Making All-Out Efforts to Secure Ceasefire in Hormuz, Bab el-Mandeb",
+        "- 2026-12-22 · Dunya News: Pakistan making diplomatic efforts for ceasefire in Hormuz, Bab el-Mandeb: PM Shehbaz"
       ]
     },
     {
@@ -83,16 +103,8 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-22 · THISDAYLIVE: Dangote Refinery Rewards Academic Excellence with Scholarships for Host Community Students"
-      ]
-    },
-    {
-      "ref": "chokepoint/malacca",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-21 · Volcano Discovery: Moderate mag. 4.1 earthquake - Strait of Malacca, 21 km southwest of Batu Pahat, Johor, Malaysia, on Monday, Dec 21, 2026, at 11:10 pm (GMT +0)"
+        "- 2026-12-22 · The Sun Nigeria: Oversubscription expectations triggered Dangote Refinery share sell-off –Ahimie, CIS President",
+        "- 2026-12-22 · Business News Nigeria: Dangote Refinery’s profit surge strengthens outlook for 2027 earnings"
       ]
     }
   ]
