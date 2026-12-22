@@ -431,6 +431,10 @@
     "file": "favicons/breakingthenews.net.ico",
     "checkedAt": "2026-11-06"
   },
+  "brecorder.com": {
+    "file": "favicons/brecorder.com.png",
+    "checkedAt": "2026-12-22"
+  },
   "breitbart.com": {
     "file": "favicons/breitbart.com.ico",
     "checkedAt": "2026-12-22"
@@ -1927,6 +1931,10 @@
     "file": "favicons/m.naharnet.com.ico",
     "checkedAt": "2026-12-20"
   },
+  "maaal.com": {
+    "file": "favicons/maaal.com.png",
+    "checkedAt": "2026-12-22"
+  },
   "macaubusiness.com": {
     "file": "favicons/macaubusiness.com.ico",
     "checkedAt": "2026-11-15"
@@ -2494,6 +2502,10 @@
   "okenergytoday.com": {
     "file": null,
     "checkedAt": "2026-11-24"
+  },
+  "omannews.gov.om": {
+    "file": null,
+    "checkedAt": "2026-12-22"
   },
   "omanobserver.om": {
     "file": "favicons/omanobserver.om.png",

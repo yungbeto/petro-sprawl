@@ -1,21 +1,23 @@
 {
-  "recordedAt": "2026-12-22T10:32:53.386Z",
+  "recordedAt": "2026-12-22T19:34:21.878Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 12,
+      "failed": 52,
+      "articles": 1,
       "errors": [
         "answered 429",
         "answered 429",
+        "fetch failed",
+        "fetch failed",
         "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 60,
+      "requests": 53,
       "failed": 0,
-      "articles": 764,
+      "articles": 780,
       "errors": []
     }
   },
@@ -23,14 +25,14 @@
     "consecutiveFailures": 0,
     "lastOk": "2026-12-22"
   },
-  "stories": 20,
-  "candidates": 3,
+  "stories": 22,
+  "candidates": 6,
   "usage": {
-    "input": 23555,
-    "output": 1771,
+    "input": 25655,
+    "output": 2584,
     "searches": 1
   },
-  "estimatedCostUsd": 0.013,
+  "estimatedCostUsd": 0.014,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,32 +41,32 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "publisher": "OilPrice",
-        "quote": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz",
+        "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-reports-explosions-on-4-oil-tankers-near-strait-of-hormuz/4167537",
+        "publisher": "Anadolu",
+        "quote": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said Tuesday that explosions had occurred on four oil tankers east and west of the Strait of Hormuz since midnight.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-22",
-        "eventText": "Iran's IRGC Navy says two more oil tankers hit naval mines while transiting the Strait of Hormuz on routes not authorized by Iran."
+        "eventText": "Iran's Revolutionary Guard says explosions hit four oil tankers east and west of the Strait of Hormuz."
       },
       "headlines": [
-        "- 2026-12-22 · Crude Oil Prices Today | OilPrice.com: Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-        "- 2026-12-22 · Global Trade Magazine: Strait of Hormuz Disruption: Economic Pressures and Risks for 2027",
-        "- 2026-12-22 · AzerNews: Oil tanker catches fire after hitting mine in Strait of Hormuz",
-        "- 2026-12-22 · UkrMedia News: Strait of Hormuz tensions threaten oil market as Brent holds above $90",
-        "- 2026-12-22 · Tasnim: US Drone Shot Down As Violating Tanker Catches Fire in Strait of Hormuz",
-        "- 2026-12-22 · WANA News Agency: Iranian Navy: Tanker Catches Fire in Eastern Strait of Hormuz",
-        "- 2026-12-22 · Seatrade Maritime News: Marine insurers face billions in total loss claims for ships trapped inside Hormuz",
-        "- 2026-12-22 · FXEmpire: Oil Price Forecast: Prices Steady as Hormuz Attacks Fuel Supply Fears",
-        "- 2026-12-22 · Anadolu Ajansı: Iran says oil tanker catches fire, immobilized after hitting mine in Strait of Hormuz",
-        "- 2026-12-22 · https://www.engine.online/: Middle East war: Tanker attacks keep Strait of Hormuz on war footing",
-        "- 2026-12-22 · Houston Style Magazine: Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-        "- 2026-12-22 · اسلام تايمز: Deputy FM: Iran Ready to Facilitate Indian Ships’ Passage Through Hormuz Upon Request",
-        "- 2026-12-22 · Jordan News: Oil Prices Steady as Hormuz Attack Fears Offset Rising Saudi Exports",
-        "- 2026-12-22 · PBS: A look at the Iranian island caught in the fight for Hormuz",
-        "- 2026-12-22 · Oil & Gas Middle East: Hormuz claims may reach $15 billion"
+        "- 2026-12-22 · Bloomberg.com: Adnoc Seeks to Purchase Two Older LNG Ships for Hormuz Runs",
+        "- 2026-12-22 · OMFIF: Outlook 2027: the Middle East’s recovery hinges on Hormuz",
+        "- 2026-12-22 · Anadolu Ajansı: UN reports ‘clear progress’ in talks with Iran on Strait of Hormuz mechanism",
+        "- 2026-12-22 · شفق نيوز: Shafaq News..IRGC Navy reports four tanker explosions in Hormuz",
+        "- 2026-12-22 · Tasnim: IRGC Reports Four Tanker Explosions in Areas to East, West of Hormuz Strait",
+        "- 2026-12-22 · Arab News: 2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy",
+        "- 2026-12-22 · TRT World: Oman, Pakistan push diplomacy to ease Iran tensions, restore Hormuz shipping",
+        "- 2026-12-22 · kaohoon international: Oil Rallies on Hormuz Shipping Threats as Chip Selloff Hits Wall Street",
+        "- 2026-12-22 · Mehr News Agency: Four oil violating tankers explode in Strait of Hormuz",
+        "- 2026-12-22 · Anadolu Ajansı: Iran’s Revolutionary Guard reports explosions on 4 oil tankers near Strait of Hormuz",
+        "- 2026-12-22 · WANA News Agency: Four Tankers Catch Fire in Strait of Hormuz",
+        "- 2026-12-22 · IranWire: Attacks on Ships Near the Strait of Hormuz Average About One a Day",
+        "- 2026-12-22 · Investing.com: Adnoc seeks to buy two older LNG tankers for Hormuz exports - Bloomberg",
+        "- 2026-12-22 · NewsCord: Iran’s IRGC Reports Fires And Explosions Aboard Four Tankers In Strait Of Hormuz: how 17 outlets framed it",
+        "- 2026-12-22 · montelnews: 4th LNG vessel this month hit close to Strait of Hormuz"
       ]
     },
     {
@@ -75,15 +77,15 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "publisher": "OilPrice",
-        "quote": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz",
+        "url": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-reports-explosions-on-4-oil-tankers-near-strait-of-hormuz/4167537",
+        "publisher": "Anadolu",
+        "quote": "Iran’s Islamic Revolutionary Guard Corps (IRGC) said Tuesday that explosions had occurred on four oil tankers east and west of the Strait of Hormuz since midnight.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-22",
-        "eventText": "Iran's IRGC Navy says two more oil tankers hit naval mines while transiting the Strait of Hormuz on routes not authorized by Iran."
+        "eventText": "Iran's Revolutionary Guard says explosions hit four oil tankers east and west of the Strait of Hormuz."
       }
     },
     {
@@ -92,9 +94,9 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-22 · Geo News: Pakistan making all-out efforts for ceasefire in Hormuz, Bab el-Mandeb, says PM in Oman",
-        "- 2026-12-22 · The Diplomatic Insight: PM Shehbaz Says Pakistan Making All-Out Efforts to Secure Ceasefire in Hormuz, Bab el-Mandeb",
-        "- 2026-12-22 · Dunya News: Pakistan making diplomatic efforts for ceasefire in Hormuz, Bab el-Mandeb: PM Shehbaz"
+        "- 2026-12-22 · Bloom Pakistan: Pakistan Making Efforts to Restore Hormuz, Bab el-Mandeb Shipping",
+        "- 2026-12-21 · Demokratis.co.id: Houthis Strike Gas Facility in Saudi Arabia's Jeddah",
+        "- 2026-12-20 · Latest news from Azerbaijan: Saudi Arabia reports Houthi drone attack on Jeddah gas company"
       ]
     },
     {
@@ -103,8 +105,36 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-22 · The Sun Nigeria: Oversubscription expectations triggered Dangote Refinery share sell-off –Ahimie, CIS President",
-        "- 2026-12-22 · Business News Nigeria: Dangote Refinery’s profit surge strengthens outlook for 2027 earnings"
+        "- 2026-12-21 · beninwebtv.com: Nigeria, the mega Dangote refinery opens up to new fuel distributors"
+      ]
+    },
+    {
+      "ref": "pipeline/east-west-crude",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-22 · صحيفة مال: Report: Saudi Arabia’s East-West Pipeline Plays a Pivotal Role in Mitigating the Impact of the War with Iran on Oil Markets"
+      ]
+    },
+    {
+      "ref": "lng/gem-t100000130594-export",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-22 · NewzTodays: qatarenergy lng supply deal with south korea’s kogas from",
+        "- 2026-12-22 · Inspenet: QatarEnergy LNG supply to KOGAS will reach up to 2 M"
+      ]
+    },
+    {
+      "ref": "lng/gem-t100000130598-export",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-22 · NewzTodays: qatarenergy lng supply deal with south korea’s kogas from",
+        "- 2026-12-22 · Inspenet: QatarEnergy LNG supply to KOGAS will reach up to 2 M"
       ]
     }
   ]
