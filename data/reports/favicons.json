@@ -431,6 +431,10 @@
     "file": "favicons/breakingthenews.net.ico",
     "checkedAt": "2026-11-06"
   },
+  "breitbart.com": {
+    "file": "favicons/breitbart.com.ico",
+    "checkedAt": "2026-12-22"
+  },
   "briefs.co": {
     "file": "favicons/briefs.co.png",
     "checkedAt": "2026-11-08"
@@ -530,6 +534,10 @@
   "ceo.com.pl": {
     "file": "favicons/ceo.com.pl.png",
     "checkedAt": "2026-11-14"
+  },
+  "ceoeconomy.com": {
+    "file": null,
+    "checkedAt": "2026-12-22"
   },
   "championnews.com.ng": {
     "file": "favicons/championnews.com.ng.png",
@@ -1759,6 +1767,10 @@
     "file": "favicons/kitco.com.png",
     "checkedAt": "2026-11-20"
   },
+  "koha.net": {
+    "file": null,
+    "checkedAt": "2026-12-22"
+  },
   "koreaherald.com": {
     "file": "favicons/koreaherald.com.ico",
     "checkedAt": "2026-11-08"
@@ -2022,6 +2034,10 @@
   "militarnyi.com": {
     "file": "favicons/militarnyi.com.png",
     "checkedAt": "2026-11-13"
+  },
+  "military.com": {
+    "file": "favicons/military.com.png",
+    "checkedAt": "2026-12-22"
   },
   "millenniumpost.in": {
     "file": "favicons/millenniumpost.in.png",
@@ -3190,6 +3206,10 @@
   "theweek.in": {
     "file": "favicons/theweek.in.png",
     "checkedAt": "2026-11-17"
+  },
+  "thirteen.org": {
+    "file": "favicons/thirteen.org.png",
+    "checkedAt": "2026-12-22"
   },
   "thisage.com.ng": {
     "file": "favicons/thisage.com.ng.ico",
