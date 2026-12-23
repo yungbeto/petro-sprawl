@@ -455,6 +455,10 @@
     "file": "favicons/bsinews.id.png",
     "checkedAt": "2026-11-26"
   },
+  "bushwickdaily.com": {
+    "file": "favicons/bushwickdaily.com.ico",
+    "checkedAt": "2026-12-23"
+  },
   "business-standard.com": {
     "file": "favicons/business-standard.com.png",
     "checkedAt": "2026-11-12"
@@ -1151,6 +1155,10 @@
     "file": "favicons/fakti.bg.ico",
     "checkedAt": "2026-11-22"
   },
+  "fananews.com": {
+    "file": "favicons/fananews.com.png",
+    "checkedAt": "2026-12-23"
+  },
   "fibre2fashion.com": {
     "file": "favicons/fibre2fashion.com.ico",
     "checkedAt": "2026-11-21"
@@ -1661,7 +1669,7 @@
   },
   "iranwire.com": {
     "file": null,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-23"
   },
   "iraqinews.com": {
     "file": null,
