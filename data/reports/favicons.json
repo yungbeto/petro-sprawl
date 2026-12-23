@@ -491,6 +491,10 @@
     "file": "favicons/businesstimes-bd.com.jpg",
     "checkedAt": "2026-11-25"
   },
+  "businesstimes.com.sg": {
+    "file": "favicons/businesstimes.com.sg.webp",
+    "checkedAt": "2026-12-23"
+  },
   "businesstoday.com.my": {
     "file": "favicons/businesstoday.com.my.ico",
     "checkedAt": "2026-11-17"
@@ -1384,8 +1388,8 @@
     "checkedAt": "2026-11-07"
   },
   "hallmarknews.com": {
-    "file": null,
-    "checkedAt": "2026-11-30"
+    "file": "favicons/hallmarknews.com.png",
+    "checkedAt": "2026-12-23"
   },
   "hani.co.kr": {
     "file": "favicons/hani.co.kr.ico",
@@ -1481,7 +1485,7 @@
   },
   "ilkha.com": {
     "file": null,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-23"
   },
   "ilpoliticoweb.it": {
     "file": "favicons/ilpoliticoweb.it.ico",
@@ -2034,6 +2038,10 @@
   "mexico-now.com": {
     "file": "favicons/mexico-now.com.png",
     "checkedAt": "2026-12-10"
+  },
+  "mexicobusiness.news": {
+    "file": "favicons/mexicobusiness.news.png",
+    "checkedAt": "2026-12-23"
   },
   "mezha.net": {
     "file": "favicons/mezha.net.ico",
