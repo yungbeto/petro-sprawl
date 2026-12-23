@@ -591,6 +591,10 @@
     "file": "favicons/chronicle.ng.jpg",
     "checkedAt": "2026-11-09"
   },
+  "chronicleonline.com": {
+    "file": "favicons/chronicleonline.com.ico",
+    "checkedAt": "2026-12-23"
+  },
   "citizen.digital": {
     "file": "favicons/citizen.digital.png",
     "checkedAt": "2026-12-10"
@@ -1935,6 +1939,10 @@
     "file": "favicons/lufkindailynews.com.ico",
     "checkedAt": "2026-11-15"
   },
+  "lvivherald.com": {
+    "file": "favicons/lvivherald.com.jpg",
+    "checkedAt": "2026-12-23"
+  },
   "m.economictimes.com": {
     "file": "favicons/m.economictimes.com.ico",
     "checkedAt": "2026-12-17"
@@ -2759,6 +2767,10 @@
     "file": "favicons/railway.supply.png",
     "checkedAt": "2026-11-20"
   },
+  "raksha-anirveda.com": {
+    "file": "favicons/raksha-anirveda.com.jpg",
+    "checkedAt": "2026-12-23"
+  },
   "rammadhav.in": {
     "file": "favicons/rammadhav.in.png",
     "checkedAt": "2026-11-14"
@@ -2857,7 +2869,7 @@
   },
   "saudigulfprojects.com": {
     "file": null,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-23"
   },
   "savageminds.co": {
     "file": "favicons/savageminds.co.jpg",
@@ -3082,6 +3094,10 @@
   "theconversation.com": {
     "file": "favicons/theconversation.com.ico",
     "checkedAt": "2026-11-16"
+  },
+  "thecradle.co": {
+    "file": "favicons/thecradle.co.png",
+    "checkedAt": "2026-12-23"
   },
   "thedailyscrumnews.com": {
     "file": "favicons/thedailyscrumnews.com.jpg",
