@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-24T10:42:59.003Z",
+  "recordedAt": "2026-12-24T19:00:26.118Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -7,13 +7,13 @@
       "failed": 53,
       "articles": 0,
       "errors": [
+        "fetch failed",
         "answered 429",
-        "answered 429",
-        "fetch failed"
+        "answered 429"
       ]
     },
     "google-news": {
-      "requests": 57,
+      "requests": 53,
       "failed": 0,
       "articles": 768,
       "errors": []
@@ -24,13 +24,13 @@
     "lastOk": "2026-12-24"
   },
   "stories": 18,
-  "candidates": 6,
+  "candidates": 4,
   "usage": {
-    "input": 44442,
-    "output": 3949,
-    "searches": 2
+    "input": 22071,
+    "output": 2170,
+    "searches": 1
   },
-  "estimatedCostUsd": 0.026,
+  "estimatedCostUsd": 0.013,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,32 +39,32 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779844/four-more-tankers-strike-sea-mines-in-strait-of-hormuz",
-        "publisher": "Tasnim",
-        "quote": "the four oil tankers struck sea mines in the eastern Strait of Hormuz and caught fire.",
+        "url": "https://www.aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350",
+        "publisher": "Anadolu",
+        "quote": "while completing an outbound transit of the Strait of Hormuz, the UK Maritime Trade Operations (UKMTO) said.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-24",
-        "eventText": "Four more tankers strike sea mines and catch fire in the eastern Strait of Hormuz, Iran's army says."
+        "eventText": "A tanker reports an attack off Oman while completing an outbound Strait of Hormuz transit, according to UKMTO."
       },
       "headlines": [
-        "- 2026-12-24 · Energy Connects: Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus",
-        "- 2026-12-24 · TRT World: Iran reports four new tanker fires after sea mine strikes in Hormuz",
-        "- 2026-12-24 · Türkiye Today: Iran claims 4 more tankers hit mines near Strait of Hormuz",
-        "- 2026-12-24 · Tasnim: Four More Tankers Strike Sea Mines in Strait of Hormuz",
-        "- 2026-12-24 · Euronews.com: Four oil tankers hit mines and catch fire in Strait of Hormuz: Iran",
-        "- 2026-12-24 · AzerNews: Iran claims four oil tankers struck mines while crossing Hormuz",
-        "- 2026-12-24 · Shipping Telegraph: Strait of Hormuz disruptions: what to watch in 2027",
-        "- 2026-12-24 · WANA News Agency: Iranian Army: Four More Tankers Catch Fire in Hormuz",
-        "- 2026-12-24 · A News: Iran's Revolutionary Guards say they destroyed US unmanned vessel in Strait of Hormuz",
-        "- 2026-12-24 · NewsCord: IRGC Navy Says It Destroyed US Unmanned Vessel in Strait of Hormuz: how 5 outlets framed it",
-        "- 2026-12-24 · https://www.engine.online/: Middle East war: Strait of Hormuz remains volatile chokepoint as 2026 ends",
-        "- 2026-12-24 · Anadolu Ajansı: Iran says 3 oil tankers explode after hitting naval mines in Strait of Hormuz",
-        "- 2026-12-24 · Tasnim: IRGC Announces Destruction of Fourth US Unmanned Vessel in Strait of Hormuz",
-        "- 2026-12-24 · Arab News: Iran says it destroyed US unmanned vessel in Strait of Hormuz",
-        "- 2026-12-24 · اسلام تايمز: Iran Destroys US GARC USV in Strait of Hormuz"
+        "- 2026-12-24 · Anadolu Ajansı: Iran says tanker catches fire after striking mine in Strait of Hormuz",
+        "- 2026-12-24 · The New Arab: Mixed Christmas with Hormuz tensions, strikes in Yemen and Gaza",
+        "- 2026-12-24 · WANA News Agency: UKMTO Reports Tanker Incident in Strait of Hormuz",
+        "- 2026-12-24 · CGTN: IRGC says it destroyed US unmanned ship in Strait of Hormuz",
+        "- 2026-12-24 · Middle East Monitor: Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
+        "- 2026-12-24 · Prensa Latina - Latin American News Agency: Iran: IRGC says sea mines cause fires on tankers in Hormuz Strait",
+        "- 2026-12-24 · Anadolu Ajansı: Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
+        "- 2026-12-24 · ASHARQ AL-AWSAT English: Iran’s Revolutionary Guards Say They Destroyed US Unmanned Vessel in Strait of Hormuz",
+        "- 2026-12-24 · Forbes Middle East: Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies",
+        "- 2026-12-24 · DNE Africa: Tanker hit off Oman as Iran claims Strait of Hormuz mine strikes",
+        "- 2026-12-24 · Yahoo Finance Singapore: Hormuz blockade and global energy markets: what next?",
+        "- 2026-12-24 · Mehr News Agency: IRGC reports violating tankers blast in Strait of Hormuz",
+        "- 2026-12-24 · Mehr News Agency: Iran destroys US GARC USV in Strait of Hormuz",
+        "- 2026-12-24 · Latest news from Azerbaijan: Iran's IRGC claims it destroyed fourth US unmanned vessel in Hormuz",
+        "- 2026-12-24 · NewsCord: Iran says it destroyed US unmanned vessel in Strait of Hormuz"
       ]
     },
     {
@@ -75,15 +75,15 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779844/four-more-tankers-strike-sea-mines-in-strait-of-hormuz",
-        "publisher": "Tasnim",
-        "quote": "the four oil tankers struck sea mines in the eastern Strait of Hormuz and caught fire.",
+        "url": "https://www.aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350",
+        "publisher": "Anadolu",
+        "quote": "while completing an outbound transit of the Strait of Hormuz, the UK Maritime Trade Operations (UKMTO) said.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-24",
-        "eventText": "Four more tankers strike sea mines and catch fire in the eastern Strait of Hormuz, Iran's army says."
+        "eventText": "A tanker reports an attack off Oman while completing an outbound Strait of Hormuz transit, according to UKMTO."
       }
     },
     {
@@ -92,24 +92,10 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-24 · energynews.pro: With a 9.89% free float, Dangote refinery sits below threshold",
-        "- 2026-12-24 · Legit.ng: Fuel Prices Stay High as Marketers Rush Dangote Refinery Ahead of Christmas, New Year",
-        "- 2026-12-24 · Howl.link: One-Year T-Bills Blink at 17.72%. Dangote Refinery Eyes More Public Shares.",
-        "- 2026-12-24 · THISDAYLIVE: Dangote Refinery Reviews Options to Meet NGX 10% Free Float Rule",
-        "- 2026-12-24 · The Guardian Nigeria News: Dangote Refinery reviews shareholding as NGX tightens free-float rule",
-        "- 2026-12-24 · Legit.ng: Dangote Refinery: How Africa's biggest IPO attracted millions of Nigerians",
-        "- 2026-12-24 · Financial Watch: Dangote Refinery reviews plan to meet 10% free float",
-        "- 2026-12-23 · MarketForces Africa: 10% Free Float Rule: Dangote Refinery Reviews Compliance"
-      ]
-    },
-    {
-      "ref": "chokepoint/babelm",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-23 · Startup Fortune: Bab el-Mandeb shipping chokepoint",
-        "- 2026-12-23 · DD News: USA reportedly deploys a 3rd aircraft carrier to West Asia; Houthis claim control of Bab-al-Mandab"
+        "- 2026-12-24 · People Daily: Govt projects foreign investment to nearly double on Dangote refinery",
+        "- 2026-12-24 · Legit.ng: Former Banker Lands Dangote Refinery Job after Working at UBA and Access, Reflects on His Journey",
+        "- 2026-12-24 · Proshare: Dangote Refinery, the NGX 10% Free-Float Rule and the Future of African Capital Markets",
+        "- 2026-12-23 · NewVision.co.ug: World: Nigeria's Dangote refinery begins petrol deliveries"
       ]
     },
     {
@@ -118,39 +104,17 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-24 · Fana News -: Arab League Condemns Targeting of Qatar LNG Carrier Al Shamal",
-        "- 2026-12-24 · Fana News -: Kuwait Condemns Targeting of Qatar LNG Carrier Al Shamal"
+        "- 2026-12-24 · Khaleej Times: UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
+        "- 2026-12-24 · The Peninsula Qatar: UAE condemns targeting of Qatar LNG Carrier Al Shamal"
       ]
     },
     {
-      "ref": "terminal/basrah",
-      "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 405",
-      "draft": {
-        "action": "new_disruption",
-        "disruptionId": "",
-        "url": "https://www.oilandgasmiddleeast.com/news/basra-tanker-attacks-iraq-oil",
-        "publisher": "Oil & Gas Middle East",
-        "quote": "Two drones struck the Stella southwest of the Basra oil port at about 4.50pm, Al Jazeera reported, although a maritime source told Shafaq News the attack came at 6.36pm.",
-        "cause": "conflict",
-        "startedAt": "2026-12-23",
-        "summary": "Drones hit three oil tankers in Iraqi waters off Basra on 23 December, with no casualties reported. A security official told Al Jazeera that Iraq was unable to export oil that day, while Oil Ministry spokesman Salim Al-Rikabi said exports had continued and that further strikes would hurt future shipments.",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-24 · Oil & Gas Middle East: Basra tanker attacks: 3 ships hit"
-      ]
-    },
-    {
-      "ref": "pipeline/nord-stream-1",
+      "ref": "pipeline/btc",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-24 · Laodong.vn: Many German businesses want to self-repair Nord Stream to restore Russian gas"
+        "- 2026-12-24 · Apa.az: Türkiye’s energy minister calls for increasing oil transportation via Baku–Tbilisi–Ceyhan pipeline"
       ]
     }
   ]
