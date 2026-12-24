@@ -1407,6 +1407,10 @@
     "file": "favicons/hdfcsky.com.ico",
     "checkedAt": "2026-11-20"
   },
+  "hellenicshippingnews.com": {
+    "file": "favicons/hellenicshippingnews.com.ico",
+    "checkedAt": "2026-12-24"
+  },
   "hiiraan.com": {
     "file": "favicons/hiiraan.com.jpg",
     "checkedAt": "2026-11-07"
@@ -1620,8 +1624,8 @@
     "checkedAt": "2026-12-17"
   },
   "intellinews.com": {
-    "file": null,
-    "checkedAt": "2026-12-09"
+    "file": "favicons/intellinews.com.ico",
+    "checkedAt": "2026-12-24"
   },
   "intelregion.com": {
     "file": "favicons/intelregion.com.png",
@@ -1769,7 +1773,7 @@
   },
   "kanyidaily.com": {
     "file": null,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-24"
   },
   "kenya-today.com": {
     "file": "favicons/kenya-today.com.ico",

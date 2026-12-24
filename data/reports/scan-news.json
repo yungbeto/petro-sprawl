@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-23T19:11:29.360Z",
+  "recordedAt": "2026-12-24T01:38:32.117Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -7,66 +7,84 @@
       "failed": 53,
       "articles": 0,
       "errors": [
-        "fetch failed",
         "answered 429",
+        "fetch failed",
         "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 53,
+      "requests": 54,
       "failed": 0,
-      "articles": 787,
+      "articles": 782,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-23"
+    "lastOk": "2026-12-24"
   },
-  "stories": 19,
+  "stories": 18,
   "candidates": 6,
   "usage": {
-    "input": 44369,
-    "output": 2892,
-    "searches": 2
+    "input": 88072,
+    "output": 3046,
+    "searches": 4
   },
-  "estimatedCostUsd": 0.026,
+  "estimatedCostUsd": 0.05,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "quote not found on the page",
+      "outcome": "committed",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aa.com.tr/en/middle-east/iran-says-natural-gas-carrier-catches-fire-after-hitting-sea-mine-in-hormuz/4168863",
-        "publisher": "Anadolu",
-        "quote": "A natural gas carrier caught fire Wednesday after striking a naval mine in the eastern Strait of Hormuz, the Iranian navy said. The incident occurred at 2.27 pm local time (1057GMT), according to the statement.",
+        "url": "https://shafaq.com/en/Middle-East/IRGC-Four-tankers-hit-mines-in-Hormuz",
+        "publisher": "Shafaq News",
+        "quote": "Two oil tankers caught fire after striking naval mines in the Strait of Hormuz on Wednesday, bringing the day's total to four vessels, Iran's Islamic Revolutionary Guard Corps (IRGC) Navy said.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-23",
-        "eventText": "A natural gas carrier catches fire after striking a naval mine in the eastern Strait of Hormuz, according to Iran's navy."
+        "eventText": "Iran's IRGC Navy says two more tankers struck naval mines and caught fire in the Strait of Hormuz, bringing its daily total to four."
       },
       "headlines": [
-        "- 2026-12-23 · Middle East Eye: Iran’s navy says another vessel hits mine, catches fire near Hormuz",
-        "- 2026-12-23 · Anadolu Ajansı: Iran says 2 more oil tankers hit mines in Strait of Hormuz",
-        "- 2026-12-23 · The Defense Post: Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk",
-        "- 2026-12-23 · Euronews.com: Iran will try to hold Hormuz 'for a very long time,' ex-US envoy says",
-        "- 2026-12-23 · The Times of Israel: IRGC says 4 oil tankers on fire near Strait of Hormuz, state media reports",
-        "- 2026-12-23 · Türkiye Today: 2 oil tankers explode after hitting mines in Strait of Hormuz, Iran says",
-        "- 2026-12-23 · gCaptain: Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
-        "- 2026-12-23 · Crude Oil Prices Today | OilPrice.com: Goldman Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
-        "- 2026-12-23 · Euronews.com: IRGC says three tankers exploded after hitting mines in Hormuz",
-        "- 2026-12-23 · Crude Oil Prices Today | OilPrice.com: European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
-        "- 2026-12-23 · www.lvivherald.com: From the Trading Floor to the Strait of Hormuz: Chris Cook and the Hidden Architecture of Energy Markets",
-        "- 2026-12-23 · WANA News Agency: Four Tankers Hit by Explosions in Strait of Hormuz",
-        "- 2026-12-23 · Anadolu Ajansı: Iran says natural gas carrier catches fire after hitting sea mine in Hormuz",
-        "- 2026-12-23 · WANA News Agency: Gas Carrier Catches Fire in Strait of Hormuz",
-        "- 2026-12-23 · Caspian Post: Iran Says Three More Oil Tankers Hit Naval Mines in Hormuz"
+        "- 2026-12-24 · Briefs Finance: Oil Steadies After Near 4% Drop Amid Hormuz Attacks",
+        "- 2026-12-23 · Oil & Gas 360: Goldman Sachs says Middle East oil exports withstand Hormuz disruptions",
+        "- 2026-12-23 · شفق نيوز: Shafaq News..IRGC: Four tankers hit mines in Hormuz",
+        "- 2026-12-23 · 巴士的報: Iran's Army says 3 more \"violating\" oil tankers ablaze in Hormuz Strait",
+        "- 2026-12-23 · Nessma TV: Iran: Four oil tankers catch fire near Strait of Hormuz",
+        "- 2026-12-23 · Newsquawk: US President Trump says more oil is being exported through the Strait of Hormuz than before the war",
+        "- 2026-12-23 · Forex Factory: Trump: More oil is being shipped through the Hormuz Strait than before the war",
+        "- 2026-12-23 · Iran International: IRGC says four tankers have struck mines in Hormuz in one day",
+        "- 2026-12-23 · FinanceFeeds: Global FX Market Summary - Sticky Inflation, Rare-Earth Payback, and Hormuz Oil: Markets on a Knife-Edge- 23 December 2026",
+        "- 2026-12-23 · montelnews: LNG vessel attacks around Strait of Hormuz double in December",
+        "- 2026-12-23 · PrimeXBT: Hormuz Disruption Likely Delays the Global LNG Glut to 2028",
+        "- 2026-12-23 · The Times of India: Russia Challenges Trump On Iran War, Says Hormuz Won’t Reopen Without ‘Root Cause’ Fix",
+        "- 2026-12-23 · Yakın Doğu Haber: Tanker fires in the Strait of Hormuz reach four · Near East News",
+        "- 2026-12-23 · Gulf News: Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price",
+        "- 2026-12-23 · StreetInsider: Global Demand for Coal Rises Amid Hormuz Crisis, IEA Says"
       ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-23",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://shafaq.com/en/Middle-East/IRGC-Four-tankers-hit-mines-in-Hormuz",
+        "publisher": "Shafaq News",
+        "quote": "Two oil tankers caught fire after striking naval mines in the Strait of Hormuz on Wednesday, bringing the day's total to four vessels, Iran's Islamic Revolutionary Guard Corps (IRGC) Navy said.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-23",
+        "eventText": "Iran's IRGC Navy says two more tankers struck naval mines and caught fire in the Strait of Hormuz, bringing its daily total to four."
+      }
     },
     {
       "ref": "refinery/ng-dangote",
@@ -74,32 +92,22 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-23 · Reuters: Nigeria's Dangote refinery reviews steps to meet new 10% free float rule",
-        "- 2026-12-23 · Bloomberg.com: Dangote Refinery Weighs Free-Float Boost to Meet New Bourse Rule",
-        "- 2026-12-23 · Finimize: Dangote Refinery Reviews New Nigerian Listing Rules",
-        "- 2026-12-23 · Vanguard News: Dangote Refinery to review shareholding structure",
-        "- 2026-12-23 · Business Post Nigeria: Dangote Refinery Faces New NGX Free Float Hurdle, Reviews Compliance Plan",
-        "- 2026-12-23 · Legit.ng: Dangote Refinery Announces Share Trading Restrictions Ahead of 2026 Financial Results",
-        "- 2026-12-23 · Punch Newspapers: Dangote Refinery reviews measures to meet NGX’s new rule",
-        "- 2026-12-23 · Business News Nigeria: Dangote Refinery eyes 10% free float as NGX rule change looms",
-        "- 2026-12-23 · Nairametrics: Dangote Refinery to raise free float to meet new NGX rules",
-        "- 2026-12-23 · Business News Nigeria: Dangote Refinery reviews shareholding structure as new NGX rules raise free float threshold to 10%",
-        "- 2026-12-23 · LEADERSHIP Newspapers: Dangote Refinery: 3.6m Investors Get Shares Ahead Of NGX Listing",
-        "- 2026-12-23 · maliweb: Nigeria's Dangote refinery reviews steps to meet new 10% free float rule",
-        "- 2026-12-23 · Chronicle NG: Dangote refinery reviews shares to meet new NGX free float rule",
-        "- 2026-12-23 · New Telegraph: Dangote Refinery Faces New 10% Free Float Threshold",
-        "- 2026-12-23 · Head Topics: Dangote Refinery Reviews Shareholding to Meet NGX 10% Free Float Rule"
+        "- 2026-12-23 · Proshare: Dangote Refinery Reviews Free Float Compliance as New NGX Rules Raise Minimum Threshold to 10%",
+        "- 2026-12-23 · MarketForces Africa: 10% Free Float Rule: Dangote Refinery Review Compliance",
+        "- 2026-12-23 · The Sun Nigeria: Dangote Refinery battles to meet NGX 10% public share rule",
+        "- 2026-12-23 · Punch Newspapers: Dangote refinery notifies NGX of free float status",
+        "- 2026-12-23 · Daily Post Nigeria: Dangote Refinery faces new NGX 10% free float requirement",
+        "- 2026-12-23 · LEADERSHIP Newspapers: Nigerian Exchange Releases New Trading Rule For IPO As Dangote Refinery Lists",
+        "- 2026-12-23 · Kanyi Daily News: Dangote Refinery to raise free float to meet new NGX rules | Kanyi Daily News"
       ]
     },
     {
-      "ref": "chokepoint/babelm",
+      "ref": "lng/gem-t100000130594-export",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-23 · Raksha Anirveda: Houthi Delegation Met Chinese Intelligence Officials, Offered Base on Yemeni Side of Bab al-Mandab in Return for Funding and Weapons: Reports",
-        "- 2026-12-23 · شبكة يافا الإخبارية: Nabil Fahmy: We stress the need to ensure freedom of navigation in the Strait of Hormuz, Bab al-Mandab and the Red Sea",
-        "- 2026-12-22 · NewsBreak: Local News & Alerts: Hormuz vs. Bab el-Mandeb: why they aren't the same supply-chain risk",
-        "- 2026-12-21 · EA WorldView: UPDATES: US War on Iran, Day 297 — Houthis Kill 1, Injure 2 in Attack on Saudi Port"
+        "- 2026-12-23 · Fana News -: Egypt Condemns Targeting of Qatar LNG Carrier Al Shamal"
       ]
     },
     {
@@ -108,26 +116,25 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-23 · TradeArabia: Duqm Refinery partners with Honeywell to advance naphtha processing project",
-        "- 2026-12-23 · Saudi Gulf Projects: Duqm Refinery Signs Honeywell UOP Deal for Naphtha Project in Oman"
+        "- 2026-12-23 · IntelliNews: Oman’s Duqm Refinery signs Honeywell deal for naphtha upgrade"
       ]
     },
     {
-      "ref": "pipeline/nord-stream-2",
+      "ref": "pipeline/east-west-crude",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-22 · energynews.pro: Nord Stream 2 contre Donbass: Revirement Stratégique"
+        "- 2026-12-23 · Hellenic Shipping News: MEG VLCCs slide to pre-Petroline attack levels as USG MRs hit fresh peaks"
       ]
     },
     {
-      "ref": "terminal/fujairah",
+      "ref": "pipeline/nord-stream-1",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-23 · Quantum Commodity Intelligence: Fujairah oil product stocks fall to three-week low"
+        "- 2026-12-23 · Yeni Safak English: Sweden, Denmark say Nord Stream leaks caused by ‘several hundred kilos of explosives’",
+        "- 2026-12-22 · EnergyNow.com: Russia’s Lavrov Says US Wants to Take Over Nord Stream Gas Pipelines"
       ]
     }
   ]
