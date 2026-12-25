@@ -1,36 +1,38 @@
 {
-  "recordedAt": "2026-12-24T19:00:26.118Z",
+  "recordedAt": "2026-12-25T01:34:18.503Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
+      "requests": 11,
+      "failed": 52,
       "articles": 0,
       "errors": [
-        "fetch failed",
         "answered 429",
-        "answered 429"
+        "answered 429",
+        "fetch failed",
+        "fetch failed",
+        "fetch failed"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 768,
+      "articles": 764,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-24"
+    "lastOk": "2026-12-25"
   },
-  "stories": 18,
+  "stories": 16,
   "candidates": 4,
   "usage": {
-    "input": 22071,
-    "output": 2170,
-    "searches": 1
+    "input": 105246,
+    "output": 5302,
+    "searches": 6
   },
-  "estimatedCostUsd": 0.013,
+  "estimatedCostUsd": 0.073,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,32 +41,32 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350",
-        "publisher": "Anadolu",
-        "quote": "while completing an outbound transit of the Strait of Hormuz, the UK Maritime Trade Operations (UKMTO) said.",
+        "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626",
+        "publisher": "Gulf News",
+        "quote": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy claimed on Thursday (Dec. 24) that three oil tankers suffered explosions and major fires after striking naval mines in the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-24",
-        "eventText": "A tanker reports an attack off Oman while completing an outbound Strait of Hormuz transit, according to UKMTO."
+        "eventText": "Iran's IRGC Navy says three oil tankers struck naval mines and caught fire in the Strait of Hormuz."
       },
       "headlines": [
-        "- 2026-12-24 · Anadolu Ajansı: Iran says tanker catches fire after striking mine in Strait of Hormuz",
-        "- 2026-12-24 · The New Arab: Mixed Christmas with Hormuz tensions, strikes in Yemen and Gaza",
-        "- 2026-12-24 · WANA News Agency: UKMTO Reports Tanker Incident in Strait of Hormuz",
-        "- 2026-12-24 · CGTN: IRGC says it destroyed US unmanned ship in Strait of Hormuz",
-        "- 2026-12-24 · Middle East Monitor: Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
-        "- 2026-12-24 · Prensa Latina - Latin American News Agency: Iran: IRGC says sea mines cause fires on tankers in Hormuz Strait",
-        "- 2026-12-24 · Anadolu Ajansı: Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
-        "- 2026-12-24 · ASHARQ AL-AWSAT English: Iran’s Revolutionary Guards Say They Destroyed US Unmanned Vessel in Strait of Hormuz",
-        "- 2026-12-24 · Forbes Middle East: Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies",
-        "- 2026-12-24 · DNE Africa: Tanker hit off Oman as Iran claims Strait of Hormuz mine strikes",
-        "- 2026-12-24 · Yahoo Finance Singapore: Hormuz blockade and global energy markets: what next?",
-        "- 2026-12-24 · Mehr News Agency: IRGC reports violating tankers blast in Strait of Hormuz",
-        "- 2026-12-24 · Mehr News Agency: Iran destroys US GARC USV in Strait of Hormuz",
-        "- 2026-12-24 · Latest news from Azerbaijan: Iran's IRGC claims it destroyed fourth US unmanned vessel in Hormuz",
-        "- 2026-12-24 · NewsCord: Iran says it destroyed US unmanned vessel in Strait of Hormuz"
+        "- 2026-12-25 · The Times of India: Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
+        "- 2026-12-25 · Gulf News: Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil",
+        "- 2026-12-24 · Anadolu Ajansı: Iranian army says it shot down US drone near Strait of Hormuz",
+        "- 2026-12-24 · ABC News - Breaking News, Latest News and Videos: How the US Navy could enforce a blockade of Iran's ports in the Strait of Hormuz",
+        "- 2026-12-24 · CNBC: 'Not a stable status quo' in Strait of Hormuz despite Trump comments, says RBC's Helima Croft",
+        "- 2026-12-24 · شفق نيوز: Shafaq News..Iran: 12 vessels hit mines near Hormuz in 2 days",
+        "- 2026-12-24 · Crude Oil Prices Today | OilPrice.com: Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage",
+        "- 2026-12-24 · Anadolu Ajansı: Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
+        "- 2026-12-24 · Around Prague: Iran Says Four More Tankers Hit Sea Mines in Hormuz: What We Know",
+        "- 2026-12-24 · Energy Intelligence: Trading Heavyweights Help Keep Oil Flowing Through Hormuz",
+        "- 2026-12-24 · WANA News Agency: Another Tanker Catches Fire East of Strait of Hormuz",
+        "- 2026-12-24 · Gulf News: IRGC Navy claims 3 oil tankers suffered after 'striking naval mines' in Hormuz",
+        "- 2026-12-24 · WANA News Agency: Army Announces Destruction of MQM-170 Drone South of Qeshm Island",
+        "- 2026-12-24 · transfermarkt.us: Qeshm Island CSC - Ario Eslamshahr, Dec 24, 2026 - Azadegan League - Match sheet",
+        "- 2026-12-24 · Daily Sun: Iran claims 3 vessels damaged by mines in Hormuz, 2 US drones downed"
       ]
     },
     {
@@ -75,15 +77,15 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aa.com.tr/en/world/tanker-reports-attack-off-oman-during-strait-of-hormuz-transit-uk-maritime-agency/4170350",
-        "publisher": "Anadolu",
-        "quote": "while completing an outbound transit of the Strait of Hormuz, the UK Maritime Trade Operations (UKMTO) said.",
+        "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626",
+        "publisher": "Gulf News",
+        "quote": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy claimed on Thursday (Dec. 24) that three oil tankers suffered explosions and major fires after striking naval mines in the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-24",
-        "eventText": "A tanker reports an attack off Oman while completing an outbound Strait of Hormuz transit, according to UKMTO."
+        "eventText": "Iran's IRGC Navy says three oil tankers struck naval mines and caught fire in the Strait of Hormuz."
       }
     },
     {
@@ -92,30 +94,65 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-24 · People Daily: Govt projects foreign investment to nearly double on Dangote refinery",
-        "- 2026-12-24 · Legit.ng: Former Banker Lands Dangote Refinery Job after Working at UBA and Access, Reflects on His Journey",
-        "- 2026-12-24 · Proshare: Dangote Refinery, the NGX 10% Free-Float Rule and the Future of African Capital Markets",
-        "- 2026-12-23 · NewVision.co.ug: World: Nigeria's Dangote refinery begins petrol deliveries"
+        "- 2026-12-24 · 5050 Markets Kenya: Owino links Dangote refinery to US$7.2bn FDI forecast"
+      ]
+    },
+    {
+      "ref": "chokepoint/babelm",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-24 · Times of Islamabad: Saudi Arabia Utilizes Strategic Petroline to Shift Crude Oil Exports Toward Red Sea",
+        "- 2026-12-24 · EnergyNow.com: Houthi Advance in Yemen Puts U.S. in a New Bind - Energy News, Top Headlines, Commentaries, Features & Events"
+      ]
+    },
+    {
+      "ref": "pipeline/east-west-crude",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-24 · Times of Islamabad: Saudi Arabia Utilizes Strategic Petroline to Shift Crude Oil Exports Toward Red Sea"
       ]
     },
     {
       "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-24 · Khaleej Times: UAE condemns hostile Iranian attack targeting Qatar LNG tanker",
-        "- 2026-12-24 · The Peninsula Qatar: UAE condemns targeting of Qatar LNG Carrier Al Shamal"
-      ]
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset; page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-north-2026-war",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/05/qatarenergys-damaged-facilities-to-be-back-online-ahead-of-schedule-energy-minister-says/",
+        "publisher": "The National",
+        "quote": "After the attack, QatarEnergy said the Pearl GTL disruption would last at least a year and the affected LNG trains at Ras Laffan would take three to five years to repair fully.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     },
     {
-      "ref": "pipeline/btc",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-24 · Apa.az: Türkiye’s energy minister calls for increasing oil transportation via Baku–Tbilisi–Ceyhan pipeline"
-      ]
+      "ref": "lng/gem-t100000130598-export",
+      "kind": "end check",
+      "outcome": "unreadable",
+      "detail": "page answered 410",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-south-2026-war",
+        "url": "https://wisevoter.com/world/2026/12/15/qatar-ras-laffan-lng-trains-resume",
+        "publisher": "Wisevoter",
+        "quote": "Qatar has resumed operations across 11 of its 12 operable liquefied natural gas (LNG) production trains at Ras Laffan",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-14",
+        "eventText": "Bloomberg satellite analysis shows Qatar has resumed operations on 11 of 12 operable LNG trains at Ras Laffan."
+      }
     }
   ]
 }
