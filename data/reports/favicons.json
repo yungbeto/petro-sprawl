@@ -923,6 +923,10 @@
     "file": "favicons/eia.media.ico",
     "checkedAt": "2026-11-29"
   },
+  "elestrechodigital.com": {
+    "file": null,
+    "checkedAt": "2026-12-25"
+  },
   "en.abna24.com": {
     "file": "favicons/en.abna24.com.ico",
     "checkedAt": "2026-11-07"
@@ -1676,8 +1680,8 @@
     "checkedAt": "2026-11-16"
   },
   "iranherald.com": {
-    "file": null,
-    "checkedAt": "2026-11-29"
+    "file": "favicons/iranherald.com.ico",
+    "checkedAt": "2026-12-25"
   },
   "iranintl.com": {
     "file": "favicons/iranintl.com.ico",
@@ -1918,6 +1922,10 @@
   "legit.ng": {
     "file": "favicons/legit.ng.png",
     "checkedAt": "2026-11-10"
+  },
+  "lemonde.fr": {
+    "file": "favicons/lemonde.fr.png",
+    "checkedAt": "2026-12-25"
   },
   "limapagi.id": {
     "file": "favicons/limapagi.id.png",
@@ -2170,6 +2178,10 @@
   "mundodeportivo.com": {
     "file": "favicons/mundodeportivo.com.png",
     "checkedAt": "2026-11-09"
+  },
+  "muslimmirror.com": {
+    "file": "favicons/muslimmirror.com.jpg",
+    "checkedAt": "2026-12-25"
   },
   "muslimnetwork.tv": {
     "file": "favicons/muslimnetwork.tv.png",
@@ -2807,6 +2819,10 @@
     "file": null,
     "checkedAt": "2026-12-13"
   },
+  "republicworld.com": {
+    "file": "favicons/republicworld.com.ico",
+    "checkedAt": "2026-12-25"
+  },
   "reuters.com": {
     "file": "favicons/reuters.com.ico",
     "checkedAt": "2026-11-06"
@@ -2845,7 +2861,7 @@
   },
   "saba.ye": {
     "file": null,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-25"
   },
   "sabq.org": {
     "file": "favicons/sabq.org.ico",
@@ -3514,6 +3530,10 @@
   "urbanacres.in": {
     "file": "favicons/urbanacres.in.png",
     "checkedAt": "2026-12-08"
+  },
+  "usaherald.com": {
+    "file": "favicons/usaherald.com.png",
+    "checkedAt": "2026-12-25"
   },
   "utkarsh.com": {
     "file": "favicons/utkarsh.com.png",

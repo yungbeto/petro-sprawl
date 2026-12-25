@@ -1,14 +1,14 @@
 {
-  "recordedAt": "2026-12-25T10:51:18.263Z",
+  "recordedAt": "2026-12-25T18:54:59.658Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 9,
+      "failed": 51,
+      "articles": 34,
       "errors": [
         "fetch failed",
-        "answered 429",
+        "fetch failed",
         "answered 429"
       ]
     },
@@ -26,97 +26,23 @@
   "stories": 16,
   "candidates": 4,
   "usage": {
-    "input": 69717,
-    "output": 6176,
-    "searches": 4
+    "input": 8915,
+    "output": 2788,
+    "searches": 0
   },
-  "estimatedCostUsd": 0.05,
+  "estimatedCostUsd": 0.002,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "committed",
+      "outcome": "rejected",
+      "detail": "page has no publication date",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aa.com.tr/en/world/iran-says-2-oil-tankers-exploded-after-hitting-naval-mines-near-hormuz/4170754",
-        "publisher": "Anadolu",
-        "quote": "two oil tankers exploded and caught fire after striking naval mines east of the Strait of Hormuz",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-25",
-        "eventText": "Iran's Revolutionary Guard says two oil tankers exploded and caught fire after striking naval mines east of Hormuz."
-      },
-      "headlines": [
-        "- 2026-12-25 · Anadolu Ajansı: Iran says 2 more tankers exploded after mine hits near Hormuz",
-        "- 2026-12-25 · Türkiye Today: US says Iran 'lying' about tankers hitting mines in Hormuz",
-        "- 2026-12-25 · Tasnim: Two Tankers Hit Sea Mines in Strait of Hormuz",
-        "- 2026-12-25 · Muslim Network TV: Iranian army says it shot down US drone near Strait of Hormuz",
-        "- 2026-12-25 · شفق نيوز: Shafaq News..Iran: 14 tankers hit naval mines near Hormuz in 72 hours",
-        "- 2026-12-25 · chinadailyhk: Iran: 7 'violating' oil tankers caught fire after hitting mines in Hormuz Strait",
-        "- 2026-12-25 · WANA News Agency: Two Tankers Explode Near the Strait of Hormuz",
-        "- 2026-12-25 · Mehr News Agency: Two more violating tankers catch fire in Strait of Hormuz",
-        "- 2026-12-25 · Tasnim: Two More Tankers Catch Fire in Strait of Hormuz",
-        "- 2026-12-25 · Mehr News Agency: Two tankers explode near the Strait of Hormuz",
-        "- 2026-12-25 · Tasnim: Iranian Army Downs MQM-170 Drone near Qeshm Island",
-        "- 2026-12-25 · Yahoo: Two tankers strike mines in Strait of Hormuz, Iran says",
-        "- 2026-12-25 · 巴士的報: Iran says oil tanker caught fire after hitting mines in Hormuz Strait",
-        "- 2026-12-25 · WANA News Agency: Three Tankers Catch Fire After Striking Naval Mines in Eastern Strait of Hormuz",
-        "- 2026-12-25 · Breakingthenews.net: Iran says two more tankers hit mines in Hormuz"
-      ]
-    },
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "review",
-      "detail": "event 2026-12-25",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.aa.com.tr/en/world/iran-says-2-oil-tankers-exploded-after-hitting-naval-mines-near-hormuz/4170754",
-        "publisher": "Anadolu",
-        "quote": "two oil tankers exploded and caught fire after striking naval mines east of the Strait of Hormuz",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-25",
-        "eventText": "Iran's Revolutionary Guard says two oil tankers exploded and caught fire after striking naval mines east of Hormuz."
-      }
-    },
-    {
-      "ref": "refinery/ng-dangote",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-25 · THISDAYLIVE: Stock Market Up N6.88tn on Investors Demand for Dangote Refinery",
-        "- 2026-12-25 · TechnoSports Media Group: Dangote Refinery Faces NGX 10% Free-Float Rule"
-      ]
-    },
-    {
-      "ref": "chokepoint/babelm",
-      "kind": "story",
-      "outcome": "nothing",
-      "headlines": [
-        "- 2026-12-24 · DD News: Houthis say they attacked Saudi oil pumping stations, Riyadh airport as fighting intensifies",
-        "- 2026-12-23 · India Shipping News: Saudi Port threat puts Red Sea Shipping Costs in Focus",
-        "- 2026-12-22 · SUCH TV: Pakistan making all-out efforts for ceasefire in Hormuz, Bab el-Mandeb, says PM in Oman"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://energynow.ca/2026/03/india-sees-qatar-lng-supply-cut-after-iran-strike/",
-        "publisher": "EnergyNow",
-        "quote": "He said two of Qatar's 14 LNG trains and one of its two gas-to-liquids (GTL) facilities were damaged",
+        "url": "http://www.iranherald.com/news/279524394/iran-says-3-tankers-caught-fire-after-hitting-mines-in-hormuz-strait",
+        "publisher": "Iran Herald",
+        "quote": "Three oil tankers accused of \"violating\" regulations caught fire in the Strait of Hormuz on Thursday evening after hitting naval mines, said the navy of the Iranian Army.",
         "cause": "",
         "startedAt": "",
         "summary": "",
@@ -125,9 +51,48 @@
         "eventText": ""
       },
       "headlines": [
-        "- 2026-12-25 · Fana News -: Sudan Condemns Targeting of Qatar LNG Carrier Al Shamal",
-        "- 2026-12-24 · EnergyNow: India Sees Qatar LNG Supply Cut After Iran Strike",
-        "- 2026-12-24 · Dosya Haber: Qatar LNG disruptions push global oversupply back to 2028"
+        "- 2026-12-25 · iranherald.com: Iran says 3 tankers caught fire after hitting mines in Hormuz Strait <http://www.iranherald.com/news/279524394/iran-says-3-tankers-caught-fire-after-hitting-mines-in-hormuz-strait>",
+        "- 2026-12-25 · Arab News: Iran says facilitated Chinese ships’ passage through Hormuz",
+        "- 2026-12-25 · Middle East Eye: Recap: Iran steps up diplomatic and military messaging over Hormuz",
+        "- 2026-12-25 · Anadolu Ajansı: Iran says 2 oil tankers exploded after hitting naval mines near Hormuz",
+        "- 2026-12-25 · A News: Two tankers strike mines in Strait of Hormuz, Iran says",
+        "- 2026-12-25 · Kurdistan24: Iran Says it Facilitated Safe Passage of Chinese Ships Through Strait of Hormuz During War",
+        "- 2026-12-25 · Le Monde.fr: Strait of Hormuz blockade hands oil traders record payday",
+        "- 2026-12-25 · The Defense Post: US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz",
+        "- 2026-12-25 · Middle East Eye: From diplomatic gains to economic ruin: The winners and losers of the Hormuz crisis",
+        "- 2026-12-25 · Madhyamam: Iran hardens stance: Hormuz Strait to reopen only after war ends",
+        "- 2026-12-25 · Inquirer.net: Iran says facilitated Chinese ships’ passage through Hormuz",
+        "- 2026-12-25 · USA Herald: Mines or a Bluff? Iran Claims 14 Ships Have Exploded in Two Days Near Hormuz. Washington Says It’s Lying",
+        "- 2026-12-25 · TodayPress.tv: Strait of Hormuz crisis benefits Azerbaijan: Will petrol prices rise? – COMMENTARY",
+        "- 2026-12-25 · Iran International: Iran gave Chinese ships special passage through Hormuz, speaker says",
+        "- 2026-12-25 · Rudaw: Iran’s IRGC claims two oil tankers involved in ship-to-ship transfers ‘hit mines’ near Hormuz"
+      ]
+    },
+    {
+      "ref": "chokepoint/babelm",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-24 · EnergyNow.com: Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says"
+      ]
+    },
+    {
+      "ref": "refinery/om-duqm",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-25 · Oil & Gas Middle East: Duqm Refinery signs Honeywell deal to upgrade naphtha in Oman"
+      ]
+    },
+    {
+      "ref": "pipeline/nord-stream-1",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-24 · EnergyNow.com: NABBED: Second Nord Stream Sabotage Suspect Arrested in Croatia"
       ]
     }
   ]
