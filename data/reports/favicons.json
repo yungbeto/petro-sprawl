@@ -313,7 +313,7 @@
   },
   "bastillepost.com": {
     "file": null,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-25"
   },
   "baystreet.ca": {
     "file": "favicons/baystreet.ca.ico",
@@ -3011,6 +3011,10 @@
     "file": "favicons/subscription.ukrweekly.com.png",
     "checkedAt": "2026-11-13"
   },
+  "sundayworld.co.za": {
+    "file": "favicons/sundayworld.co.za.png",
+    "checkedAt": "2026-12-25"
+  },
   "sunsirs.com": {
     "file": null,
     "checkedAt": "2026-12-09"
@@ -3054,6 +3058,10 @@
   "techloy.com": {
     "file": "favicons/techloy.com.png",
     "checkedAt": "2026-12-03"
+  },
+  "technosports.co.in": {
+    "file": "favicons/technosports.co.in.ico",
+    "checkedAt": "2026-12-25"
   },
   "techpoint.africa": {
     "file": null,
