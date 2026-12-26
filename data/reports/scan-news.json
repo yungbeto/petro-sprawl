@@ -1,21 +1,21 @@
 {
-  "recordedAt": "2026-12-26T01:23:56.532Z",
+  "recordedAt": "2026-12-26T10:23:17.939Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 8,
+      "failed": 52,
+      "articles": 34,
       "errors": [
         "answered 429",
         "answered 429",
-        "fetch failed"
+        "answered 429"
       ]
     },
     "google-news": {
-      "requests": 53,
+      "requests": 54,
       "failed": 0,
-      "articles": 743,
+      "articles": 736,
       "errors": []
     }
   },
@@ -23,14 +23,14 @@
     "consecutiveFailures": 0,
     "lastOk": "2026-12-26"
   },
-  "stories": 14,
-  "candidates": 3,
+  "stories": 15,
+  "candidates": 2,
   "usage": {
-    "input": 161416,
-    "output": 9514,
-    "searches": 10
+    "input": 95371,
+    "output": 5942,
+    "searches": 6
   },
-  "estimatedCostUsd": 0.121,
+  "estimatedCostUsd": 0.073,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,78 +39,73 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://aa.com.tr/en/us-israel-iran-war/iran-says-4-oil-tankers-struck-mines-near-strait-of-hormuz-in-a-single-day/4163218",
-        "publisher": "Anadolu",
-        "quote": "two more oil tankers had struck naval mines near the Strait of Hormuz",
+        "url": "https://en.mehrnews.com/news/250352/4-non-compliant-oil-tankers-explode-in-Hormuz-after-mines-hit",
+        "publisher": "Mehr",
+        "quote": "A number of four violating oil tankers exploded and caught fire in the strategic Strait of Hormuz",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-25",
+        "eventText": "Four tankers catch fire after striking naval mines in the Strait of Hormuz, according to the IRGC Navy."
       },
       "headlines": [
+        "- 2026-12-26 · Middle East Eye: Two tankers hit naval mines in western part of Hormuz, IRGC says",
+        "- 2026-12-26 · Anadolu Ajansı: Iran says another oil tanker catches fire after striking mine near Strait of Hormuz",
+        "- 2026-12-26 · chinadailyhk: Iran says 4 ‘violating’ oil tankers explode after hitting mines in Hormuz Strait",
+        "- 2026-12-26 · Palestine Chronicle: Iran Declares Australian Navy ‘Terrorist Organization’, Four Tankers Hit Mines in Hormuz",
+        "- 2026-12-26 · Tasnim: Four Tankers Catch Fire after Striking Sea Mines in Strait of Hormuz",
+        "- 2026-12-26 · Mehr News Agency: 4 non-compliant oil tankers explode in Hormuz after mines hit",
+        "- 2026-12-26 · WANA News Agency: Two More Oil Tankers Explode West of Strait of Hormuz",
+        "- 2026-12-26 · اسلام تايمز: Trump’s Repeated Claim of Control Over Hormuz and Threat to Destroy Iran",
         "- 2026-12-26 · NDTV: Iran Claims 2 More Oil Tankers Explode In Strait Of Hormuz",
-        "- 2026-12-26 · The Times of India: Hormuz tensions persist as IRGC claims four oil tankers hit mines and caught fire on Friday",
-        "- 2026-12-26 · The Economic Times: Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day",
-        "- 2026-12-26 · IntelliNews: Japan’s Marubeni signs 20-year US LNG deal as Hormuz risks spur diversification",
-        "- 2026-12-25 · Middle East Eye: Two tankers hit mines east of Hormuz, Iranian navy says",
-        "- 2026-12-25 · شفق نيوز: Shafaq News..Iran reports fires on two oil tankers near Hormuz",
-        "- 2026-12-25 · Palestine Chronicle: Iran Reports Three Tanker Fires in Hormuz as Qatar Turns to US Gas amid Mounting Losses",
-        "- 2026-12-25 · Anadolu Ajansı: Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
-        "- 2026-12-25 · Anadolu Ajansı: Iran says 2 tankers hit mines, catch fire east of Strait of Hormuz",
-        "- 2026-12-25 · Anadolu Ajansı: Iran says 2 more tankers exploded after mine hits near Hormuz",
-        "- 2026-12-25 · Sada Elbalad English: Maersk Imposes $1,000 Surcharge on Each Container Transiting Strait of Hormuz",
-        "- 2026-12-25 · Howl.link: Two oil tankers explode near Strait of Hormuz: IRGC Navy",
-        "- 2026-12-25 · WANA News Agency: Two Oil Tankers Catch Fire After Hitting Naval Mines in Eastern Strait of Hormuz",
-        "- 2026-12-25 · Breakingthenews.net: Iran: Two tankers hit mines, caught fire in Hormuz",
-        "- 2026-12-25 · Sada Elbalad English: 2 Tankers Explode Near Strait of Hormuz"
+        "- 2026-12-26 · Mehr News Agency: 2 violating tankers catch fire in west Hormuz after mines hit",
+        "- 2026-12-26 · A News: Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
+        "- 2026-12-26 · NDTV Profit: US-Iran War: IRGC Claims Two More Oil Tankers Exploded After Hitting Mines Near Hormuz",
+        "- 2026-12-26 · 巴士的報: Iran says more tankers caught fire after hitting mines in Hormuz Strait",
+        "- 2026-12-26 · Breakingthenews.net: Iran: Third tanker catches fire in Hormuz",
+        "- 2026-12-26 · https://www.newsage.in/: Iran says four tankers hit mines near Strait of Hormuz"
       ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-25",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://en.mehrnews.com/news/250352/4-non-compliant-oil-tankers-explode-in-Hormuz-after-mines-hit",
+        "publisher": "Mehr",
+        "quote": "A number of four violating oil tankers exploded and caught fire in the strategic Strait of Hormuz",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-25",
+        "eventText": "Four tankers catch fire after striking naval mines in the Strait of Hormuz, according to the IRGC Navy."
+      }
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page could not be read: fetch failed",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "babelm-2026-houthi-attacks",
-        "url": "https://ddnews.gov.in/en/houthis-say-they-attacked-saudi-tankers-threatening-new-chokepoint-in-iran-war/",
-        "publisher": "DD News",
-        "quote": "Houthi attacks on tankers could effectively close the Bab el-Mandeb strait",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-23 · وكالة خبر للأنباء: Report Links Djibouti Firm to Arms Supply Network for Houthi Militants",
-        "- 2026-12-23 · DD News: Houthis say they attacked Saudi tankers, threatening new chokepoint in Iran war"
-      ]
-    },
-    {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-24 · Gulf Times: Sudan condemns targeting of Qatar LNG carrier Al Shamal | Gulf Times",
-        "- 2026-12-23 · Azərtac: Qatar LNG carrier Al Shamal hit by unidentified object in Arabian Gulf"
+        "- 2026-12-23 · BeInCrypto: Houthi Attacks on Saudi Refineries Pile Up. Is Oil's War Premium Back?"
       ]
     },
     {
-      "ref": "pipeline/nord-stream-1",
+      "ref": "pipeline/nord-stream-2",
       "kind": "end check",
       "outcome": "rejected",
-      "detail": "page is older than 14 days",
+      "detail": "the quote doesn't name the asset; page is older than 14 days",
       "draft": {
         "action": "add_source",
-        "disruptionId": "nord-stream-2022-blasts",
-        "url": "https://gsmglobalnews.com/article/d20261209-nordstreamdna1.html",
-        "publisher": "GSM News",
-        "quote": "during the trial at Hamburg's Hanseatic Higher Regional Court over the September 2022 Nord Stream pipeline explosions",
+        "disruptionId": "nord-stream-2-2022-blasts",
+        "url": "https://www.hngn.com/articles/273694/20261104/nord-stream-trial-expert-says-gas-plume-could-sink-small-ships.htm",
+        "publisher": "HNGN",
+        "quote": "what the 2022 Nord Stream explosions could have done to ships on the Baltic Sea",
         "cause": "",
         "startedAt": "",
         "summary": "",
@@ -120,42 +115,9 @@
       }
     },
     {
-      "ref": "terminal/primorsk",
+      "ref": "terminal/sheskharis",
       "kind": "end check",
-      "outcome": "rejected",
-      "detail": "page is older than 14 days",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "bps-1-2026-primorsk-strikes",
-        "url": "https://www.thestar.com.my/news/world/2026/05/03/russia039s-primorsk-port-hit-as-ukraine-launches-wave-of-drone-strikes",
-        "publisher": "Reuters",
-        "quote": "hitting the Baltic Sea port of Primorsk and setting it on fire, and striking a number of vessels",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-05-03",
-        "eventText": "Ukrainian drones hit the Primorsk port and set it on fire."
-      }
-    },
-    {
-      "ref": "lng/gem-t100000130601-export",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset; page has no publication date",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "das-island-2026-hormuz",
-        "url": "https://www.orfonline.org/research/energy-news-monitor-volume-xxiii-issue-18",
-        "publisher": "ORF",
-        "quote": "Das Island exports held steady at seven loadings in October, flat with September, Kpler data showed.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
+      "outcome": "nothing"
     }
   ]
 }
