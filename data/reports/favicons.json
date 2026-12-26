@@ -87,6 +87,10 @@
     "file": "favicons/africabusinesscommunities.com.png",
     "checkedAt": "2026-12-03"
   },
+  "africanews.com": {
+    "file": "favicons/africanews.com.png",
+    "checkedAt": "2026-12-26"
+  },
   "africaninsider.com": {
     "file": "favicons/africaninsider.com.png",
     "checkedAt": "2026-12-08"
@@ -2410,6 +2414,10 @@
   "newser.com": {
     "file": "favicons/newser.com.ico",
     "checkedAt": "2026-11-21"
+  },
+  "newsgram.com": {
+    "file": "favicons/newsgram.com.ico",
+    "checkedAt": "2026-12-26"
   },
   "newsmobile.in": {
     "file": "favicons/newsmobile.in.jpg",
