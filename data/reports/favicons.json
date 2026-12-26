@@ -855,6 +855,10 @@
     "file": "favicons/dubaieye1038.com.png",
     "checkedAt": "2026-11-26"
   },
+  "dukagjini.com": {
+    "file": "favicons/dukagjini.com.png",
+    "checkedAt": "2026-12-26"
+  },
   "dunyanews.tv": {
     "file": "favicons/dunyanews.tv.png",
     "checkedAt": "2026-12-22"
@@ -1110,6 +1114,10 @@
   "english.pravda.ru": {
     "file": "favicons/english.pravda.ru.ico",
     "checkedAt": "2026-11-06"
+  },
+  "english.publictv.in": {
+    "file": "favicons/english.publictv.in.jpg",
+    "checkedAt": "2026-12-26"
   },
   "english.ratopati.com": {
     "file": null,
@@ -2313,7 +2321,7 @@
   },
   "news.az": {
     "file": null,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-26"
   },
   "news.cgtn.com": {
     "file": "favicons/news.cgtn.com.png",
@@ -2382,6 +2390,10 @@
   "news24online.com": {
     "file": "favicons/news24online.com.ico",
     "checkedAt": "2026-12-17"
+  },
+  "newsage.in": {
+    "file": "favicons/newsage.in.png",
+    "checkedAt": "2026-12-26"
   },
   "newsbreak.com": {
     "file": "favicons/newsbreak.com.png",
@@ -2541,7 +2553,7 @@
   },
   "oilandgasmiddleeast.com": {
     "file": null,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-26"
   },
   "oilprice.com": {
     "file": "favicons/oilprice.com.png",
@@ -3405,7 +3417,7 @@
   },
   "tradewindsnews.com": {
     "file": null,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-26"
   },
   "tradingpedia.com": {
     "file": null,
@@ -3502,6 +3514,10 @@
   "ukrmedia.news": {
     "file": "favicons/ukrmedia.news.jpg",
     "checkedAt": "2026-11-07"
+  },
+  "unb.com.bd": {
+    "file": "favicons/unb.com.bd.png",
+    "checkedAt": "2026-12-26"
   },
   "unescap.org": {
     "file": "favicons/unescap.org.ico",
