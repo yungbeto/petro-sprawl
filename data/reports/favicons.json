@@ -727,6 +727,10 @@
     "file": "favicons/dailygazette.com.ico",
     "checkedAt": "2026-12-12"
   },
+  "dailymirror.lk": {
+    "file": "favicons/dailymirror.lk.png",
+    "checkedAt": "2026-12-27"
+  },
   "dailynigerian.com": {
     "file": null,
     "checkedAt": "2026-12-03"
@@ -2766,6 +2770,10 @@
   "pubaffairsbruxelles.eu": {
     "file": "favicons/pubaffairsbruxelles.eu.webp",
     "checkedAt": "2026-12-09"
+  },
+  "pukmedia.com": {
+    "file": "favicons/pukmedia.com.ico",
+    "checkedAt": "2026-12-27"
   },
   "pulse.co.ke": {
     "file": "favicons/pulse.co.ke.ico",

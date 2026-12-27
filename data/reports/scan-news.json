@@ -1,98 +1,111 @@
 {
-  "recordedAt": "2026-12-27T13:40:33.204Z",
+  "recordedAt": "2026-12-27T20:03:05.558Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 15,
+      "failed": 50,
+      "articles": 80,
       "errors": [
+        "answered 429",
+        "answered 429",
         "fetch failed",
         "answered 429",
-        "answered 429"
+        "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 53,
-      "failed": 0,
-      "articles": 703,
-      "errors": []
+      "requests": 58,
+      "failed": 1,
+      "articles": 689,
+      "errors": [
+        "answered 429"
+      ]
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
     "lastOk": "2026-12-27"
   },
-  "stories": 13,
-  "candidates": 4,
+  "stories": 11,
+  "candidates": 3,
   "usage": {
-    "input": 23610,
-    "output": 3676,
-    "searches": 1
+    "input": 16184,
+    "output": 3232,
+    "searches": 0
   },
-  "estimatedCostUsd": 0.014,
+  "estimatedCostUsd": 0.003,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "the quote doesn't name the asset",
+      "outcome": "committed",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://startupfortune.com/qatars-lng-ships-are-creeping-back-through-hormuz-despite-fresh-attacks/",
-        "publisher": "Startup Fortune",
-        "quote": "Nakilat's Al Kharsaah was damaged in the strait in mid-December",
+        "url": "https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage",
+        "publisher": "Press TV",
+        "quote": "Two tankers smuggling crude oil suffered explosions and caught fire after striking naval mines in waters near the Strait of Hormuz, according to the Islamic Revolution Guards Corps (IRGC) Navy.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-12-22",
-        "eventText": "Qatar's LNG carrier Al Shamal is hit inside the Gulf, and another LNG carrier is hit by a projectile off Khor Fakkan."
+        "eventAt": "2026-12-27",
+        "eventText": "Two tankers catch fire after striking naval mines near the Strait of Hormuz, the IRGC Navy says."
       },
       "headlines": [
-        "- 2026-12-27 · Anadolu Ajansı: Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
-        "- 2026-12-27 · The Jerusalem Post: Qatar to buy millions of tons of US LNG as Hormuz blockade, war cuts exports",
-        "- 2026-12-27 · Tasnim: Two Tankers Catch Fire in Strait of Hormuz",
-        "- 2026-12-27 · شفق نيوز: Shafaq News..Iranian Navy reports two tanker fires near Strait of Hormuz",
-        "- 2026-12-27 · Startup Fortune: Qatar's LNG ships are creeping back through Hormuz despite fresh attacks",
-        "- 2026-12-27 · WANA News Agency: Two Oil Tankers Catch Fire East of Strait of Hormuz",
-        "- 2026-12-27 · Oil & Gas Middle East: Hormuz mines: Iran claims more tankers hit, with no independent confirmation",
-        "- 2026-12-27 · Mehr News Agency: Two violating oil tankers blast in Hormuz after hitting mines",
-        "- 2026-12-27 · A News: Iran reports fresh tanker incidents in Strait of Hormuz - anews",
-        "- 2026-12-27 · NewsCord: Iranian Army Says Two Tankers Hit Mines, Catch Fire Near Hormuz: 6 outlets compared",
-        "- 2026-12-27 · Kurdistan24: Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure",
-        "- 2026-12-27 · WANA News Agency: Unauthorized Passage Through Strait of Hormuz Is Risky",
-        "- 2026-12-27 · Anadolu Ajansı: Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz",
-        "- 2026-12-27 · WANA News Agency: Two Oil Tankers Explode Near Strait of Hormuz",
-        "- 2026-12-27 · Mehr News Agency: Iran Army reports more tanker blasts in Strait of Hormuz"
+        "- 2026-12-27 · freepressjournal.in: Iran Claims 4 Oil Tankers Exploded After Hitting Naval Mines In Strait Of Hormuz ; Vows Round - The - Clock Missile , Drone Production <https://www.freepressjournal.in/world/iran-claims-4-oil-tankers-exploded-after-hitting-naval-mines-in-strait-of-hormuz-vows-round-the-clock-missile-drone-production>",
+        "- 2026-12-27 · presstv.co.uk: Two tankers suffer explosions in Hormuz ; IRGC Navy warns against unauthorized passage <https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage>",
+        "- 2026-12-27 · article.wn.com: Tim Marshall : From the Strait of Hormuz to AI , geography remains central to world affairs <https://article.wn.com/view/2026/12/27/Tim_Marshall_From_the_Strait_of_Hormuz_to_AI_geography_remai/>",
+        "- 2026-12-27 · presstv.co.uk: Over 112 vessels damaged east of Strait of Hormuz after violating Iran regulations : Navy <https://www.presstv.co.uk/Detail/2026/12/27/784200/mo-than-112-vessels-damaged-east-of-strait-of-hormuz-for-violating-irans-regulations-navy>",
+        "- 2026-12-27 · sundayworld.co.za: Four violating oil tankers explode after hitting mines in Hormuz Strait , Iran says <https://sundayworld.co.za/news/four-violating-oil-tankers-explode-after-hitting-mines-in-hormuz-strait-iran-says/>",
+        "- 2026-12-27 · dailymirror.lk: Iran FM says reopening Strait of Hormuz depends on US halting aggression and ending war - International <https://www.dailymirror.lk/breaking-news/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/108-358050>",
+        "- 2026-12-27 · Al Jazeera: Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+        "- 2026-12-27 · Türkiye Today: Four oil tankers struck by naval mines near Strait of Hormuz: Iran",
+        "- 2026-12-27 · The New Region: IRGC says two tankers hit naval mines in Strait of Hormuz",
+        "- 2026-12-27 · WANA News Agency: Hormuz Attacks Set New Record",
+        "- 2026-12-27 · Tehran Times: Oil tankers reportedly catch fire in separate incidents near Strait of Hormuz",
+        "- 2026-12-27 · ClashReport: Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman",
+        "- 2026-12-27 · PressTV: Over 112 vessels damaged east of Strait of Hormuz after violating Iran’s regulations: Navy",
+        "- 2026-12-27 · Kurdistan TV: Washington Institute: 39 Ships Targeted and Blown Up in the Strait of Hormuz in 25 Days",
+        "- 2026-12-27 · Mehr News Agency: Admiral Bemani warns against unauthorized passage in Hormuz"
       ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-27",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage",
+        "publisher": "Press TV",
+        "quote": "Two tankers smuggling crude oil suffered explosions and caught fire after striking naval mines in waters near the Strait of Hormuz, according to the Islamic Revolution Guards Corps (IRGC) Navy.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-27",
+        "eventText": "Two tankers catch fire after striking naval mines near the Strait of Hormuz, the IRGC Navy says."
+      }
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-26 · US Muslims: Saudi-led coalition says it ‘dealt with’ 4 ships smuggling supplies to Houthis in Yemen"
+        "- 2026-12-27 · gcaptain.com: Saudi - Led Coalition Targets Four More Ships Accused of Supplying Houthis <https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/>",
+        "- 2026-12-25 · EnergyNow.com: Saudi Red Sea Oil Exports Go Dark as Houthi Attack Threat Grows"
       ]
     },
     {
-      "ref": "refinery/ng-dangote",
+      "ref": "pipeline/nord-stream-1",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-27 · GhanaWeb: Dangote Refinery faces new NGX 10% free float requirement"
-      ]
-    },
-    {
-      "ref": "terminal/basrah",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-27 · Oil & Gas Middle East: Iraqi delegation returns from Tehran talks on Basra tanker attacks"
+        "- 2026-12-27 · The Kyiv Independent: The uncomfortable questions behind Germany's Nord Stream trial"
       ]
     }
   ]
