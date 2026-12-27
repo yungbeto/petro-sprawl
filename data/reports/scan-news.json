@@ -1,21 +1,21 @@
 {
-  "recordedAt": "2026-12-27T06:04:01.855Z",
+  "recordedAt": "2026-12-27T13:40:33.204Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 8,
-      "failed": 52,
-      "articles": 31,
+      "requests": 6,
+      "failed": 53,
+      "articles": 0,
       "errors": [
-        "answered 429",
         "fetch failed",
-        "fetch failed"
+        "answered 429",
+        "answered 429"
       ]
     },
     "google-news": {
-      "requests": 55,
+      "requests": 53,
       "failed": 0,
-      "articles": 713,
+      "articles": 703,
       "errors": []
     }
   },
@@ -26,51 +26,46 @@
   "stories": 13,
   "candidates": 4,
   "usage": {
-    "input": 47847,
-    "output": 3762,
-    "searches": 3
+    "input": 23610,
+    "output": 3676,
+    "searches": 1
   },
-  "estimatedCostUsd": 0.037,
+  "estimatedCostUsd": 0.014,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "committed",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.bastillepost.com/global/article/6488182-two-more-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-irgc-navy",
-        "publisher": "Bastille Post",
-        "quote": "The Islamic Revolution Guards Corps (IRGC) Navysaid in a statement on Saturday that two oil tankers caught fire after hitting naval mines in waters west of the Strait of Hormuz earlier that morning.",
+        "url": "https://startupfortune.com/qatars-lng-ships-are-creeping-back-through-hormuz-despite-fresh-attacks/",
+        "publisher": "Startup Fortune",
+        "quote": "Nakilat's Al Kharsaah was damaged in the strait in mid-December",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-22",
+        "eventText": "Qatar's LNG carrier Al Shamal is hit inside the Gulf, and another LNG carrier is hit by a projectile off Khor Fakkan."
       },
       "headlines": [
-        "- 2026-12-27 · Financial Times: Hormuz attacks cause ‘catastrophic’ oil spills",
-        "- 2026-12-27 · 巴士的報: Two more oil tankers ablaze after hitting mines in Hormuz Strait: IRGC Navy",
-        "- 2026-12-27 · International Business Times Australia: Strait of Hormuz Latest News: Iran Claims More Tankers Hit Mines as Shipping Stays Far Below Normal Levels",
-        "- 2026-12-26 · Anadolu Ajansı: Iran says another oil tanker catches fire after striking mine near Strait of Hormuz",
-        "- 2026-12-26 · SteelRadar: Tensions persist around Yemen’s ports and the Strait of Hormuz",
-        "- 2026-12-26 · Modern Ghana: Iran says oil tanker ablaze after sea mine collision in Hormuz",
-        "- 2026-12-25 · Anadolu Ajansı: Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
-        "- 2026-12-25 · Buttondown: Friday, December 25, 2026: Trump Says US \"Controls\" Hormuz as Brent Holds at $90.80",
-        "- 2026-12-24 · Anadolu Ajansı: Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
-        "- 2026-12-24 · EnergyNow: New Report of Attack on Strait of Hormuz Shipping Fans fears of Threats to Oil Supplies"
-      ]
-    },
-    {
-      "ref": "refinery/ng-dangote",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-26 · Punch Newspapers: Dangote refinery’s blendstock imports hit 2bn litres – Report",
-        "- 2026-12-26 · THISDAYLIVE: Dangote Refinery to Join MSCI Global Standard, Large Cap Indexes",
-        "- 2026-12-26 · Head Topics: Dangote refinery’s blendstock imports hit 2bn litres"
+        "- 2026-12-27 · Anadolu Ajansı: Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
+        "- 2026-12-27 · The Jerusalem Post: Qatar to buy millions of tons of US LNG as Hormuz blockade, war cuts exports",
+        "- 2026-12-27 · Tasnim: Two Tankers Catch Fire in Strait of Hormuz",
+        "- 2026-12-27 · شفق نيوز: Shafaq News..Iranian Navy reports two tanker fires near Strait of Hormuz",
+        "- 2026-12-27 · Startup Fortune: Qatar's LNG ships are creeping back through Hormuz despite fresh attacks",
+        "- 2026-12-27 · WANA News Agency: Two Oil Tankers Catch Fire East of Strait of Hormuz",
+        "- 2026-12-27 · Oil & Gas Middle East: Hormuz mines: Iran claims more tankers hit, with no independent confirmation",
+        "- 2026-12-27 · Mehr News Agency: Two violating oil tankers blast in Hormuz after hitting mines",
+        "- 2026-12-27 · A News: Iran reports fresh tanker incidents in Strait of Hormuz - anews",
+        "- 2026-12-27 · NewsCord: Iranian Army Says Two Tankers Hit Mines, Catch Fire Near Hormuz: 6 outlets compared",
+        "- 2026-12-27 · Kurdistan24: Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure",
+        "- 2026-12-27 · WANA News Agency: Unauthorized Passage Through Strait of Hormuz Is Risky",
+        "- 2026-12-27 · Anadolu Ajansı: Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz",
+        "- 2026-12-27 · WANA News Agency: Two Oil Tankers Explode Near Strait of Hormuz",
+        "- 2026-12-27 · Mehr News Agency: Iran Army reports more tanker blasts in Strait of Hormuz"
       ]
     },
     {
@@ -79,37 +74,26 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-27 · アラブニュース: Coalition takes action against four vessels accused of smuggling supplies to Houthis",
-        "- 2026-12-26 · يمن مونيتور: Coalition Announces Interception of Four Ships That Transported Supplies to Houthis at Ras Issa"
+        "- 2026-12-26 · US Muslims: Saudi-led coalition says it ‘dealt with’ 4 ships smuggling supplies to Houthis in Yemen"
       ]
     },
     {
-      "ref": "pipeline/nord-stream-1",
+      "ref": "refinery/ng-dangote",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-26 · EnergyNow: Second Nord Stream Sabotage Suspect Arrested in Croatia"
+        "- 2026-12-27 · GhanaWeb: Dangote Refinery faces new NGX 10% free float requirement"
       ]
     },
     {
-      "ref": "pipeline/druzhba-north",
-      "kind": "end check",
-      "outcome": "rejected",
-      "detail": "quote not found on the page",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "druzhba-north-2026-kazakh-halt",
-        "url": "https://www.newsbreak.com/news/5075956221087-kazakhstan-says-oil-transit-via-atyrau-samara-pipeline-operating-normally-as-druzhba-route-to-germany-stays-shut",
-        "publisher": "Reuters",
-        "quote": "Kazakh shipments to Germany via Druzhba remain halted.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      }
+      "ref": "terminal/basrah",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-27 · Oil & Gas Middle East: Iraqi delegation returns from Tehran talks on Basra tanker attacks"
+      ]
     }
   ]
 }

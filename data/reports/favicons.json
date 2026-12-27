@@ -999,6 +999,10 @@
     "file": "favicons/en.mehrnews.com.ico",
     "checkedAt": "2026-11-06"
   },
+  "en.philenews.com": {
+    "file": null,
+    "checkedAt": "2026-12-27"
+  },
   "en.portnews.ru": {
     "file": "favicons/en.portnews.ru.ico",
     "checkedAt": "2026-12-04"
@@ -2586,6 +2590,10 @@
   "omidradio.com": {
     "file": null,
     "checkedAt": "2026-11-29"
+  },
+  "onmanorama.com": {
+    "file": "favicons/onmanorama.com.png",
+    "checkedAt": "2026-12-27"
   },
   "open.kg": {
     "file": "favicons/open.kg.png",
