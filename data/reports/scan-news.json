@@ -1,49 +1,65 @@
 {
-  "recordedAt": "2026-12-26T22:04:17.640Z",
+  "recordedAt": "2026-12-27T06:04:01.855Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 8,
+      "failed": 52,
+      "articles": 31,
       "errors": [
-        "fetch failed",
+        "answered 429",
         "fetch failed",
         "fetch failed"
       ]
     },
     "google-news": {
-      "requests": 53,
+      "requests": 55,
       "failed": 0,
-      "articles": 727,
+      "articles": 713,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-26"
+    "lastOk": "2026-12-27"
   },
-  "stories": 14,
-  "candidates": 3,
+  "stories": 13,
+  "candidates": 4,
   "usage": {
-    "input": 3079,
-    "output": 855,
-    "searches": 0
+    "input": 47847,
+    "output": 3762,
+    "searches": 3
   },
-  "estimatedCostUsd": 0.001,
+  "estimatedCostUsd": 0.037,
   "results": [
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
+      "outcome": "committed",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://www.bastillepost.com/global/article/6488182-two-more-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-irgc-navy",
+        "publisher": "Bastille Post",
+        "quote": "The Islamic Revolution Guards Corps (IRGC) Navysaid in a statement on Saturday that two oil tankers caught fire after hitting naval mines in waters west of the Strait of Hormuz earlier that morning.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      },
       "headlines": [
-        "- 2026-12-26 · Al Jazeera: Iran says oil tanker ablaze after sea mine collision in Hormuz",
-        "- 2026-12-26 · Tehran Times: Iran reports more tanker fires after mine strikes in Strait of Hormuz",
-        "- 2026-12-26 · Latest news from Azerbaijan: What happens if Iran closes the Strait of Hormuz?",
-        "- 2026-12-26 · NewsNation: Four tankers catch fire near Strait of Hormuz, Iran’s military says",
-        "- 2026-12-26 · MLQ.ai: Iran says more tankers hit mines near Hormuz, with no outside confirmation",
-        "- 2026-12-26 · ABNA English: IRGC said four oil tankers struck naval mines near Strait of Hormuz"
+        "- 2026-12-27 · Financial Times: Hormuz attacks cause ‘catastrophic’ oil spills",
+        "- 2026-12-27 · 巴士的報: Two more oil tankers ablaze after hitting mines in Hormuz Strait: IRGC Navy",
+        "- 2026-12-27 · International Business Times Australia: Strait of Hormuz Latest News: Iran Claims More Tankers Hit Mines as Shipping Stays Far Below Normal Levels",
+        "- 2026-12-26 · Anadolu Ajansı: Iran says another oil tanker catches fire after striking mine near Strait of Hormuz",
+        "- 2026-12-26 · SteelRadar: Tensions persist around Yemen’s ports and the Strait of Hormuz",
+        "- 2026-12-26 · Modern Ghana: Iran says oil tanker ablaze after sea mine collision in Hormuz",
+        "- 2026-12-25 · Anadolu Ajansı: Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
+        "- 2026-12-25 · Buttondown: Friday, December 25, 2026: Trump Says US \"Controls\" Hormuz as Brent Holds at $90.80",
+        "- 2026-12-24 · Anadolu Ajansı: Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
+        "- 2026-12-24 · EnergyNow: New Report of Attack on Strait of Hormuz Shipping Fans fears of Threats to Oil Supplies"
       ]
     },
     {
@@ -52,7 +68,9 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-24 · THEWILL NEWS: Dangote Refinery Exports 1.6bn Litres of Fuel as Capacity Utilisation Hits 107 Percent"
+        "- 2026-12-26 · Punch Newspapers: Dangote refinery’s blendstock imports hit 2bn litres – Report",
+        "- 2026-12-26 · THISDAYLIVE: Dangote Refinery to Join MSCI Global Standard, Large Cap Indexes",
+        "- 2026-12-26 · Head Topics: Dangote refinery’s blendstock imports hit 2bn litres"
       ]
     },
     {
@@ -61,10 +79,37 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-26 · Latest news from Azerbaijan: Saudi-led coalition takes action against four ships over alleged smuggling to Houthis",
-        "- 2026-12-26 · صوت الإمارات: Saudi Arabia announces it has dealt with four ships smuggling vital supplies to the Houthi-controlled port of Ras Issa",
-        "- 2026-12-25 · EnergyNow.com: How a Houthi Blockade in the Red Sea Tightens Iran’s Grip on Global Energy Supplies"
+        "- 2026-12-27 · アラブニュース: Coalition takes action against four vessels accused of smuggling supplies to Houthis",
+        "- 2026-12-26 · يمن مونيتور: Coalition Announces Interception of Four Ships That Transported Supplies to Houthis at Ras Issa"
       ]
+    },
+    {
+      "ref": "pipeline/nord-stream-1",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-26 · EnergyNow: Second Nord Stream Sabotage Suspect Arrested in Croatia"
+      ]
+    },
+    {
+      "ref": "pipeline/druzhba-north",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "quote not found on the page",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "druzhba-north-2026-kazakh-halt",
+        "url": "https://www.newsbreak.com/news/5075956221087-kazakhstan-says-oil-transit-via-atyrau-samara-pipeline-operating-normally-as-druzhba-route-to-germany-stays-shut",
+        "publisher": "Reuters",
+        "quote": "Kazakh shipments to Germany via Druzhba remain halted.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     }
   ]
 }
