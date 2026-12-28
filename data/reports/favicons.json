@@ -1543,6 +1543,10 @@
     "file": "favicons/impakter.com.jpg",
     "checkedAt": "2026-11-30"
   },
+  "in.investing.com": {
+    "file": null,
+    "checkedAt": "2026-12-28"
+  },
   "ina.iq": {
     "file": null,
     "checkedAt": "2026-11-21"
@@ -1978,6 +1982,10 @@
   "lokmattimes.com": {
     "file": "favicons/lokmattimes.com.png",
     "checkedAt": "2026-11-12"
+  },
+  "lovin.co": {
+    "file": "favicons/lovin.co.jpg",
+    "checkedAt": "2026-12-28"
   },
   "lufkindailynews.com": {
     "file": "favicons/lufkindailynews.com.ico",
@@ -2857,7 +2865,7 @@
   },
   "report.az": {
     "file": null,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-28"
   },
   "republicworld.com": {
     "file": "favicons/republicworld.com.ico",
@@ -3578,6 +3586,10 @@
   "usaherald.com": {
     "file": "favicons/usaherald.com.png",
     "checkedAt": "2026-12-25"
+  },
+  "usmuslims.com": {
+    "file": "favicons/usmuslims.com.ico",
+    "checkedAt": "2026-12-28"
   },
   "utkarsh.com": {
     "file": "favicons/utkarsh.com.png",

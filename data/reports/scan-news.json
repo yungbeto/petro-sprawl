@@ -1,11 +1,11 @@
 {
-  "recordedAt": "2026-12-27T20:03:05.558Z",
+  "recordedAt": "2026-12-28T01:34:16.814Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 15,
-      "failed": 50,
-      "articles": 80,
+      "requests": 26,
+      "failed": 43,
+      "articles": 29,
       "errors": [
         "answered 429",
         "answered 429",
@@ -15,26 +15,24 @@
       ]
     },
     "google-news": {
-      "requests": 58,
-      "failed": 1,
-      "articles": 689,
-      "errors": [
-        "answered 429"
-      ]
+      "requests": 53,
+      "failed": 0,
+      "articles": 688,
+      "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-27"
+    "lastOk": "2026-12-28"
   },
   "stories": 11,
   "candidates": 3,
   "usage": {
-    "input": 16184,
-    "output": 3232,
-    "searches": 0
+    "input": 47047,
+    "output": 2281,
+    "searches": 2
   },
-  "estimatedCostUsd": 0.003,
+  "estimatedCostUsd": 0.026,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -43,69 +41,50 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage",
-        "publisher": "Press TV",
-        "quote": "Two tankers smuggling crude oil suffered explosions and caught fire after striking naval mines in waters near the Strait of Hormuz, according to the Islamic Revolution Guards Corps (IRGC) Navy.",
+        "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797",
+        "publisher": "Anadolu",
+        "quote": "A tanker was struck by an unidentified projectile while transiting the Strait of Hormuz on Sunday",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-12-27",
-        "eventText": "Two tankers catch fire after striking naval mines near the Strait of Hormuz, the IRGC Navy says."
+        "eventAt": "",
+        "eventText": ""
       },
       "headlines": [
-        "- 2026-12-27 · freepressjournal.in: Iran Claims 4 Oil Tankers Exploded After Hitting Naval Mines In Strait Of Hormuz ; Vows Round - The - Clock Missile , Drone Production <https://www.freepressjournal.in/world/iran-claims-4-oil-tankers-exploded-after-hitting-naval-mines-in-strait-of-hormuz-vows-round-the-clock-missile-drone-production>",
-        "- 2026-12-27 · presstv.co.uk: Two tankers suffer explosions in Hormuz ; IRGC Navy warns against unauthorized passage <https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage>",
-        "- 2026-12-27 · article.wn.com: Tim Marshall : From the Strait of Hormuz to AI , geography remains central to world affairs <https://article.wn.com/view/2026/12/27/Tim_Marshall_From_the_Strait_of_Hormuz_to_AI_geography_remai/>",
-        "- 2026-12-27 · presstv.co.uk: Over 112 vessels damaged east of Strait of Hormuz after violating Iran regulations : Navy <https://www.presstv.co.uk/Detail/2026/12/27/784200/mo-than-112-vessels-damaged-east-of-strait-of-hormuz-for-violating-irans-regulations-navy>",
-        "- 2026-12-27 · sundayworld.co.za: Four violating oil tankers explode after hitting mines in Hormuz Strait , Iran says <https://sundayworld.co.za/news/four-violating-oil-tankers-explode-after-hitting-mines-in-hormuz-strait-iran-says/>",
-        "- 2026-12-27 · dailymirror.lk: Iran FM says reopening Strait of Hormuz depends on US halting aggression and ending war - International <https://www.dailymirror.lk/breaking-news/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/108-358050>",
-        "- 2026-12-27 · Al Jazeera: Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-        "- 2026-12-27 · Türkiye Today: Four oil tankers struck by naval mines near Strait of Hormuz: Iran",
-        "- 2026-12-27 · The New Region: IRGC says two tankers hit naval mines in Strait of Hormuz",
-        "- 2026-12-27 · WANA News Agency: Hormuz Attacks Set New Record",
-        "- 2026-12-27 · Tehran Times: Oil tankers reportedly catch fire in separate incidents near Strait of Hormuz",
-        "- 2026-12-27 · ClashReport: Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman",
-        "- 2026-12-27 · PressTV: Over 112 vessels damaged east of Strait of Hormuz after violating Iran’s regulations: Navy",
-        "- 2026-12-27 · Kurdistan TV: Washington Institute: 39 Ships Targeted and Blown Up in the Strait of Hormuz in 25 Days",
-        "- 2026-12-27 · Mehr News Agency: Admiral Bemani warns against unauthorized passage in Hormuz"
+        "- 2026-12-28 · Investing.com India: Oil slips below $90 as Iran rules out talks, Hormuz attacks persist",
+        "- 2026-12-27 · شفق نيوز: Shafaq News..Iranian Army claims US drone downed near Hormuz",
+        "- 2026-12-27 · Anadolu Ajansı: Tanker struck by unknown projectile near Oman in Strait of Hormuz: UKMTO",
+        "- 2026-12-27 · US Muslims: Iranian Army Says It Downed US Drone Near Strait of Hormuz",
+        "- 2026-12-27 · Bloomberg.com: Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus",
+        "- 2026-12-27 · WANA News Agency: Army Shoots Down MQM-170 Drone South of Qeshm Island",
+        "- 2026-12-27 · Gulf News: 251 maritime incidents: JMIC warns of more attacks on tankers in Strait of Hormuz",
+        "- 2026-12-27 · Gulf News: US facilitated 105 vessel transits through Hormuz between December 24 and 26: report",
+        "- 2026-12-27 · The Economic Times: Strait of Hormuz: Why are vessels under attack as commercial traffic remains low?",
+        "- 2026-12-27 · Egyptian Gazette: Iran says it downed US drone near Qeshm Island",
+        "- 2026-12-27 · NewsCord: Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
+        "- 2026-12-27 · Palestine Chronicle: US Ready for ‘Direct Talks’ as Iran Remains Silent, Four Tankers Hit Mines near Hormuz",
+        "- 2026-12-27 · PressTV: Iran’s Army takes control, brings down US MQM-170 drone near Hormuz",
+        "- 2026-12-27 · Newswav: From Hormuz disruption to US$372t debt: The forces that shaped 2026’s global economy",
+        "- 2026-12-27 · Modern Ghana: Naval blockade and IRGC controls choke off vital oil route in Hormuz"
       ]
-    },
-    {
-      "ref": "chokepoint/hormuz",
-      "kind": "story",
-      "outcome": "review",
-      "detail": "event 2026-12-27",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage",
-        "publisher": "Press TV",
-        "quote": "Two tankers smuggling crude oil suffered explosions and caught fire after striking naval mines in waters near the Strait of Hormuz, according to the Islamic Revolution Guards Corps (IRGC) Navy.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-27",
-        "eventText": "Two tankers catch fire after striking naval mines near the Strait of Hormuz, the IRGC Navy says."
-      }
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-27 · gcaptain.com: Saudi - Led Coalition Targets Four More Ships Accused of Supplying Houthis <https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/>",
-        "- 2026-12-25 · EnergyNow.com: Saudi Red Sea Oil Exports Go Dark as Houthi Attack Threat Grows"
+        "- 2026-12-27 · lovin.co: Coalition Forces Intercept Four Vessels Suspected Of Supplying Resources To The Houthis"
       ]
     },
     {
-      "ref": "pipeline/nord-stream-1",
+      "ref": "refinery/ng-dangote",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-27 · The Kyiv Independent: The uncomfortable questions behind Germany's Nord Stream trial"
+        "- 2026-12-27 · GhanaWeb: Dangote Refinery faces new NGX 10% free float requirement"
       ]
     }
   ]
