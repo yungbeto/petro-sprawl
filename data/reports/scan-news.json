@@ -1,22 +1,21 @@
 {
-  "recordedAt": "2026-12-28T11:56:18.717Z",
+  "recordedAt": "2026-12-28T22:45:30.183Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 9,
-      "failed": 52,
+      "requests": 6,
+      "failed": 53,
       "articles": 0,
       "errors": [
         "answered 429",
-        "fetch failed",
         "answered 429",
-        "fetch failed"
+        "answered 429"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 688,
+      "articles": 701,
       "errors": []
     }
   },
@@ -24,14 +23,14 @@
     "consecutiveFailures": 0,
     "lastOk": "2026-12-28"
   },
-  "stories": 12,
-  "candidates": 4,
+  "stories": 16,
+  "candidates": 3,
   "usage": {
-    "input": 52517,
-    "output": 3930,
-    "searches": 3
+    "input": 23325,
+    "output": 2758,
+    "searches": 1
   },
-  "estimatedCostUsd": 0.037,
+  "estimatedCostUsd": 0.014,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -40,54 +39,60 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.tasnimnews.ir/en/news/2026/12/28/3782845/three-more-tankers-strike-mines-in-strait-of-hormuz",
-        "publisher": "Tasnim",
-        "quote": "Three other oil tankers caught fire after striking naval mines in the eastern part of the Strait of Hormuz",
+        "url": "https://www.jpost.com/middle-east/iran-news/article-919633",
+        "publisher": "JPost",
+        "quote": "Two tankers were struck on Monday near Oman while transiting the Strait of Hormuz",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
+        "eventAt": "2026-12-28",
+        "eventText": "Two tankers are struck by unknown projectiles while transiting the Strait of Hormuz off Oman, UKMTO says."
       },
       "headlines": [
-        "- 2026-12-28 · Crude Oil Prices Today | OilPrice.com: Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
-        "- 2026-12-28 · Open Magazine: Strait of Hormuz: Iran Claims Three More Tankers Caught Fire After Hitting Naval Mines",
-        "- 2026-12-28 · Tasnim: Three More Tankers Strike Mines in Strait of Hormuz",
-        "- 2026-12-28 · WANA News Agency: Iran’s Military: Hormuz Is Under Our Watch",
-        "- 2026-12-28 · Ship & Bunker: Tanker Struck by Unknown Projectile While Transiting Strait of Hormuz: UKMTO",
-        "- 2026-12-28 · A News: Iranian army says it downed US drone near Strait of Hormuz",
-        "- 2026-12-28 · NewsCord: Iranian Army Says It Downs US MQM-170 Drone South of Qeshm Island: how 10 outlets framed it",
-        "- 2026-12-28 · Quantum Commodity Intelligence: Tanker struck in Strait of Hormuz in latest round of attacks",
-        "- 2026-12-28 · Mehr News Agency: UKMTO reports tanker hit in Strait of Hormuz",
-        "- 2026-12-28 · Hürriyet Daily News: Hormuz tanker attacks threaten Gulf marine life",
-        "- 2026-12-28 · WANA News Agency: Unknown Projectile Hits Oil Tanker in Strait of Hormuz",
-        "- 2026-12-28 · WANA News Agency: Two Tankers Explode Near Hormuz and Khasab",
-        "- 2026-12-28 · اسلام تايمز: Iranian Navy Deputy Commander: US Has No Control over Strait of Hormuz",
-        "- 2026-12-28 · Mehr News Agency: 2 violating oil tankers exploded in north Khasab, west Hormuz",
-        "- 2026-12-28 · Oil & Gas Middle East: Hormuz tanker fires: Iran navy says two more vessels hit mines"
+        "- 2026-12-28 · Fortune: First the Strait of Hormuz, now Straits of Florida: Cuba strike highlights another energy chokepoint",
+        "- 2026-12-28 · Al-Monitor: Oil shrugs off Cuba strikes despite risk of Hormuz replay",
+        "- 2026-12-28 · Middle East Eye: Tanker hit by 'unknown projectile' in Hormuz: UKMTO",
+        "- 2026-12-28 · The Jerusalem Post: Two tankers hit by projectiles near Oman in Strait of Hormuz, UKMTO reports",
+        "- 2026-12-28 · شفق نيوز: Shafaq News..Crew member injured in Hormuz tanker strike",
+        "- 2026-12-28 · Anadolu Ajansı: Tanker struck by unknown projectile in Strait of Hormuz: UKMTO",
+        "- 2026-12-28 · Middle East Online: Tanker struck by projectile while leaving Strait of Hormuz",
+        "- 2026-12-28 · Caspian Post: Two More Oil Tankers Explode Near Strait of Hormuz",
+        "- 2026-12-28 · Oil & Gas 360: Iraq transfers oil shipping risks to buyers amid Hormuz disruptions",
+        "- 2026-12-28 · Arab News: 2 tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+        "- 2026-12-28 · Tasnim: Tankers Catch Fire in Strait of Hormuz: IRGC Navy",
+        "- 2026-12-28 · Briefs Finance: Aramco May Formalize Hormuz Shuttles Amid 2027 Supply Talks",
+        "- 2026-12-28 · Al Jazeera: Al Jazeera visits a cafe overlooking the battle for Hormuz",
+        "- 2026-12-28 · Middle East Eye: Two oil tankers explode near Oman on Strait of Hormuz: IRGC",
+        "- 2026-12-28 · Middle East Eye: UKMTO: Tanker struck by 'unknown projectile' in Hormuz"
       ]
+    },
+    {
+      "ref": "chokepoint/hormuz",
+      "kind": "story",
+      "outcome": "review",
+      "detail": "event 2026-12-28",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "hormuz-2026-iran-restrictions",
+        "url": "https://www.jpost.com/middle-east/iran-news/article-919633",
+        "publisher": "JPost",
+        "quote": "Two tankers were struck on Monday near Oman while transiting the Strait of Hormuz",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-28",
+        "eventText": "Two tankers are struck by unknown projectiles while transiting the Strait of Hormuz off Oman, UKMTO says."
+      }
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
-      "outcome": "committed",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "babelm-2026-houthi-attacks",
-        "url": "https://shipsandports.com.ng/saudi-led-coalition-strikes-four-ships-accused-of-supplying-houthis",
-        "publisher": "Ships & Ports",
-        "quote": "He accused them of funnelling resources to fuel Houthi military operations against Yemen and Saudi Arabia, while posing a direct threat to commercial navigation in the southern Red Sea and the Bab el-Mandeb Strait.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
+      "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-28 · Ships & Ports: Saudi-Led Coalition Strikes Four Ships Accused of Supplying Houthis",
-        "- 2026-12-27 · Iran International: Iranian lawmaker warns of threats to Hormuz and Bab el-Mandeb security"
+        "- 2026-12-28 · Marine Insight: Saudi-Led Coalition Acts Against 4 More Ships Accused Of Supplying Houthis At Yemen's Ras Isa Port"
       ]
     },
     {
@@ -96,20 +101,10 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-28 · Legit.ng: Dangote Refinery: 9 African Countries That Sought Deals With Nigerian Billionaire in 2026",
-        "- 2026-12-28 · Tribune Online: Dangote Refinery bars insiders from trading ahead of 2026 results",
-        "- 2026-12-28 · the authority news: Dangote Refinery Best Thing To Happen To Nigeria in 2026 – Reps Deputy Spokesperson",
-        "- 2026-12-28 · THISDAYLIVE: Dangote Refinery, Others Push New Listings on NGX to N84tn",
-        "- 2026-12-28 · Investors King: Dangote Cement, Dangote Refinery Help Drive N6.88 Trillion Christmas Eve Stock Rally"
-      ]
-    },
-    {
-      "ref": "pipeline/nord-stream-1",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-27 · Bota Sot: Lavrov: Sabotage of Nord Stream gas pipeline was ordered by the US"
+        "- 2026-12-28 · The Voice of Africa: Dangote Refinery Reshapes Africa’s Largest Companies",
+        "- 2026-12-28 · Howl.Link: Running above capacity, still importing ingredients: the Dangote refinery paradox",
+        "- 2026-12-28 · Business News Nigeria: Dangote Refinery adjusts diesel prices 27 times in 2026",
+        "- 2026-12-28 · Freedom Online: Abuja Petrol Prices Hit ₦1,243 per Litre Despite Dangote Refinery Price Cuts"
       ]
     }
   ]

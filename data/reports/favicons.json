@@ -669,7 +669,7 @@
   },
   "container-mag.com": {
     "file": null,
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-28"
   },
   "container-news.com": {
     "file": "favicons/container-news.com.png",
@@ -1263,6 +1263,10 @@
     "file": null,
     "checkedAt": "2026-11-08"
   },
+  "fortune.com": {
+    "file": "favicons/fortune.com.png",
+    "checkedAt": "2026-12-28"
+  },
   "foxnews.com": {
     "file": "favicons/foxnews.com.png",
     "checkedAt": "2026-11-09"
@@ -1274,6 +1278,10 @@
   "france24.com": {
     "file": "favicons/france24.com.ico",
     "checkedAt": "2026-11-21"
+  },
+  "freedomonline.com.ng": {
+    "file": "favicons/freedomonline.com.ng.png",
+    "checkedAt": "2026-12-28"
   },
   "freejobalert.com": {
     "file": "favicons/freejobalert.com.ico",
@@ -2941,7 +2949,7 @@
   },
   "safety4sea.com": {
     "file": null,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-28"
   },
   "saharareporters.com": {
     "file": "favicons/saharareporters.com.ico",
@@ -3223,6 +3231,10 @@
     "file": "favicons/thedailyscrumnews.com.jpg",
     "checkedAt": "2026-12-18"
   },
+  "thedailystar.net": {
+    "file": "favicons/thedailystar.net.ico",
+    "checkedAt": "2026-12-28"
+  },
   "thedarksideoftheboom.substack.com": {
     "file": null,
     "checkedAt": "2026-12-17"
@@ -3390,6 +3402,10 @@
   "thevibes.com": {
     "file": null,
     "checkedAt": "2026-12-02"
+  },
+  "thevoiceofafrica.com": {
+    "file": "favicons/thevoiceofafrica.com.png",
+    "checkedAt": "2026-12-28"
   },
   "theweek.in": {
     "file": "favicons/theweek.in.png",
