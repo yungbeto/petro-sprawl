@@ -230,6 +230,15 @@
       {
         "status": "operating",
         "sourceType": "press",
+        "statement": "Euronews reports that Hungary and Slovakia continue to receive Russian crude through the Druzhba pipeline, without giving flow volumes or specifying the southern branch (Euronews).",
+        "url": "https://www.euronews.com/2026/12/03/hungary-says-it-is-ready-to-ditch-russian-gas-by-november-2027",
+        "observedAt": "2026-12-03",
+        "recordedAt": "2026-12-28",
+        "unreviewed": true
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
         "statement": "The US Treasury extended a sanctions waiver allowing Russian crude imports to Hungary via the Druzhba pipeline to continue until March 19, 2027, and does not describe current flow volumes or the southern branch specifically (Interfax).",
         "url": "https://en.interfax.com.ua/news/general/1238183.html",
         "observedAt": "2026-11-17",

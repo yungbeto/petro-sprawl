@@ -300,6 +300,15 @@
       {
         "status": "operating",
         "sourceType": "press",
+        "statement": "Reuters reports a schedule setting Azeri BTC crude exports from Ceyhan at 17.65 million barrels for January, up from a 15.86 million barrel December plan (Reuters).",
+        "url": "https://squawknews.com/news/1033482-azeri-btc-crude-oil-exports-from-ceyhan-to-rise-11-in-january-vs-december-schedule-sho",
+        "observedAt": "2026-12-09",
+        "recordedAt": "2026-12-28",
+        "unreviewed": true
+      },
+      {
+        "status": "operating",
+        "sourceType": "press",
         "statement": "Iraq's crude exports through the Ceyhan port rose to 500,000 bpd, with Basra crude trucked north into the pipeline system to reach Ceyhan (OilPrice).",
         "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraqs-Oil-Exports-via-Turkey-Surge-to-500000-Bpd.html",
         "observedAt": "2026-11-01",
@@ -780,6 +789,15 @@
     "pipelineIds": [],
     "exitVia": [],
     "evidence": [
+      {
+        "status": "operating",
+        "sourceType": "press",
+        "statement": "Reports that the Stabroek Block is producing more than one million barrels of oil a day, with the Errea Wittu FPSO for the Uaru project joining the Liza Destiny, Liza Unity, Prosperity and ONE GUYANA FPSOs, citing Natural Resources Minister Vickram Bharrat's confirmation on Saturday (HGPTV).",
+        "url": "https://www.hgptv.com/guyanas-offshore-oil-output-passes-one-million-barrels-a-day/",
+        "observedAt": "2026-12-12",
+        "recordedAt": "2026-12-28",
+        "unreviewed": true
+      },
       {
         "status": "operating",
         "sourceType": "operator",
