@@ -1,23 +1,22 @@
 {
-  "recordedAt": "2026-12-29T07:33:42.089Z",
+  "recordedAt": "2026-12-29T17:30:47.443Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 18,
-      "failed": 49,
-      "articles": 259,
+      "requests": 9,
+      "failed": 52,
+      "articles": 1,
       "errors": [
         "fetch failed",
+        "fetch failed",
         "answered 429",
-        "answered 429",
-        "answered 429",
-        "fetch failed"
+        "answered 429"
       ]
     },
     "google-news": {
-      "requests": 57,
+      "requests": 53,
       "failed": 0,
-      "articles": 713,
+      "articles": 738,
       "errors": []
     }
   },
@@ -26,13 +25,13 @@
     "lastOk": "2026-12-29"
   },
   "stories": 16,
-  "candidates": 4,
+  "candidates": 5,
   "usage": {
-    "input": 15455,
-    "output": 1944,
-    "searches": 0
+    "input": 55672,
+    "output": 3761,
+    "searches": 3
   },
-  "estimatedCostUsd": 0.003,
+  "estimatedCostUsd": 0.037,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -41,32 +40,32 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.moneycontrol.com/news/india/indian-seafarer-killed-in-drone-attack-on-ship-carrying-17-indians-in-strait-of-hormuz-14112873.html",
-        "publisher": "Moneycontrol",
-        "quote": "An Indian seafarer died of injuries sustained in a drone attack on a merchant vessel carrying 17 Indian nationals in the Strait of Hormuz on December 28. The vessel was subsequently diverted to Khor Fakkan in the United Arab Emirates (UAE).",
+        "url": "https://themedialine.org/headlines/qatari-lng-tanker-damaged-in-strait-of-hormuz-days-after-doha-accuses-iran-of-earlier-attack/",
+        "publisher": "The Media Line",
+        "quote": "Several unidentified objects struck a Qatari liquefied natural gas (LNG) tanker as it sailed through the Strait of Hormuz",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-28",
-        "eventText": "A drone attack hits the MV Ocean Freedom in the Strait of Hormuz, and an Indian seafarer later dies of his injuries."
+        "eventText": "Unidentified objects strike the Qatari LNG tanker Bu Samra as it transits the Strait of Hormuz, damaging the vessel."
       },
       "headlines": [
-        "- 2026-12-29 · aljazeera.com: Iran war live : Araghchi calls US a threat to global peace ; Hormuz ships hit | US - Israel war on Iran News <https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz>",
-        "- 2026-12-29 · aa.com.tr: Iran Revolutionary Guard Navy says 3 tankers hit sea mines in Strait of Hormuz <https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz/4174120>",
-        "- 2026-12-29 · aa.com.tr: Qatari LNG tanker struck by unidentified object in Strait of Hormuz , crew unharmed <https://aa.com.tr/en/middle-east/qatari-lng-tanker-struck-by-unidentified-objects-in-strait-of-hormuz-crew-unharmed/4174141>",
-        "- 2026-12-29 · britainnews.net: US forces destroy suspected Iranian mine - laying sea drone in Strait of Hormuz ; tanker also reported hit <http://www.britainnews.net/news/279531013/us-forces-destroy-suspected-iranian-mine-laying-sea-drone-in-strait-of-hormuz-tanker-also-reported-hit>",
-        "- 2026-12-29 · i24news.tv: US Destroys Iranian Sea Drone Suspected Of Trying To Lay Mines In The Strait Of Hormuz | LIVE BLOG <https://www.i24news.tv/en/news/international/artc-us-destroys-iranian-sea-drone-suspected-of-trying-to-lay-mines-in-the-strait-of-hormuz-live-blog>",
-        "- 2026-12-29 · iraqsun.com: US forces destroy suspected Iranian mine - laying sea drone in Strait of Hormuz ; tanker also reported hit <http://www.iraqsun.com/news/279531013/us-forces-destroy-suspected-iranian-mine-laying-sea-drone-in-strait-of-hormuz-tanker-also-reported-hit>",
-        "- 2026-12-29 · tribune.com.pk: Iran Revolutionary Guard Navy says 3 tankers hit sea mines in Strait of Hormuz <https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz>",
-        "- 2026-12-29 · trend.az: Iran reports three tankers hit naval mines in Strait of Hormuz <https://www.trend.az/iran/4262440.html>",
-        "- 2026-12-29 · israelnationalnews.com: Iran claims three oil tankers struck naval mines near Strait of Hormuz <https://www.israelnationalnews.com/flashes/701828>",
-        "- 2026-12-29 · investinglive.com: Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record <https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/>",
-        "- 2026-12-29 · garoweonline.com: Brent Climbs Above $91 as Hormuz Vessel Attacks Keep Supply Fears Alive <https://www.garoweonline.com/en/business/markets/brent-climbs-above-91-as-hormuz-vessel-attacks-keep-supply-fears-alive>",
-        "- 2026-12-29 · moneycontrol.com: Indian seafarer killed in drone attack on ship carrying 17 Indians in Strait of Hormuz <https://www.moneycontrol.com/news/india/indian-seafarer-killed-in-drone-attack-on-ship-carrying-17-indians-in-strait-of-hormuz-14112873.html>",
-        "- 2026-12-29 · arabherald.com: US forces destroy suspected Iranian mine - laying sea drone in Strait of Hormuz ; tanker also reported hit <http://www.arabherald.com/news/279531013/us-forces-destroy-suspected-iranian-mine-laying-sea-drone-in-strait-of-hormuz-tanker-also-reported-hit>",
-        "- 2026-12-29 · dunyanews.tv: Oil edges up as Hormuz attacks stoke supply concern <https://dunyanews.tv/en/Business/990721-oil-edges-up-as-hormuz-attacks-stoke-supply-concern>",
-        "- 2026-12-29 · iranherald.com: US forces destroy suspected Iranian mine - laying sea drone in Strait of Hormuz ; tanker also reported hit <http://www.iranherald.com/news/279531013/us-forces-destroy-suspected-iranian-mine-laying-sea-drone-in-strait-of-hormuz-tanker-also-reported-hit>"
+        "- 2026-12-29 · gCaptain: Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+        "- 2026-12-29 · The Media Line: Qatari LNG Tanker Damaged in Strait of Hormuz Days After Doha Accuses Iran of Earlier Attack",
+        "- 2026-12-29 · Middle East Eye: Tanker catches fire after projectile strike in Strait of Hormuz",
+        "- 2026-12-29 · EnergyNow.com: Oil Prices Rebound as Strait of Hormuz Tanker Attacks Renew Global Supply Concerns",
+        "- 2026-12-29 · The Defense Post: South Korea Approves Expanded Naval Mission Near Strait of Hormuz",
+        "- 2026-12-29 · Crude Oil Prices Today | OilPrice.com: Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+        "- 2026-12-29 · CNBC: Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+        "- 2026-12-29 · Reuters: Drone attack kills Indian seafarer in Strait of Hormuz",
+        "- 2026-12-29 · Crude Oil Prices Today | OilPrice.com: Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+        "- 2026-12-29 · Reuters: Tanker attacked off Iraq, another in Hormuz, UKMTO says",
+        "- 2026-12-29 · TRT World: Yearender: How Strait of Hormuz became a global flashpoint and the banner headline of 2026",
+        "- 2026-12-29 · Crude Oil Prices Today | OilPrice.com: Hormuz Tensions Keep Brent Above $90 Into Year-End",
+        "- 2026-12-29 · Briefs Finance: Trump Claims U.S. Control over Hormuz Amid Spate of Tanker Attacks",
+        "- 2026-12-29 · Lloyd's List: The year in crude flows: trends for Hormuz, China and Yanbu",
+        "- 2026-12-29 · Crude Oil Prices Today | OilPrice.com: Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring"
       ]
     },
     {
@@ -77,26 +76,16 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.moneycontrol.com/news/india/indian-seafarer-killed-in-drone-attack-on-ship-carrying-17-indians-in-strait-of-hormuz-14112873.html",
-        "publisher": "Moneycontrol",
-        "quote": "An Indian seafarer died of injuries sustained in a drone attack on a merchant vessel carrying 17 Indian nationals in the Strait of Hormuz on December 28. The vessel was subsequently diverted to Khor Fakkan in the United Arab Emirates (UAE).",
+        "url": "https://themedialine.org/headlines/qatari-lng-tanker-damaged-in-strait-of-hormuz-days-after-doha-accuses-iran-of-earlier-attack/",
+        "publisher": "The Media Line",
+        "quote": "Several unidentified objects struck a Qatari liquefied natural gas (LNG) tanker as it sailed through the Strait of Hormuz",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-28",
-        "eventText": "A drone attack hits the MV Ocean Freedom in the Strait of Hormuz, and an Indian seafarer later dies of his injuries."
+        "eventText": "Unidentified objects strike the Qatari LNG tanker Bu Samra as it transits the Strait of Hormuz, damaging the vessel."
       }
-    },
-    {
-      "ref": "chokepoint/babelm",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-29 · Business Upturn: Houthi Media says 10-plus killed in reported Saudi strike on Yemen's Red sea port of Mocha; Riyadh silent so far",
-        "- 2026-12-28 · Yemen Online: Yemen: Iranian Experts , Houthi Radar Installations Near Bab al-Mandab"
-      ]
     },
     {
       "ref": "refinery/ng-dangote",
@@ -104,17 +93,39 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-29 · THISDAYLIVE: NGX Market Cap Adds N74.9tn on Dangote Refinery Listings",
-        "- 2026-12-28 · Tribune Online: Dangote Refinery bars insiders from trading ahead of 2026 results"
+        "- 2026-12-29 · Crude Oil Prices Today | OilPrice.com: Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
+        "- 2026-12-29 · PrimeXBT: Dangote Refinery Leans More on Nigerian Crude as Imports Slump 47%",
+        "- 2026-12-29 · TOKENPOST: Dangote Refinery Cuts Crude Imports 47% as Domestic Share Rises",
+        "- 2026-12-28 · NewVision.co.ug: World: Nigeria's Dangote refinery begins petrol deliveries"
       ]
     },
     {
-      "ref": "pipeline/nord-stream-2",
+      "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-26 · IntelliNews: Polish President Nawrocki veto blocks collection of Gazprom’s €40mn Nord Stream 2 fine"
+        "- 2026-12-29 · Arise News: At Least 15 Reported Dead In Strike On Yemen’s Red Sea Port Of Mocha",
+        "- 2026-12-29 · 联合早报: Saudi air strikes on Yemeni port city kill at least 28, Houthis say"
+      ]
+    },
+    {
+      "ref": "lng/gem-t100000130594-export",
+      "kind": "story",
+      "outcome": "nothing",
+      "headlines": [
+        "- 2026-12-29 · kalkine.ca: Qatar LNG Expansion and Asian Contract Demand Could Reshape Global Gas Trade",
+        "- 2026-12-29 · scanx.trade: Qatar LNG loading volumes surge ahead of potential Hormuz reopening",
+        "- 2026-12-29 · Arab Times Kuwait News: Three tankers hit by Iranian Mines; Qatar LNG vessel damaged"
+      ]
+    },
+    {
+      "ref": "refinery/us-texas-beaumont",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-29 · NewsBreak: Local News & Alerts: ExxonMobil seeks 90% tax break for Beaumont refinery expansion"
       ]
     }
   ]

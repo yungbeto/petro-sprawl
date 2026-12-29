@@ -1325,7 +1325,7 @@
   },
   "fxstreet.com": {
     "file": null,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-29"
   },
   "galaxytvonline.com": {
     "file": null,
@@ -2987,6 +2987,10 @@
     "file": "favicons/sbs.com.au.png",
     "checkedAt": "2026-11-22"
   },
+  "scanx.trade": {
+    "file": null,
+    "checkedAt": "2026-12-29"
+  },
   "scmp.com": {
     "file": "favicons/scmp.com.png",
     "checkedAt": "2026-11-06"
@@ -3706,6 +3710,10 @@
   "winnipegfreepress.com": {
     "file": "favicons/winnipegfreepress.com.png",
     "checkedAt": "2026-11-10"
+  },
+  "winnmediaskn.com": {
+    "file": null,
+    "checkedAt": "2026-12-29"
   },
   "wionews.com": {
     "file": "favicons/wionews.com.ico",
