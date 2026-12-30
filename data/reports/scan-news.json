@@ -1,13 +1,15 @@
 {
-  "recordedAt": "2026-12-29T23:51:16.599Z",
+  "recordedAt": "2026-12-30T06:59:26.086Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 6,
-      "failed": 53,
-      "articles": 0,
+      "requests": 18,
+      "failed": 50,
+      "articles": 252,
       "errors": [
         "fetch failed",
+        "fetch failed",
+        "answered 429",
         "answered 429",
         "answered 429"
       ]
@@ -15,22 +17,22 @@
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 751,
+      "articles": 753,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-29"
+    "lastOk": "2026-12-30"
   },
   "stories": 19,
-  "candidates": 5,
+  "candidates": 4,
   "usage": {
-    "input": 51279,
-    "output": 3424,
-    "searches": 3
+    "input": 26696,
+    "output": 4168,
+    "searches": 0
   },
-  "estimatedCostUsd": 0.037,
+  "estimatedCostUsd": 0.005,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,32 +41,32 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.dailysabah.com/world/mid-east/iran-says-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz",
-        "publisher": "Daily Sabah",
-        "quote": "An oil tanker caught fire after striking a naval mine in the eastern Strait of Hormuz on Tuesday",
+        "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto/4175143",
+        "publisher": "Anadolu",
+        "quote": "The UK Maritime Trade Operations (UKMTO) center said a tanker was struck by an unidentified projectile while sailing inbound through the Strait of Hormuz on Tuesday.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-29",
-        "eventText": "Iran's navy says an oil tanker caught fire after striking a naval mine in the eastern Strait of Hormuz."
+        "eventText": "UKMTO says a tanker is struck by an unidentified projectile while sailing inbound through the Strait of Hormuz."
       },
       "headlines": [
-        "- 2026-12-29 · Virginia Business: Oil prices steady, though Hormuz tanker attacks revive supply concerns",
-        "- 2026-12-29 · GV Wire: South Korean Parliament Approves Expanded Naval Mission Near Hormuz, Draws Iranian Ire",
-        "- 2026-12-29 · Middle East Eye: Iran warns South Korea over decision to expand naval mission near Hormuz",
-        "- 2026-12-29 · Briefs Finance: Brent Steady at $90 Amid Strait of Hormuz Tensions",
-        "- 2026-12-29 · Anadolu Ajansı: Tanker struck by unknown projectile in Strait of Hormuz: UKMTO",
-        "- 2026-12-29 · Arab News: Tanker hit by projectile during Strait of Hormuz transit, UKMTO says",
-        "- 2026-12-29 · شفق نيوز: Shafaq News..Iran: Mine sets \"violating\" tanker ablaze in Hormuz",
-        "- 2026-12-29 · Al Jazeera: Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-        "- 2026-12-29 · Middle East Eye: Tanker hit by projectile in Strait of Hormuz, UKMTO says",
-        "- 2026-12-29 · WANA News Agency: Iran Warns South Korea over Hormuz Naval Deployment",
-        "- 2026-12-29 · The National: Abdul El-Sayed, Jensen Huang and Strait of Hormuz among most mispronounced names in 2026",
-        "- 2026-12-29 · Daily Sabah: Iran says tanker catches fire after hitting mine in Strait of Hormuz",
-        "- 2026-12-29 · Middle East Eye: Iran’s navy says 'violating' oil tanker struck naval mine while transiting Hormuz",
-        "- 2026-12-29 · Anadolu Ajansı: Iran condemns South Korea’s expansion of naval operations near Strait of Hormuz",
-        "- 2026-12-29 · ClashReport: Iran Warns South Korea Over Naval Expansion Near Hormuz"
+        "- 2026-12-30 · trend.az: RGC reports explosions , fires aboard two oil tankers in Strait of Hormuz <https://www.trend.az/iran/4262798.html>",
+        "- 2026-12-30 · aa.com.tr: Iran Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz <https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz/4175197>",
+        "- 2026-12-30 · channelnewsasia.com: South Korean parliament approves expanded naval mission near Hormuz , draws Iranian ire <https://www.channelnewsasia.com/east-asia/south-korea-approve-expanded-naval-mission-hormuz-6742151>",
+        "- 2026-12-30 · middleeasteye.net: Iran warns South Korea over decision to expand naval mission near Hormuz <https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz>",
+        "- 2026-12-30 · aa.com.tr: Tanker struck by unknown projectile in Strait of Hormuz : UKMTO <https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto/4175143>",
+        "- 2026-12-30 · aa.com.tr: Iran condemns South Korea expansion of naval operations near Strait of Hormuz <https://aa.com.tr/en/middle-east/iran-condemns-south-korea-s-expansion-of-naval-operations-near-strait-of-hormuz/4175150>",
+        "- 2026-12-30 · middleeasteye.net: Tanker hit by projectile in Strait of Hormuz , UKMTO says <https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says>",
+        "- 2026-12-30 · presstv.co.uk: Iran condemns South Korea expanded naval mission near Hormuz as complicity in US aggression <https://www.presstv.co.uk/Detail/2026/12/29/784407/iran-condemns-south-koreas-expanded-naval-mission-near-hormuz-as-complicity-in-us-aggression>",
+        "- 2026-12-30 · arabnews.com: Arab News | Tanker hit by projectile during Strait of Hormuz transit , UKMTO says <https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235>",
+        "- 2026-12-30 · aljazeera.com: Iran warns Seoul over expanding naval operations near Strait of Hormuz <https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz>",
+        "- 2026-12-30 · The Defense Post: Iran Warns South Korea Over Expanded Naval Mission Near Strait of Hormuz",
+        "- 2026-12-30 · TRT World: Iran criticises South Korea for expanding naval deployment near Strait of Hormuz",
+        "- 2026-12-30 · Korea JoongAng Daily: Iran slams Korea's expansion of Cheonghae Unit operations near Strait of Hormuz",
+        "- 2026-12-30 · Tasnim: IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait",
+        "- 2026-12-30 · A News: Iran condemns South Korea’s expansion of naval operations near Strait of Hormuz"
       ]
     },
     {
@@ -75,15 +77,15 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.dailysabah.com/world/mid-east/iran-says-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz",
-        "publisher": "Daily Sabah",
-        "quote": "An oil tanker caught fire after striking a naval mine in the eastern Strait of Hormuz on Tuesday",
+        "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto/4175143",
+        "publisher": "Anadolu",
+        "quote": "The UK Maritime Trade Operations (UKMTO) center said a tanker was struck by an unidentified projectile while sailing inbound through the Strait of Hormuz on Tuesday.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-29",
-        "eventText": "Iran's navy says an oil tanker caught fire after striking a naval mine in the eastern Strait of Hormuz."
+        "eventText": "UKMTO says a tanker is struck by an unidentified projectile while sailing inbound through the Strait of Hormuz."
       }
     },
     {
@@ -92,8 +94,9 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-29 · TheCable: NUPRC: Dangote refinery got 98% of 182m barrels of crude supplied by producers in 2026",
-        "- 2026-12-29 · Nigerian NewsDirect: Dangote Refinery Gets 98% of Nigeria’s Local Crude Supply"
+        "- 2026-12-30 · THISDAYLIVE: Dangote Refinery Signs $60m Products Supply Deal with Democratic Republic of Congo",
+        "- 2026-12-30 · THISDAYLIVE: Stock Market Drops by N4.26tn on Profit-taking in Dangote Refinery",
+        "- 2026-12-30 · New Telegraph: A Year Of Historic Gains, Dangote Refinery Listing And Regulatory Transformation"
       ]
     },
     {
@@ -101,26 +104,20 @@
       "kind": "story",
       "outcome": "nothing",
       "headlines": [
-        "- 2026-12-29 · Yemen Online: Days Separate from a Major Offensive: Bab al-Mandab at the Heart of the Battle",
-        "- 2026-12-29 · StreetInsider: Yemen's Houthis say they attacked energy facilities across Saudi Arabia"
+        "- 2026-12-30 · israelnationalnews.com: Houthis demand evacuation of Saudi Arabia Red Sea ports <https://www.israelnationalnews.com/news/439936>",
+        "- 2026-12-30 · news.az: Could Houthi threats against Saudi ports trigger a new global energy and shipping crisis ? <https://news.az/news/could-houthi-threats-against-saudi-ports-trigger-a-new-global-energy-and-shipping-crisis>",
+        "- 2026-12-30 · geo.tv: Seven Saudi ports under Houthi threat after group claims strikes on energy facilities <https://www.geo.tv/latest/696998-seven-saudi-ports-under-houthi-threat-after-claimed-strikes-on-energy-facilities>",
+        "- 2026-12-30 · jpost.com: Yemen Houthis call for evacuation of all Saudi Red Sea ports <https://www.jpost.com:443/middle-east/article-919755>",
+        "- 2026-12-30 · Israel National News: Houthis demand evacuation of Saudi Arabia's Red Sea ports",
+        "- 2026-12-29 · The Jerusalem Post: Houthi-run organization calls for evacuation of all Saudi ports on Red Sea"
       ]
     },
     {
-      "ref": "refinery/us-texas-beaumont",
+      "ref": "lng/gem-t100000130594-export",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-29 · NewsBreak: Local News & Alerts: ExxonMobil seeks 90% tax break for Beaumont refinery expansion"
-      ]
-    },
-    {
-      "ref": "field/gem-l100000300072",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-29 · Baird Maritime: New Singapore-built FPSO arrives at Petrobras’ Buzios field off Brazil"
+        "- 2026-12-29 · gcaptain.com: Qatar LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens <https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/>"
       ]
     }
   ]
