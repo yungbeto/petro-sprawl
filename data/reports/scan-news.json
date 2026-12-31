@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-31T17:24:34.687Z",
+  "recordedAt": "2026-12-31T23:48:16.340Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -7,15 +7,15 @@
       "failed": 53,
       "articles": 0,
       "errors": [
-        "fetch failed",
-        "fetch failed",
-        "answered 429"
+        "answered 429",
+        "answered 429",
+        "fetch failed"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 781,
+      "articles": 772,
       "errors": []
     }
   },
@@ -23,14 +23,14 @@
     "consecutiveFailures": 0,
     "lastOk": "2026-12-31"
   },
-  "stories": 24,
+  "stories": 23,
   "candidates": 5,
   "usage": {
-    "input": 40661,
-    "output": 5040,
-    "searches": 2
+    "input": 27446,
+    "output": 2498,
+    "searches": 1
   },
-  "estimatedCostUsd": 0.027,
+  "estimatedCostUsd": 0.014,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,32 +39,32 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371",
-        "publisher": "Arab News",
-        "quote": "Since the outbreak of the war on February 28, Iran has restricted maritime traffic through the Strait of Hormuz.",
+        "url": "https://www.presstv.co.uk/Detail/2026/12/31/784552/six-tankers-suffer-explosions-catch-fire-in-strait-of-hormuz",
+        "publisher": "PressTV",
+        "quote": "Six oil tankers have caught fire in separate incidents in the Strait of Hormuz, with the IRGC Navy reporting explosions aboard four vessels involved in illegal oil transfers.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-31",
-        "eventText": "Iran's army says seven tankers caught fire after hitting naval mines in a restricted zone east of the Strait of Hormuz."
+        "eventText": "Iran's IRGC Navy and Navy say six tankers caught fire after explosions or mine strikes in the Strait of Hormuz."
       },
       "headlines": [
-        "- 2026-12-31 · Reuters: Iran says seven tankers caught fire after hitting naval mines in Hormuz",
-        "- 2026-12-31 · Politico: Hormuz attacks boosted the Gulf Coast's importance. Cuba attacks expose its vulnerability.",
-        "- 2026-12-31 · Arab News: Iran says 13 ships hit mines near Hormuz over past two nights",
-        "- 2026-12-31 · Asia Times: US naval escorts alone won’t reopen the Strait of Hormuz",
-        "- 2026-12-31 · Forbes: Hormuz, AI And Power: My 2026 In Ten Numbers",
-        "- 2026-12-31 · Middle East Eye: At least 22 vessels hit in Strait of Hormuz attacks since December began",
-        "- 2026-12-31 · Anadolu Ajansı: At least 22 vessels attacked in Strait of Hormuz in December, maritime security report says",
-        "- 2026-12-31 · The Defense Post: Joint Maritime Information Center Counts 22 Ships Struck in Hormuz in December",
-        "- 2026-12-31 · www.theangryoptimist.org: ☢️ The Hormuz crisis pushes countries to invest in their own solar and nuclear power",
-        "- 2026-12-31 · The New Region: Two oil tankers collide with naval mines in Strait of Hormuz: Iranian army",
-        "- 2026-12-31 · Quantum Commodity Intelligence: Seven tankers hit naval mines in Hormuz overnight, Iran says",
-        "- 2026-12-31 · Arab News: Strait of Hormuz is not just a chokepoint, it is a weapon",
-        "- 2026-12-31 · Anadolu Ajansı: Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026",
-        "- 2026-12-31 · Türkiye Today: US hits Iranian sites near Hormuz almost every other day as Trump weighs war",
-        "- 2026-12-31 · The Lufkin Daily News: Vessels in the Strait of Hormuz"
+        "- 2026-12-31 · The Jerusalem Post: Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate",
+        "- 2026-12-31 · Anadolu Ajansı: Iran’s Revolutionary Guards say 4 tankers caught fire in Strait of Hormuz",
+        "- 2026-12-31 · Robert Bryce | Substack: From Hormuz To COP31 & The Blue Tsunami To BAAJA: The Top Energy Stories of 2026",
+        "- 2026-12-31 · Egyptian Gazette: Iran Guards say four tankers caught fire in Strait of Hormuz",
+        "- 2026-12-31 · WANA News Agency: IRGC Reports Explosions, Fires Aboard Four Tankers in Strait of Hormuz",
+        "- 2026-12-31 · NDTV: Liberia-Flagged Ship Carrying 13 Indians Attacked In Hormuz, 2 Missing",
+        "- 2026-12-31 · شفق نيوز: Shafaq News..IRGC claims four tankers hit Hormuz mines",
+        "- 2026-12-31 · Yahoo: Strait of Hormuz has 'gotten better' in the last few months, expert says",
+        "- 2026-12-31 · Howl.Link: Four oil tankers explode near Strait of Hormuz: IRGC",
+        "- 2026-12-31 · Egyptian Gazette: Blasts heard in Iran’s Qeshm, Bandar Abbas, Isfahan",
+        "- 2026-12-31 · Anadolu Ajansı: Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz",
+        "- 2026-12-31 · PressTV: Six more violating tankers suffer explosions, catch fire in Strait of Hormuz",
+        "- 2026-12-31 · Breakingthenews.net: Explosions heard in Iran, including Qeshm Island",
+        "- 2026-12-31 · The Uttam Hindu: 7 Oil Tankers Catch Fire in Strait of Hormuz, Iran Warns US Against Further Attacks",
+        "- 2026-12-31 · Seoul Economic Daily: Khamenei Approved 'Plan 110' to Close Hormuz if He Was Killed"
       ]
     },
     {
@@ -75,15 +75,15 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371",
-        "publisher": "Arab News",
-        "quote": "Since the outbreak of the war on February 28, Iran has restricted maritime traffic through the Strait of Hormuz.",
+        "url": "https://www.presstv.co.uk/Detail/2026/12/31/784552/six-tankers-suffer-explosions-catch-fire-in-strait-of-hormuz",
+        "publisher": "PressTV",
+        "quote": "Six oil tankers have caught fire in separate incidents in the Strait of Hormuz, with the IRGC Navy reporting explosions aboard four vessels involved in illegal oil transfers.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-31",
-        "eventText": "Iran's army says seven tankers caught fire after hitting naval mines in a restricted zone east of the Strait of Hormuz."
+        "eventText": "Iran's IRGC Navy and Navy say six tankers caught fire after explosions or mine strikes in the Strait of Hormuz."
       }
     },
     {
@@ -92,7 +92,7 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-31 · Daily Nation: The changing face of Lamu: Island’s Sh2trn Dangote refinery turning point"
+        "- 2026-12-31 · Mjengo Hub: Dangote refinery project in Lamu advances with land disputes unresolved"
       ]
     },
     {
@@ -101,44 +101,26 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-31 · Hiiraan Online: Ganacsatada Soomaaliya oo raadinaya marinno cusub oo maraakiibta ah, kaddib xiisadaha Bab al-Mandab",
-        "- 2026-12-30 · Daily Times: Houthis threaten seven Saudi ports amid rising tensions"
+        "- 2026-12-31 · Algemeiner.com: The Houthis Are Turning Saudi Arabia’s Ports Into Weapons of Economic Pressure; Israel Is Next",
+        "- 2026-12-31 · Gulf News: Middle East oil pipelines face rising security threats amid Houthi warnings"
       ]
     },
     {
-      "ref": "lng/gem-t100000130594-export",
-      "kind": "story",
-      "outcome": "unreadable",
-      "detail": "page answered 403",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://energynow.com/2026/11/qatar-lng-exports-hit-post-war-high-despite-rising-insurance-costs/",
-        "publisher": "EnergyNow",
-        "quote": "Qatar is the world’s largest LNG supplier and ships almost all of its production through the Strait of Hormuz.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
-      "headlines": [
-        "- 2026-12-31 · Bloomberg.com: Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
-        "- 2026-12-31 · PRESS Insider: Petronet renews force majeure as Qatar LNG supply remains uncertain",
-        "- 2026-12-31 · KNN India: India's Natural Gas Consumption Seen Recovering As Qatar LNG Supplies Resume",
-        "- 2026-12-31 · Urban Acres: Petronet renews force majeure as Qatar LNG supplies remain uncertain",
-        "- 2026-12-30 · EnergyNow.com: Qatar LNG Exports Hit Post-War High Despite Rising Insurance Costs"
-      ]
-    },
-    {
-      "ref": "pipeline/nord-stream-1",
+      "ref": "refinery/us-texas-beaumont",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-28 · energynews.pro: After Nord Stream, Norway Fears Sabotage",
-        "- 2026-12-28 · Energynews.pro: Croatia Detains Ukrainian Suspect in Nord Stream Sabotage Case"
+        "- 2026-12-31 · GuruFocus: (XOM) Exxon Plans $1.9B Hydrocracker at Beaumont Refinery"
+      ]
+    },
+    {
+      "ref": "pipeline/btc",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-31 · BM.GE: Oil Shipments Through Baku-Tbilisi-Ceyhan Pipeline Decline in November"
       ]
     }
   ]

@@ -123,6 +123,10 @@
     "file": null,
     "checkedAt": "2026-12-21"
   },
+  "algemeiner.com": {
+    "file": "favicons/algemeiner.com.png",
+    "checkedAt": "2026-12-31"
+  },
   "alhurra.com": {
     "file": "favicons/alhurra.com.jpg",
     "checkedAt": "2026-11-16"
@@ -405,7 +409,7 @@
   },
   "bm.ge": {
     "file": null,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-31"
   },
   "bnamericas.com": {
     "file": "favicons/bnamericas.com.png",
@@ -1451,6 +1455,10 @@
     "file": "favicons/gulftoday.ae.png",
     "checkedAt": "2026-11-14"
   },
+  "gurufocus.com": {
+    "file": null,
+    "checkedAt": "2026-12-31"
+  },
   "haaretz.com": {
     "file": "favicons/haaretz.com.ico",
     "checkedAt": "2026-11-07"
@@ -2194,6 +2202,10 @@
   "mississippivalleypublishing.com": {
     "file": "favicons/mississippivalleypublishing.com.png",
     "checkedAt": "2026-11-21"
+  },
+  "mjengohub.co.ke": {
+    "file": "favicons/mjengohub.co.ke.png",
+    "checkedAt": "2026-12-31"
   },
   "mlex.com": {
     "file": null,
@@ -2950,6 +2962,10 @@
   "rivieramm.com": {
     "file": null,
     "checkedAt": "2026-12-16"
+  },
+  "robertbryce.substack.com": {
+    "file": null,
+    "checkedAt": "2026-12-31"
   },
   "rte.ie": {
     "file": "favicons/rte.ie.png",
