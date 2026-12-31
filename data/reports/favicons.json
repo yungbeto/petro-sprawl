@@ -349,7 +349,7 @@
   },
   "benzinga.com": {
     "file": null,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-31"
   },
   "bernamabiz.com": {
     "file": "favicons/bernamabiz.com.png",
@@ -370,6 +370,10 @@
   "bioengineer.org": {
     "file": "favicons/bioengineer.org.png",
     "checkedAt": "2026-11-26"
+  },
+  "biomassmagazine.com": {
+    "file": "favicons/biomassmagazine.com.ico",
+    "checkedAt": "2026-12-31"
   },
   "birrmetrics.com": {
     "file": "favicons/birrmetrics.com.jpg",
@@ -537,7 +541,7 @@
   },
   "caspianpost.com": {
     "file": null,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-31"
   },
   "cbn.com": {
     "file": "favicons/cbn.com.png",
@@ -1251,6 +1255,10 @@
     "file": "favicons/firstpost.com.ico",
     "checkedAt": "2026-11-09"
   },
+  "foot-africa.com": {
+    "file": null,
+    "checkedAt": "2026-12-31"
+  },
   "forbes.com": {
     "file": "favicons/forbes.com.ico",
     "checkedAt": "2026-11-10"
@@ -1870,6 +1878,10 @@
   "kitco.com": {
     "file": "favicons/kitco.com.png",
     "checkedAt": "2026-11-20"
+  },
+  "knnindia.co.in": {
+    "file": null,
+    "checkedAt": "2026-12-31"
   },
   "koha.net": {
     "file": null,
@@ -2763,6 +2775,10 @@
     "file": null,
     "checkedAt": "2026-11-16"
   },
+  "politico.com": {
+    "file": null,
+    "checkedAt": "2026-12-31"
+  },
   "polymerupdate.com": {
     "file": "favicons/polymerupdate.com.png",
     "checkedAt": "2026-12-28"
@@ -3210,6 +3226,10 @@
   "the-star.co.ke": {
     "file": "favicons/the-star.co.ke.ico",
     "checkedAt": "2026-11-09"
+  },
+  "theangryoptimist.org": {
+    "file": "favicons/theangryoptimist.org.png",
+    "checkedAt": "2026-12-31"
   },
   "theannapurnaexpress.com": {
     "file": "favicons/theannapurnaexpress.com.png",
