@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-30T23:49:42.771Z",
+  "recordedAt": "2026-12-31T06:49:35.532Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -15,22 +15,22 @@
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 764,
+      "articles": 765,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-30"
+    "lastOk": "2026-12-31"
   },
   "stories": 20,
-  "candidates": 6,
+  "candidates": 4,
   "usage": {
-    "input": 54506,
-    "output": 4125,
+    "input": 66159,
+    "output": 3997,
     "searches": 3
   },
-  "estimatedCostUsd": 0.038,
+  "estimatedCostUsd": 0.039,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,9 +39,9 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
-        "publisher": "The Defense Post",
-        "quote": "four tankers struck naval mines and caught fire east of the Strait of Hormuz overnight",
+        "url": "https://wanaen.com/sixth-tanker-catches-fire-east-of-strait-of-hormuz/",
+        "publisher": "WANA",
+        "quote": "caught fire east of the Strait of Hormuz after hitting a naval mine",
         "cause": "",
         "startedAt": "",
         "summary": "",
@@ -50,21 +50,21 @@
         "eventText": ""
       },
       "headlines": [
-        "- 2026-12-30 · Al Jazeera: Why Iran has warned South Korea over naval operations near Hormuz",
-        "- 2026-12-30 · U.S. Energy Information Administration (EIA) (.gov): Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
-        "- 2026-12-30 · Crude Oil Prices Today | OilPrice.com: Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-        "- 2026-12-30 · The Hill: Strike near Strait of Hormuz leaves vessel on fire",
-        "- 2026-12-30 · Anadolu Ajansı: Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy",
-        "- 2026-12-30 · Tasnim: Iran in Full Control of Hormuz Strait: Army General",
-        "- 2026-12-30 · Al-Monitor: US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review",
-        "- 2026-12-30 · The Defense Post: Drone Attack Kills Indian Sailor on Cargo Ship in Strait of Hormuz, India Says",
-        "- 2026-12-30 · The New Arab: Cuba rejects US drone claims; Iran reports Hormuz tanker attacks",
-        "- 2026-12-30 · شفق نيوز: Shafaq News..IRGC reports fire on oil tanker east of Hormuz",
-        "- 2026-12-30 · WWD: Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026",
-        "- 2026-12-30 · TheStreet: Oil prices rise as trouble returns to the Strait of Hormuz",
-        "- 2026-12-30 · WANA News Agency: Jafari: Public Support and Hormuz Are Key to Iran’s Deterrence",
-        "- 2026-12-30 · Anadolu Ajansı: 5 oil tankers catch fire in Strait of Hormuz: Iranian media",
-        "- 2026-12-30 · The Defense Post: Iran’s Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More"
+        "- 2026-12-31 · The New York Times: Opinion | Why the Strait of Hormuz Never Crashed the Global Economy",
+        "- 2026-12-31 · Al Majalla: From Hormuz to Huang: the global economy in 2026",
+        "- 2026-12-31 · Mehr News Agency: Yet another oil tanker hits mine in Strait of Hormuz",
+        "- 2026-12-31 · NewsCord: Iranian Navy Reports Sixth Tanker Hit Mine, Caught Fire East Of Hormuz: how 13 outlets framed it",
+        "- 2026-12-31 · Tasnim: Fifth Tanker Catches Fire in Strait of Hormuz: Iran’s Navy",
+        "- 2026-12-31 · 巴士的報: Iran says 6 \"violating\" oil tankers ablaze in Hormuz Strait",
+        "- 2026-12-31 · Investing.com: Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
+        "- 2026-12-31 · WANA News Agency: Seven Oil Tankers Catch Fire After Striking Naval Mines in Strait of Hormuz",
+        "- 2026-12-31 · AzerNews: Hormuz, Ukraine and India's demand put $100 oil back on the table",
+        "- 2026-12-31 · Arab News: Iran: Fire breaks out in 7 tankers after colliding with naval mines in the Strait of Hormuz",
+        "- 2026-12-31 · Breakingthenews.net: Iran: Seven oil tankers hit mines and caught fire in Hormuz",
+        "- 2026-12-31 · The Indian Express: Trump weighs fresh major strikes on Iran amid tensions in Strait of Hormuz",
+        "- 2026-12-31 · Breakingthenews.net: US says air assets helped protect over 4,500 ships in Hormuz",
+        "- 2026-12-31 · The Express Tribune: Iran says seven tankers caught fire after hitting naval mines in Strait of Hormuz",
+        "- 2026-12-31 · Mid-Day: Four oil tankers catch fire near Strait of Hormuz, claims Iran"
       ]
     },
     {
@@ -73,64 +73,28 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-30 · Peoples Gazette Nigeria: Dangote Refinery received 179 million barrels of crude oil in 2026, says NUPRC",
-        "- 2026-12-30 · Businessfront: Dangote Refinery could offer investors $10 billion stake under FG’s proposed 20% free float rule",
-        "- 2026-12-30 · MarketForces Africa: Equities Investors Lose N362bn As Dangote Refinery, NGX Group Dip",
-        "- 2026-12-30 · Dabafinance: Dangote Refinery to Pay ₦16 Per Share Interim Dividend January 29",
-        "- 2026-12-30 · ThePointNG: Dangote refinery takes 98% of Nigeria’s 182.5m barrels domestic crude supply – NUPRC",
-        "- 2026-12-30 · LEADERSHIP Newspapers: Dangote Refinery Cuts Crude Imports By 47%, Raises Local Supply To 91%",
-        "- 2026-12-30 · Head Topics: Dangote Refinery Crude Imports Drop as Domestic Reliance Grows"
+        "- 2026-12-31 · THISDAYLIVE: Stock Market Drops by N362.5bn on Profit-taking in Dangote Refinery",
+        "- 2026-12-30 · LEADERSHIP Newspapers: Dangote Refinery Ships Over 410,000bpd Of Petrol Across Africa In November",
+        "- 2026-12-29 · PrimeXBT: Dangote Refinery Leans More on Nigerian Crude as Imports Slump 47%"
       ]
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "quote not found on the page",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "babelm-2026-houthi-attacks",
-        "url": "https://www.energyintel.com/000001a2-c740-d6b6-a3eb-ef7c07c70000",
-        "publisher": "Energy Intelligence",
-        "quote": "Saudi crude flows through the Bab al-Mandeb strait have nearly tripled since October.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "2026-12-30",
-        "eventText": "Houthis demand evacuation of seven Saudi Red Sea ports as a tanker is struck at Jizan."
-      },
+      "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-30 · Energy Intelligence: Houthis Threaten Saudi Red Sea Ports as Tanker Hit",
-        "- 2026-12-29 · Yemen Online: Yemen: Gov’t Forces Launch Operation to Recapture Bab al-Mandab",
-        "- 2026-12-29 · Internazionale: Yemen’s Houthis say they attacked energy facilities across Saudi Arabia"
+        "- 2026-12-28 · BeInCrypto: Brent Crude Oil Price Could Surge to $100 After Iran’s Red Sea Attack"
       ]
     },
     {
       "ref": "pipeline/nord-stream-1",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-28 · Energynews.pro: Nord Stream, a vital source for Germany"
-      ]
-    },
-    {
-      "ref": "refinery/us-texas-beaumont",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-29 · BIC Magazine: ExxonMobil advances proposed Beaumont refinery expansion through Jefferson County review"
-      ]
-    },
-    {
-      "ref": "chokepoint/malacca",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2026-12-30 · CNA: CNA938 Rewind - What happens if ships have to pay to pass through the Malacca Strait?"
+        "- 2026-12-28 · Energynews.pro: Nord Stream: Russia summons three European ambassadors",
+        "- 2026-12-28 · energynews.pro: Nord Stream 1 closes for maintenance",
+        "- 2026-12-28 · energynews.pro: Nord Stream: Sweden refuses to give Moscow access to its investigation"
       ]
     }
   ]
