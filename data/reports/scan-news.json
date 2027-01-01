@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-31T23:48:16.340Z",
+  "recordedAt": "2027-01-01T07:18:19.771Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -13,24 +13,26 @@
       ]
     },
     "google-news": {
-      "requests": 53,
-      "failed": 0,
-      "articles": 772,
-      "errors": []
+      "requests": 55,
+      "failed": 1,
+      "articles": 766,
+      "errors": [
+        "answered 429"
+      ]
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2026-12-31"
+    "lastOk": "2027-01-01"
   },
-  "stories": 23,
-  "candidates": 5,
+  "stories": 20,
+  "candidates": 6,
   "usage": {
-    "input": 27446,
-    "output": 2498,
-    "searches": 1
+    "input": 154545,
+    "output": 7887,
+    "searches": 10
   },
-  "estimatedCostUsd": 0.014,
+  "estimatedCostUsd": 0.119,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,32 +41,32 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.presstv.co.uk/Detail/2026/12/31/784552/six-tankers-suffer-explosions-catch-fire-in-strait-of-hormuz",
-        "publisher": "PressTV",
-        "quote": "Six oil tankers have caught fire in separate incidents in the Strait of Hormuz, with the IRGC Navy reporting explosions aboard four vessels involved in illegal oil transfers.",
+        "url": "https://madhyamamonline.com/world/attack-on-oil-tanker-in-strait-of-hormuz-2-indians-missing-1587200",
+        "publisher": "Madhyamam",
+        "quote": "A Liberia-flagged oil tanker carrying 13 Indian seafarers was struck by a projectile while sailing through the Strait of Hormuz",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-31",
-        "eventText": "Iran's IRGC Navy and Navy say six tankers caught fire after explosions or mine strikes in the Strait of Hormuz."
+        "eventText": "Projectile strikes Liberia-flagged tanker MT Al Faya in the Strait of Hormuz, leaving three crew members missing."
       },
       "headlines": [
-        "- 2026-12-31 · The Jerusalem Post: Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate",
-        "- 2026-12-31 · Anadolu Ajansı: Iran’s Revolutionary Guards say 4 tankers caught fire in Strait of Hormuz",
-        "- 2026-12-31 · Robert Bryce | Substack: From Hormuz To COP31 & The Blue Tsunami To BAAJA: The Top Energy Stories of 2026",
-        "- 2026-12-31 · Egyptian Gazette: Iran Guards say four tankers caught fire in Strait of Hormuz",
-        "- 2026-12-31 · WANA News Agency: IRGC Reports Explosions, Fires Aboard Four Tankers in Strait of Hormuz",
-        "- 2026-12-31 · NDTV: Liberia-Flagged Ship Carrying 13 Indians Attacked In Hormuz, 2 Missing",
-        "- 2026-12-31 · شفق نيوز: Shafaq News..IRGC claims four tankers hit Hormuz mines",
-        "- 2026-12-31 · Yahoo: Strait of Hormuz has 'gotten better' in the last few months, expert says",
-        "- 2026-12-31 · Howl.Link: Four oil tankers explode near Strait of Hormuz: IRGC",
-        "- 2026-12-31 · Egyptian Gazette: Blasts heard in Iran’s Qeshm, Bandar Abbas, Isfahan",
-        "- 2026-12-31 · Anadolu Ajansı: Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz",
-        "- 2026-12-31 · PressTV: Six more violating tankers suffer explosions, catch fire in Strait of Hormuz",
-        "- 2026-12-31 · Breakingthenews.net: Explosions heard in Iran, including Qeshm Island",
-        "- 2026-12-31 · The Uttam Hindu: 7 Oil Tankers Catch Fire in Strait of Hormuz, Iran Warns US Against Further Attacks",
-        "- 2026-12-31 · Seoul Economic Daily: Khamenei Approved 'Plan 110' to Close Hormuz if He Was Killed"
+        "- 2027-01-01 · The Economist: Iran fails to plug the Strait of Hormuz",
+        "- 2027-01-01 · Tasnim: Six Tankers Catch Fire in Strait of Hormuz, Iran Naval Forces Say",
+        "- 2027-01-01 · Madhyamam: Attack on oil tanker in Strait of Hormuz: 2 Indians missing",
+        "- 2027-01-01 · The Indian Express: Two Indian seafarers missing after oil tanker attacked near Strait of Hormuz",
+        "- 2027-01-01 · Anadolu Ajansı: 2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz",
+        "- 2027-01-01 · Gujarat Samachar: Major Attack on Oil Tanker in Strait of Hormuz: Two Indian Sailors Missing After Liberia-Flagged Vessel Is Hit",
+        "- 2027-01-01 · International Business Times Australia: Strait of Hormuz Latest: Iran Says 7 More Tankers Burned as Trump Weighs New Strikes and Oil Jumps Over 5%",
+        "- 2027-01-01 · Rediff.com: Two Indian seafarers missing after oil tanker attacked in Hormuz",
+        "- 2027-01-01 · Firstpost: Iran says it is ready for war as Trump weighs fresh strikes, Hormuz shipping faces mounting danger",
+        "- 2027-01-01 · ThePrint: Hormuz crisis boosted IMEC & West Asia’s new trade routes. Real test will be in peacetime",
+        "- 2027-01-01 · National Herald: Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+        "- 2027-01-01 · WION: Two Indians missing after vessel struck by projectile in Straight of Hormuz – What we know",
+        "- 2027-01-01 · The Express Tribune: 2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz",
+        "- 2027-01-01 · India Today: Liberia-flagged tanker carrying 13 Indians attacked in Strait of Hormuz, 2 missing",
+        "- 2027-01-01 · Gulf News: Tanker reports explosion off Oman as UK issues maritime warning near Strait of Hormuz"
       ]
     },
     {
@@ -75,15 +77,15 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.presstv.co.uk/Detail/2026/12/31/784552/six-tankers-suffer-explosions-catch-fire-in-strait-of-hormuz",
-        "publisher": "PressTV",
-        "quote": "Six oil tankers have caught fire in separate incidents in the Strait of Hormuz, with the IRGC Navy reporting explosions aboard four vessels involved in illegal oil transfers.",
+        "url": "https://madhyamamonline.com/world/attack-on-oil-tanker-in-strait-of-hormuz-2-indians-missing-1587200",
+        "publisher": "Madhyamam",
+        "quote": "A Liberia-flagged oil tanker carrying 13 Indian seafarers was struck by a projectile while sailing through the Strait of Hormuz",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
         "eventAt": "2026-12-31",
-        "eventText": "Iran's IRGC Navy and Navy say six tankers caught fire after explosions or mine strikes in the Strait of Hormuz."
+        "eventText": "Projectile strikes Liberia-flagged tanker MT Al Faya in the Strait of Hormuz, leaving three crew members missing."
       }
     },
     {
@@ -92,36 +94,89 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-31 · Mjengo Hub: Dangote refinery project in Lamu advances with land disputes unresolved"
+        "- 2026-12-31 · Dabafinance: Dangote Refinery to Pay ₦16 Per Share Interim Dividend January 29"
       ]
     },
     {
       "ref": "chokepoint/babelm",
       "kind": "story",
       "outcome": "nothing",
-      "detail": "headlines only",
       "headlines": [
-        "- 2026-12-31 · Algemeiner.com: The Houthis Are Turning Saudi Arabia’s Ports Into Weapons of Economic Pressure; Israel Is Next",
-        "- 2026-12-31 · Gulf News: Middle East oil pipelines face rising security threats amid Houthi warnings"
+        "- 2026-12-31 · Bhaskar English: Houthi rebels attack Saudi Arabia's oil refinery: One Nepali Killed; 19 killed in retaliatory strikes on 50...",
+        "- 2026-12-31 · EnergyNow.com: Western Powers Were Unable to Secure Shipping in the Red Sea. Hormuz Will Be Harder",
+        "- 2026-12-31 · energynews.pro: Houthis claim strike on oil tanker at Aramco's Jazan site",
+        "- 2026-12-30 · Dunya News: Yemen's Houthis say they attacked energy facilities across Saudi Arabia"
       ]
     },
     {
-      "ref": "refinery/us-texas-beaumont",
+      "ref": "lng/gem-t100000130594-export",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-31 · GuruFocus: (XOM) Exxon Plans $1.9B Hydrocracker at Beaumont Refinery"
+        "- 2027-01-01 · CNBC TV18: Qatar LNG uncertainty: Petronet manages volumes, GAIL remains key beneficiary, says Equirus"
       ]
     },
     {
-      "ref": "pipeline/btc",
+      "ref": "chokepoint/malacca",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-31 · BM.GE: Oil Shipments Through Baku-Tbilisi-Ceyhan Pipeline Decline in November"
+        "- 2026-12-31 · DVIDS: USS Boxer Transits the Strait of Malacca [Image 3 of 11]"
       ]
+    },
+    {
+      "ref": "refinery/ca-saint-john",
+      "kind": "story",
+      "outcome": "nothing",
+      "detail": "headlines only",
+      "headlines": [
+        "- 2026-12-31 · EnergyNow: IRVING OIL INVESTS $235 Million in its Saint John Refinery – Canada’s Largest"
+      ]
+    },
+    {
+      "ref": "terminal/ras-tanura",
+      "kind": "end check",
+      "outcome": "nothing"
+    },
+    {
+      "ref": "lng/gem-t100000130594-export",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset; page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-north-2026-war",
+        "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+        "publisher": "Euronews",
+        "quote": "A full recovery will take years, however, as two of Ras Laffan’s 14 production units remain out of service after being damaged in March.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "2026-12-14",
+        "eventText": "Satellite data shows at least 11 of the 12 operable Ras Laffan trains running again, while the two damaged trains remain offline."
+      }
+    },
+    {
+      "ref": "lng/gem-t100000130598-export",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset; page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "ras-laffan-south-2026-war",
+        "url": "https://uk.finance.yahoo.com/news/qatar-appears-restart-nearly-undamaged-093020433.html",
+        "publisher": "Yahoo Finance",
+        "quote": "A full recovery will take years, however, as two of Ras Laffan's 14 production units remain out of service after being damaged in March.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     }
   ]
 }

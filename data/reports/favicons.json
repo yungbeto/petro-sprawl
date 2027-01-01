@@ -891,6 +891,10 @@
     "file": "favicons/dunyanews.tv.png",
     "checkedAt": "2026-12-22"
   },
+  "dvidshub.net": {
+    "file": "favicons/dvidshub.net.ico",
+    "checkedAt": "2027-01-01"
+  },
   "dw.com": {
     "file": "favicons/dw.com.png",
     "checkedAt": "2026-12-06"
@@ -922,6 +926,10 @@
   "economictimes.indiatimes.com": {
     "file": "favicons/economictimes.indiatimes.com.ico",
     "checkedAt": "2026-11-07"
+  },
+  "economist.com": {
+    "file": "favicons/economist.com.ico",
+    "checkedAt": "2027-01-01"
   },
   "econotimes.com": {
     "file": null,
