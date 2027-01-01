@@ -627,6 +627,10 @@
     "file": "favicons/citizensvoice.com.png",
     "checkedAt": "2026-12-05"
   },
+  "cityairnews.com": {
+    "file": "favicons/cityairnews.com.jpg",
+    "checkedAt": "2027-01-01"
+  },
   "clashreport.com": {
     "file": "favicons/clashreport.com.png",
     "checkedAt": "2026-12-21"
@@ -1547,6 +1551,10 @@
     "file": "favicons/i24news.tv.png",
     "checkedAt": "2026-11-08"
   },
+  "ibtimes.co.uk": {
+    "file": "favicons/ibtimes.co.uk.png",
+    "checkedAt": "2027-01-01"
+  },
   "ibtimes.com": {
     "file": "favicons/ibtimes.com.png",
     "checkedAt": "2026-12-10"
@@ -1786,6 +1794,10 @@
   "irregularwarfare.org": {
     "file": "favicons/irregularwarfare.org.png",
     "checkedAt": "2026-11-16"
+  },
+  "islamicinvitationturkey.com": {
+    "file": "favicons/islamicinvitationturkey.com.webp",
+    "checkedAt": "2027-01-01"
   },
   "islamtimes.com": {
     "file": "favicons/islamtimes.com.ico",
@@ -2399,6 +2411,10 @@
     "file": "favicons/newarab.com.ico",
     "checkedAt": "2026-11-08"
   },
+  "newdelhitimes.com": {
+    "file": "favicons/newdelhitimes.com.png",
+    "checkedAt": "2027-01-01"
+  },
   "newindianexpress.com": {
     "file": "favicons/newindianexpress.com.ico",
     "checkedAt": "2026-12-11"
@@ -2799,6 +2815,10 @@
     "file": null,
     "checkedAt": "2026-12-31"
   },
+  "politicstoday.org": {
+    "file": "favicons/politicstoday.org.ico",
+    "checkedAt": "2027-01-01"
+  },
   "polymerupdate.com": {
     "file": "favicons/polymerupdate.com.png",
     "checkedAt": "2026-12-28"
@@ -2842,6 +2862,10 @@
   "projectsmonitor.com": {
     "file": null,
     "checkedAt": "2026-12-09"
+  },
+  "prokerala.com": {
+    "file": "favicons/prokerala.com.png",
+    "checkedAt": "2027-01-01"
   },
   "proshare.co": {
     "file": null,
@@ -3170,6 +3194,10 @@
   "sunsirs.com": {
     "file": null,
     "checkedAt": "2026-12-09"
+  },
+  "surinametimes.com": {
+    "file": "favicons/surinametimes.com.png",
+    "checkedAt": "2027-01-01"
   },
   "sustainabilitymag.com": {
     "file": null,
@@ -3850,6 +3878,10 @@
   "yemenonline.info": {
     "file": "favicons/yemenonline.info.png",
     "checkedAt": "2026-11-07"
+  },
+  "yeniasya.com": {
+    "file": "favicons/yeniasya.com.png",
+    "checkedAt": "2027-01-01"
   },
   "ynetnews.com": {
     "file": "favicons/ynetnews.com.ico",
