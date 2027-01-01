@@ -1,23 +1,21 @@
 {
-  "recordedAt": "2027-01-01T17:44:03.703Z",
+  "recordedAt": "2027-01-01T23:56:14.872Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
-      "requests": 14,
-      "failed": 50,
-      "articles": 256,
+      "requests": 6,
+      "failed": 53,
+      "articles": 0,
       "errors": [
-        "fetch failed",
         "answered 429",
-        "fetch failed",
-        "fetch failed",
-        "fetch failed"
+        "answered 429",
+        "answered 429"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 760,
+      "articles": 749,
       "errors": []
     }
   },
@@ -25,14 +23,14 @@
     "consecutiveFailures": 0,
     "lastOk": "2027-01-01"
   },
-  "stories": 21,
-  "candidates": 4,
+  "stories": 20,
+  "candidates": 3,
   "usage": {
-    "input": 31438,
-    "output": 2842,
-    "searches": 1
+    "input": 47786,
+    "output": 4547,
+    "searches": 2
   },
-  "estimatedCostUsd": 0.015,
+  "estimatedCostUsd": 0.027,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -41,64 +39,45 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.islamicinvitationturkey.com/iranian-navy-says-two-oil-tankers-hit-mines-east/",
-        "publisher": "Islamic Invitation Turkey",
-        "quote": "Iran’s Navy said two oil tankers caught fire early today after striking naval mines in a restricted area east of the Strait of Hormuz. The Navy said the tankers had entered the area with their identification systems switched off and without the required coordination with Iran’s armed forces.",
+        "url": "https://www.yahoo.com/news/us/articles/us-forces-iranian-sea-drone-011545312.html",
+        "publisher": "Yahoo",
+        "quote": "Monday's strike is the latest in a series of U.S. military operations targeting Iranian threats to commercial shipping through the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2027-01-01",
-        "eventText": "Iran's Navy says two oil tankers struck naval mines in a restricted area east of the Strait of Hormuz and caught fire."
+        "eventAt": "2026-12-28",
+        "eventText": "US forces destroy an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz."
       },
       "headlines": [
-        "- 2027-01-01 · surinametimes.com: Iran says 13 ships hit mines near Hormuz over past two nights <https://www.surinametimes.com/artikel/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights>",
-        "- 2027-01-01 · article.wn.com: Strait of Hormuz traffic remains 81 % below pre - war levels amid war , blockades in 2026 <https://article.wn.com/view/2027/01/01/Strait_of_Hormuz_traffic_remains_81_below_prewar_levels_amid/>",
-        "- 2027-01-01 · gulfnews.com: Strait of Hormuz Shipping Traffic Drops 75 % Amid Ongoing Maritime Security Concerns <https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656>",
-        "- 2027-01-01 · newdelhitimes.com: Two Indian sailors missing as tanker is hit near Hormuz <https://www.newdelhitimes.com/two-indian-sailors-missing-mt-al-faya-tanker-strait-of-hormuz/>",
-        "- 2027-01-01 · newdelhitimes.com: Development Road : Iraq route to Europe begins at Hormuz <https://www.newdelhitimes.com/iraq-turkey-development-road-hormuz-india/>",
-        "- 2027-01-01 · arabnews.com: Arab News | Two more Indian crew members missing after tanker struck near Strait of Hormuz <https://www.arabnews.com/world/two-more-indian-crew-members-missing-after-tanker-struck-near-strait-of-hormuz-3018493>",
-        "- 2027-01-01 · thenationalnews.com: Indian consulate in Dubai monitoring as search continues for sailors after tanker attack in Strait of Hormuz <https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/>",
-        "- 2027-01-01 · avenuemail.in: Two Indians Missing After Tanker Attack in Hormuz Strait <https://avenuemail.in/two-indians-missing-after-tanker-attack-in-hormuz-strait/>",
-        "- 2027-01-01 · islamicinvitationturkey.com: Iranian Navy Says Two Oil Tankers Hit Mines East of Hormuz - Islamic Invitation Turkey <https://www.islamicinvitationturkey.com/iranian-navy-says-two-oil-tankers-hit-mines-east/>",
-        "- 2027-01-01 · prokerala.com: Iran Army , IRGC say four violating oil tankers caught fire in Hormuz Strait <https://www.prokerala.com/news/articles/a1856198.html>",
-        "- 2027-01-01 · qatar-tribune.com: Two Indian seafarers reported missing after Liberian - flagged tanker attacked near Strait of Hormuz <https://www.qatar-tribune.com/article/272417/latest-news/two-indian-seafarers-reported-missing-after-liberian-flagged-tanker-attacked-near-strait-of-hormuz>",
-        "- 2027-01-01 · moneycontrol.com: Matter of deep concern : India condemns attack on oil tanker near Strait of Hormuz <https://www.moneycontrol.com/news/india/matter-of-deep-concern-mea-condemns-attack-on-oil-tanker-near-strait-of-hormuz-14115059.html>",
-        "- 2027-01-01 · yeniasya.com: Iranian army : 2 tankers hit mines east of Hormuz <https://www.yeniasya.com/en/world/iranian-army-2-tankers-hit-mines-east-of-hormuz_730715>",
-        "- 2027-01-01 · yeniasya.com: Iran : 2 tankers catch fire after hitting mines in Strait of Hormuz <https://www.yeniasya.com/en/world/iran-2-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz_730751>",
-        "- 2027-01-01 · english.news.cn: Iran Army , IRGC say 4 violating oil tankers caught fire in Hormuz Strait - Xinhua <https://english.news.cn/20270101/0332be9c16144142898a5271e870d186/c.html>"
+        "- 2027-01-01 · WANA News Agency: The Strait of Hormuz in the final days of 2026",
+        "- 2027-01-01 · Tehran Times: The other front: Why the Caucasus matters as much as Hormuz to Iran",
+        "- 2027-01-01 · Yahoo: US obliterates suspected mine-laying Iranian drone in Strait of Hormuz as Trump weighs new strikes",
+        "- 2027-01-01 · The Times of India: Hormuz crisis turns Indian ports into transshipment hubs",
+        "- 2027-01-01 · Foreign Policy Journal: More Cargo Flows Past Cuba Than Through Hormuz, And Washington's Strikes Just Put That On Wall Street's Radar",
+        "- 2027-01-01 · Yakın Doğu Haber: The New Year begins with tanker explosions in the Strait of Hormuz · Near East News",
+        "- 2027-01-01 · India Weekly: Two Indian seafarers missing after oil tanker attack in Strait of Hormuz",
+        "- 2026-12-30 · Nasdaq: Top Stories Revisited: UAE Boosts Oil Output, Hormuz Crisis Drags On"
       ]
     },
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
       "outcome": "review",
-      "detail": "event 2027-01-01",
+      "detail": "event 2026-12-28",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.islamicinvitationturkey.com/iranian-navy-says-two-oil-tankers-hit-mines-east/",
-        "publisher": "Islamic Invitation Turkey",
-        "quote": "Iran’s Navy said two oil tankers caught fire early today after striking naval mines in a restricted area east of the Strait of Hormuz. The Navy said the tankers had entered the area with their identification systems switched off and without the required coordination with Iran’s armed forces.",
+        "url": "https://www.yahoo.com/news/us/articles/us-forces-iranian-sea-drone-011545312.html",
+        "publisher": "Yahoo",
+        "quote": "Monday's strike is the latest in a series of U.S. military operations targeting Iranian threats to commercial shipping through the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2027-01-01",
-        "eventText": "Iran's Navy says two oil tankers struck naval mines in a restricted area east of the Strait of Hormuz and caught fire."
+        "eventAt": "2026-12-28",
+        "eventText": "US forces destroy an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz."
       }
-    },
-    {
-      "ref": "refinery/ng-dangote",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2027-01-01 · Legit.ng: Lady Working at Dangote Refinery Named Employee of the Year, Displays Award She Won",
-        "- 2027-01-01 · Arise News: Dangote Refinery Urges FG To Restrict Petrol Imports Where Local Supply Meets Demand",
-        "- 2027-01-01 · theradar.ng: Dangote refinery jobs 2027: open roles and closing dates",
-        "- 2026-12-29 · Frontier Africa Reports: Dangote Refinery Increasingly Relies on Domestic Nigerian Crude"
-      ]
     },
     {
       "ref": "chokepoint/babelm",
@@ -106,31 +85,16 @@
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2027-01-01 · International Business Times: Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline.",
-        "- 2026-12-30 · Shipping Telegraph: ‘Free of charge’: Yemen’s HOCC denies imposing tolls on Bab al-Mandab transit"
+        "- 2026-12-30 · Defence24.com: A tanker hit near a Saudi refinery. Tensions are rising in the Red Sea"
       ]
     },
     {
-      "ref": "lng/gem-t100000130594-export",
+      "ref": "pipeline/turkstream",
       "kind": "story",
-      "outcome": "rejected",
-      "detail": "quote not found on the page; page has no publication date",
-      "draft": {
-        "action": "add_source",
-        "disruptionId": "ras-laffan-north-2026-war",
-        "url": "https://knnindia.co.in/news/newsdetails/sectors/energy/indias-natural-gas-consumption-seen-recovering-as-qatar-lng-supplies-resume",
-        "publisher": "KNN",
-        "quote": "By mid-December, 11 of the 12 undamaged LNG processing trains at Qatar's Ras Laffan facility were operational. Two Qatari LNG trains, representing 17 per cent of capacity, are expected to remain offline until 2029.",
-        "cause": "",
-        "startedAt": "",
-        "summary": "",
-        "endedAt": "",
-        "eventAt": "",
-        "eventText": ""
-      },
+      "outcome": "nothing",
+      "detail": "headlines only",
       "headlines": [
-        "- 2027-01-01 · Mereja: Qatar LNG Buyer Enters 2027 Without Word on January Gas Supplies",
-        "- 2026-12-31 · KNN India: India's Natural Gas Consumption Seen Recovering As Qatar LNG Supplies Resume"
+        "- 2027-01-01 · IntelliNews: Russia’s TurkStream gas exports to Europe hold flat at 18.1bn cubic metres in 2026 ahead of EU ban"
       ]
     }
   ]
