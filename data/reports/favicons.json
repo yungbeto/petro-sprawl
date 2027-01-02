@@ -535,6 +535,10 @@
     "file": "favicons/businessworld.in.webp",
     "checkedAt": "2026-11-07"
   },
+  "buttondown.com": {
+    "file": "favicons/buttondown.com.png",
+    "checkedAt": "2027-01-02"
+  },
   "ca.finance.yahoo.com": {
     "file": "favicons/ca.finance.yahoo.com.png",
     "checkedAt": "2026-11-06"
@@ -1134,6 +1138,10 @@
   "english.anf-news.com": {
     "file": "favicons/english.anf-news.com.png",
     "checkedAt": "2026-11-17"
+  },
+  "english.elpais.com": {
+    "file": "favicons/english.elpais.com.ico",
+    "checkedAt": "2027-01-02"
   },
   "english.globalarabnetwork.com": {
     "file": "favicons/english.globalarabnetwork.com.png",
@@ -1911,6 +1919,10 @@
     "file": null,
     "checkedAt": "2026-12-31"
   },
+  "kob.com": {
+    "file": "favicons/kob.com.png",
+    "checkedAt": "2027-01-02"
+  },
   "koha.net": {
     "file": null,
     "checkedAt": "2026-12-22"
@@ -1978,6 +1990,10 @@
   "kyivpost.com": {
     "file": "favicons/kyivpost.com.png",
     "checkedAt": "2026-11-21"
+  },
+  "lakelandgazette.info": {
+    "file": null,
+    "checkedAt": "2027-01-02"
   },
   "lankanewspapers.com": {
     "file": "favicons/lankanewspapers.com.png",
@@ -2611,6 +2627,10 @@
     "file": "favicons/nournews.ir.ico",
     "checkedAt": "2026-12-13"
   },
+  "npowerdg.com": {
+    "file": "favicons/npowerdg.com.ico",
+    "checkedAt": "2027-01-02"
+  },
   "nwitimes.com": {
     "file": "favicons/nwitimes.com.ico",
     "checkedAt": "2026-11-14"
@@ -2862,6 +2882,10 @@
   "projectsmonitor.com": {
     "file": null,
     "checkedAt": "2026-12-09"
+  },
+  "projectstoday.ai": {
+    "file": "favicons/projectstoday.ai.ico",
+    "checkedAt": "2027-01-02"
   },
   "prokerala.com": {
     "file": "favicons/prokerala.com.png",
