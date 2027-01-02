@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2027-01-01T23:56:14.872Z",
+  "recordedAt": "2027-01-02T06:48:08.885Z",
   "model": "claude-haiku-5-5",
   "feeds": {
     "gdelt": {
@@ -9,28 +9,28 @@
       "errors": [
         "answered 429",
         "answered 429",
-        "answered 429"
+        "fetch failed"
       ]
     },
     "google-news": {
       "requests": 53,
       "failed": 0,
-      "articles": 749,
+      "articles": 739,
       "errors": []
     }
   },
   "googleNews": {
     "consecutiveFailures": 0,
-    "lastOk": "2027-01-01"
+    "lastOk": "2027-01-02"
   },
   "stories": 20,
-  "candidates": 3,
+  "candidates": 2,
   "usage": {
-    "input": 47786,
-    "output": 4547,
-    "searches": 2
+    "input": 118637,
+    "output": 8112,
+    "searches": 8
   },
-  "estimatedCostUsd": 0.027,
+  "estimatedCostUsd": 0.096,
   "results": [
     {
       "ref": "chokepoint/hormuz",
@@ -39,63 +39,118 @@
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.yahoo.com/news/us/articles/us-forces-iranian-sea-drone-011545312.html",
-        "publisher": "Yahoo",
-        "quote": "Monday's strike is the latest in a series of U.S. military operations targeting Iranian threats to commercial shipping through the Strait of Hormuz.",
+        "url": "https://www.kob.com/news/top-news/us-military-says-its-dropped-whats-dubbed-the-mother-of-all-bombs-on-an-iranian-island-in-the-strait-of-hormuz/",
+        "publisher": "KOB 4",
+        "quote": "an island it said threatened traffic through the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-12-28",
-        "eventText": "US forces destroy an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz."
+        "eventAt": "2027-01-02",
+        "eventText": "US Central Command says US forces struck an Iranian Revolutionary Guard position on an island that threatened Hormuz traffic with a GBU-43 bomb."
       },
       "headlines": [
-        "- 2027-01-01 · WANA News Agency: The Strait of Hormuz in the final days of 2026",
-        "- 2027-01-01 · Tehran Times: The other front: Why the Caucasus matters as much as Hormuz to Iran",
-        "- 2027-01-01 · Yahoo: US obliterates suspected mine-laying Iranian drone in Strait of Hormuz as Trump weighs new strikes",
-        "- 2027-01-01 · The Times of India: Hormuz crisis turns Indian ports into transshipment hubs",
-        "- 2027-01-01 · Foreign Policy Journal: More Cargo Flows Past Cuba Than Through Hormuz, And Washington's Strikes Just Put That On Wall Street's Radar",
-        "- 2027-01-01 · Yakın Doğu Haber: The New Year begins with tanker explosions in the Strait of Hormuz · Near East News",
-        "- 2027-01-01 · India Weekly: Two Indian seafarers missing after oil tanker attack in Strait of Hormuz",
-        "- 2026-12-30 · Nasdaq: Top Stories Revisited: UAE Boosts Oil Output, Hormuz Crisis Drags On"
+        "- 2027-01-02 · KOB 4: US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+        "- 2027-01-02 · The Times of Israel: US confirms it used ‘Mother of all Bombs’ to target Iran Guards site in Hormuz",
+        "- 2027-01-02 · Gulf News: How US dropped GBU-43 bomb on Iran island used by IRGC to threaten Hormuz shipping — Operation Epic Fury resumes",
+        "- 2027-01-02 · EL PAÍS English: Saudi Arabia suffers biggest economic setback in five years due to the Strait of Hormuz and Houthi attacks",
+        "- 2027-01-02 · Latin Times: Gaza ceasefire comes under strain as at least 18 Palestinians die and Iran reports burning tankers near Hormuz",
+        "- 2027-01-02 · Lakeland Gazette: CENTCOM confirms MOAB strike on Iranian island in Strait of Hormuz -",
+        "- 2027-01-02 · The Indian Express: How Russian discounts, Hormuz attacks reshaped India’s crude import basket in December",
+        "- 2027-01-02 · Pottsville Republican Herald: US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+        "- 2027-01-02 · Business Today: Thunder over Hormuz: ‘Mother of All Bombs’ unleashed as opening punch in renewed US strikes against Iran",
+        "- 2027-01-02 · Buttondown: Iran says two more oil tankers exploded after hitting mines in Hormuz",
+        "- 2027-01-02 · 조선일보: Democratic Party Says Cheonghae Unit Protects Merchant Ships, Not Deployed to Strait of Hormuz",
+        "- 2027-01-02 · Manila Standard: ‘Hormuz reopening up in the air’",
+        "- 2027-01-02 · The Daily Item: US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+        "- 2027-01-02 · astig.ph: US drops its ‘Mother of All Bombs’ on a Strait of Hormuz island for the first time in the Iran war",
+        "- 2027-01-02 · Trend News Agency: Japan to support oil imports bypassing Strait of Hormuz under new law – PM"
       ]
     },
     {
       "ref": "chokepoint/hormuz",
       "kind": "story",
-      "outcome": "review",
-      "detail": "event 2026-12-28",
+      "outcome": "event rejected",
+      "detail": "event is after the page was published",
       "draft": {
         "action": "add_source",
         "disruptionId": "hormuz-2026-iran-restrictions",
-        "url": "https://www.yahoo.com/news/us/articles/us-forces-iranian-sea-drone-011545312.html",
-        "publisher": "Yahoo",
-        "quote": "Monday's strike is the latest in a series of U.S. military operations targeting Iranian threats to commercial shipping through the Strait of Hormuz.",
+        "url": "https://www.kob.com/news/top-news/us-military-says-its-dropped-whats-dubbed-the-mother-of-all-bombs-on-an-iranian-island-in-the-strait-of-hormuz/",
+        "publisher": "KOB 4",
+        "quote": "an island it said threatened traffic through the Strait of Hormuz.",
         "cause": "",
         "startedAt": "",
         "summary": "",
         "endedAt": "",
-        "eventAt": "2026-12-28",
-        "eventText": "US forces destroy an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz."
+        "eventAt": "2027-01-02",
+        "eventText": "US Central Command says US forces struck an Iranian Revolutionary Guard position on an island that threatened Hormuz traffic with a GBU-43 bomb."
       }
     },
     {
-      "ref": "chokepoint/babelm",
+      "ref": "refinery/ng-dangote",
       "kind": "story",
       "outcome": "nothing",
       "detail": "headlines only",
       "headlines": [
-        "- 2026-12-30 · Defence24.com: A tanker hit near a Saudi refinery. Tensions are rising in the Red Sea"
+        "- 2027-01-01 · Npower Discussion Group: How To Avoid Missing Dangote Refinery January 2027 Shares Dividend Payment"
       ]
     },
     {
-      "ref": "pipeline/turkstream",
-      "kind": "story",
-      "outcome": "nothing",
-      "detail": "headlines only",
-      "headlines": [
-        "- 2027-01-01 · IntelliNews: Russia’s TurkStream gas exports to Europe hold flat at 18.1bn cubic metres in 2026 ahead of EU ban"
-      ]
+      "ref": "terminal/primorsk",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "bps-1-2026-primorsk-strikes",
+        "url": "https://www.aljazeera.com/news/2026/5/3/ukraine-drone-attack-hits-russian-baltic-port-governor-says",
+        "publisher": "Al Jazeera",
+        "quote": "The attack on Primorsk, a major oil-exporting outlet, did not result in an oil spill",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
+    },
+    {
+      "ref": "lng/gem-t100000130601-export",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "the quote doesn't name the asset; page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "das-island-2026-hormuz",
+        "url": "https://meridianews.org/articles/cmwfphnvz00qbq3izw0r72tvj",
+        "publisher": "Meridianews",
+        "quote": "Of these ships, 23 had loaded at Qatar's Ras Laffan facilities and eight at Das Island in the United Arab Emirates.",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
+    },
+    {
+      "ref": "pipeline/nord-stream-2",
+      "kind": "end check",
+      "outcome": "rejected",
+      "detail": "quote not found on the page; page is older than 14 days",
+      "draft": {
+        "action": "add_source",
+        "disruptionId": "nord-stream-2-2022-blasts",
+        "url": "https://ground.news/article/ukrainian-ex-officer-stands-trial-in-germany-over-nord-stream-bombing_87aff8",
+        "publisher": "Bloomberg",
+        "quote": "the secret operation that blew up the Nord Stream gas pipelines in September 2022",
+        "cause": "",
+        "startedAt": "",
+        "summary": "",
+        "endedAt": "",
+        "eventAt": "",
+        "eventText": ""
+      }
     }
   ]
 }
